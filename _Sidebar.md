@@ -5,7 +5,7 @@
 - [Tips for Research]
 
 # Lab Manual
-- [VS Code]
+- [VS Code](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/VS-Code)
 - [Stata](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Stata)
 - [LaTex](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/LaTex)
 - [Python](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Python)
