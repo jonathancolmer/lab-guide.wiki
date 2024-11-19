@@ -25,17 +25,17 @@ Lead Research Assistant, Environmental Inequality Lab<br><a href="mailto:kwv4pt@
 As an RA, you may be asked to send meeting agendas. These should provide
 an outline of topics to be discussed in an upcoming meeting, and (optionally, for
 recurring meetings) a recap of the work that has been accomplished since the previous
-meeting. Here’s a template:
-
-Hi team,
-Here’s a recap of our work last week and an agenda for the
-weekly meeting on Monday, May 15th, at 5pm ET:
-5/6 Weekly Recap
-•
-5/13 Meeting Agenda
-•
-Looking forward to talking soon.
-Kate
+meeting. Here’s a template:<br>
+<br>
+Hi team, <br>
+Here’s a recap of our work last week and an agenda for the <br>
+weekly meeting on Monday, May 15th, at 5pm ET:<br>
+5/6 Weekly Recap<br>
+•<br>
+5/13 Meeting Agenda<br>
+•<br>
+Looking forward to talking soon,<br>
+<br>
 It’s good practice to send an agenda email at least a day before the meeting, so
 that participants are reminded that they need to attend and to ensure participants
 are prepared to discuss the agenda.
