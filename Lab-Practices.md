@@ -14,7 +14,7 @@ concise, and digestible. Bullet points and clear sections will be appreciated!
 
 It is also helpful to have an email signature, especially when emailing people who
 may not be familiar with who you are. To create a signature in Outlook, click Insert
-> Signature > Signatures... > New Signature. Here’s mine, as an example.
+&gt; Signature &gt; Signatures... &gt; New Signature. Here’s mine, as an example.
 
 <div style="width: 50%; margin: 0 auto; text-align: left; border: 1px solid black; padding: 10px;">
 Kate Bachman <br>
