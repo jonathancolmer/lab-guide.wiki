@@ -4,7 +4,7 @@ Welcome to the Environmental Inequality Lab! This orientation guide will help yo
 
 Slack is our platform for communication with other members of the lab. You will use it to converse with both your peers and Jonathan. It's a great platform for asking questions, sharing brief updates. It's also less formal than an email, but more formal than just chatting with friends. 
 
-You can set up slack by *instructions here, or elsewhere maybe?*
+You can set up slack using [this link for Windows](https://slack.com/intl/en-gb/downloads/windows) and [this link for Mac](https://slack.com/downloads/mac). I would also recommend downloading Slack from your app store and installing it on your phone. 
 
 # Email 
 
@@ -48,6 +48,9 @@ Looking forward to talking soon,<br>
 It’s good practice to send an agenda email at least a day before the meeting, so
 that participants are reminded that they need to attend and to ensure participants
 are prepared to discuss the agenda.
+
+# Managing Up
+Regardless of where you are working, chances are that your advisor will be busier than you. It is highly encouraged that you 
 
 # Dropbox
 
