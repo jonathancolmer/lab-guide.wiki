@@ -15,7 +15,7 @@ concise, and digestible. Bullet points and clear sections will be appreciated!
 It is also helpful to have an email signature, especially when emailing people who
 may not be familiar with who you are. To create a signature in Outlook, click Insert
 &gt; Signature &gt; Signatures... &gt; New Signature. Here’s mine, as an example.
-<div class="centered">
+<div align="center">
 Kate Bachman<br>
 University of Virginia, Class of 2026<br>
 B.A. Economics, B.S. Environmental Science<br>
@@ -27,6 +27,7 @@ an outline of topics to be discussed in an upcoming meeting, and (optionally, fo
 recurring meetings) a recap of the work that has been accomplished since the previous
 meeting. Here’s a template:<br>
 <br>
+<div align="center">
 Hi team, <br>
 Here’s a recap of our work last week and an agenda for the <br>
 weekly meeting on Monday, May 15th, at 5pm ET:<br>
@@ -42,7 +43,7 @@ weekly meeting on Monday, May 15th, at 5pm ET:<br>
 <br>
 Looking forward to talking soon,<br>
 [Signature]<br>
-<br>
+</div>
 It’s good practice to send an agenda email at least a day before the meeting, so
 that participants are reminded that they need to attend and to ensure participants
 are prepared to discuss the agenda.
