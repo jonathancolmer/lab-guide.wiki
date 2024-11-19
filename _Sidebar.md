@@ -1,5 +1,8 @@
 # Orientation
-- [home](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki)
+- [Start Here](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki)
+- [Lab Practices]
+- [Communication]
+- [Tips for Research]
 
 # Lab Manual
 
