@@ -16,13 +16,13 @@ It is also helpful to have an email signature, especially when emailing people w
 may not be familiar with who you are. To create a signature in Outlook, click Insert
 > Signature > Signatures... > New Signature. Here’s mine, as an example.
 
-<p align="center">
+<div style="text-align: left; margin: 0 auto; width: 50%;">
 Kate Bachman <br>
 University of Virginia, Class of 2026 <br>
 B.A. Economics, B.S. Environmental Science <br>
 Lead Research Assistant, Environmental Inequality Lab <br>
 kwv4pt@virginia.edu <br>
-</p>
+</div>
 
 As an RA, you may be asked to send meeting agendas. These should provide
 an outline of topics to be discussed in an upcoming meeting, and (optionally, for
