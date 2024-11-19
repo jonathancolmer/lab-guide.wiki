@@ -52,4 +52,49 @@ are prepared to discuss the agenda.
 
 # GitHub
 
-# 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered but Left-Aligned Text</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        .centered-container {
+            text-align: center; /* Centers the container */
+        }
+        .signature {
+            display: inline-block; /* Keeps the block centered */
+            text-align: left; /* Aligns the text within the block to the left */
+        }
+    </style>
+</head>
+<body>
+    <div class="left-aligned">
+        It is also helpful to have an email signature, especially when emailing people who
+        may not be familiar with who you are. To create a signature in Outlook, click
+        Insert > Signature > Signatures... > New Signature. Here’s mine, as an example.
+    </div>
+    
+    <div class="centered-container">
+        <div class="signature">
+            <p>Kate Bachman<br>
+            University of Virginia, Class of 2026<br>
+            B.A. Economics, B.S. Environmental Science<br>
+            Lead Research Assistant, Environmental Inequality Lab<br>
+            <a href="mailto:kwv4pt@virginia.edu">kwv4pt@virginia.edu</a></p>
+        </div>
+    </div>
+
+    <div class="left-aligned">
+        As an RA, you may be asked to send meeting agendas. These should provide
+        an outline of topics to be discussed in an upcoming meeting, and (optionally, for
+        recurring meetings) a recap of the work that has been accomplished since the previous
+        meeting. Here’s a template:
+    </div>
+</body>
+</html>
