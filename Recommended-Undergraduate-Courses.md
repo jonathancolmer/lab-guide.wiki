@@ -1,6 +1,6 @@
 Thank you Samir
 
-## Strongly Recommended
+## Strongly recommended
 ## Recommended
-## Good Signals, but Not Required
-## Graduate Courses
+## Good signals, but not nequired
+## Graduate courses
