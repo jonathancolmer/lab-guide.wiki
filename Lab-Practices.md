@@ -28,7 +28,6 @@ an outline of topics to be discussed in an upcoming meeting, and (optionally, fo
 recurring meetings) a recap of the work that has been accomplished since the previous
 meeting. Here’s a template:<br>
 <br>
-<div align="center">
 Hi team, <br>
 Here’s a recap of our work last week and an agenda for the <br>
 weekly meeting on Monday, May 15th, at 5pm ET:<br>
@@ -44,7 +43,6 @@ weekly meeting on Monday, May 15th, at 5pm ET:<br>
 <br>
 Looking forward to talking soon,<br>
 [Signature]<br>
-</div>
 It’s good practice to send an agenda email at least a day before the meeting, so
 that participants are reminded that they need to attend and to ensure participants
 are prepared to discuss the agenda.
