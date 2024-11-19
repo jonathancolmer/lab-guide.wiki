@@ -12,3 +12,4 @@
 - [Writing Briefs]
 
 # Graduate School Resources
+- [Undergraduate Course Guide] (https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
