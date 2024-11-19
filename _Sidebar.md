@@ -8,7 +8,7 @@
 - [VS Code]
 - [Stata](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Stata)
 - [LaTex]
-- [Python]
+- [Python](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Python)
 - [Writing Briefs]
 
 # Graduate School Resources
