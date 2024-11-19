@@ -17,11 +17,11 @@ may not be familiar with who you are. To create a signature in Outlook, click In
 > Signature > Signatures... > New Signature. Here’s mine, as an example.
 
 <p align="center">
-Kate Bachman
-University of Virginia, Class of 2026
-B.A. Economics, B.S. Environmental Science
-Lead Research Assistant, Environmental Inequality Lab
-kwv4pt@virginia.edu
+Kate Bachman <br>
+University of Virginia, Class of 2026 <br>
+B.A. Economics, B.S. Environmental Science <br>
+Lead Research Assistant, Environmental Inequality Lab <br>
+kwv4pt@virginia.edu <br>
 </p>
 
 As an RA, you may be asked to send meeting agendas. These should provide
