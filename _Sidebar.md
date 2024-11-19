@@ -9,7 +9,7 @@
 - [Stata](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Stata)
 - [LaTex](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/LaTex)
 - [Python](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Python)
-- [Writing Briefs]
+- [Writing Briefs](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Writing-Briefs)
 
 # Graduate School Resources
 - [Undergraduate Course Guide](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
