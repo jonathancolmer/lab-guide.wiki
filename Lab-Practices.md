@@ -30,13 +30,18 @@ meeting. Here’s a template:<br>
 Hi team, <br>
 Here’s a recap of our work last week and an agenda for the <br>
 weekly meeting on Monday, May 15th, at 5pm ET:<br>
+<br>
 5/6 Weekly Recap<br>
 <ul>
 <li>
 </ul>
 5/13 Meeting Agenda<br>
-•<br>
+<ul>
+<li>
+</ul>
+<br>
 Looking forward to talking soon,<br>
+[Signature]<br>
 <br>
 It’s good practice to send an agenda email at least a day before the meeting, so
 that participants are reminded that they need to attend and to ensure participants
