@@ -1,3 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Email Signature</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        .centered {
+            text-align: center;
+            margin: 20px 0; /* Adds space above and below the signature */
+        }
+        .left-aligned {
+            text-align: left;
+            margin-top: 30px; /* Adds space after the signature */
+        }
+    </style>
+</head>
+
 Welcome to the Environmental Inequality Lab! This orientation guide will help you familiarize yourself with the lab and the processes that keep it cohesively running. Clear communication and workspace organization are foundational to how the lab operates, far more than any economic knowledge or technical skill. This guide aims to familiarize you with the various things we do to accomplish this.
 
 # Slack
