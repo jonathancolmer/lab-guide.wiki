@@ -31,7 +31,9 @@ Hi team, <br>
 Here’s a recap of our work last week and an agenda for the <br>
 weekly meeting on Monday, May 15th, at 5pm ET:<br>
 5/6 Weekly Recap<br>
-•<br>
+<ul>
+<li>
+</ul>
 5/13 Meeting Agenda<br>
 •<br>
 Looking forward to talking soon,<br>
