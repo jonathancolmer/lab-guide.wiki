@@ -2,7 +2,7 @@ Welcome to the Environmental Inequality Lab! This orientation guide will help yo
 
 # Slack
 
-Slack is our platform for communication with other members of the lab. You will use it to converse with both your peers and Jonathan. It's a great platform for asking questions, sharing brief updates. It's also less formal than an email, but more formal than just chatting with JP. 
+Slack is our platform for communication with other members of the lab. You will use it to converse with both your peers and Jonathan. It's a great platform for asking questions, sharing brief updates. It's also less formal than an email, but more formal than just chatting with friends. 
 
 You can set up slack by *instructions here, or elsewhere maybe?*
 
@@ -16,7 +16,7 @@ It is also helpful to have an email signature, especially when emailing people w
 may not be familiar with who you are. To create a signature in Outlook, click Insert
 > Signature > Signatures... > New Signature. Here’s mine, as an example.
 
-<div style="text-align: left; margin: 0 auto; width: 50%;">
+<div style="width: 50%; margin: 0 auto; text-align: left; border: 1px solid black; padding: 10px;">
 Kate Bachman <br>
 University of Virginia, Class of 2026 <br>
 B.A. Economics, B.S. Environmental Science <br>
