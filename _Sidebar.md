@@ -1,3 +1,6 @@
+# Orientation
+- [home](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki)
+
 # Lab Manual
 
 - [Setup](#setup)
