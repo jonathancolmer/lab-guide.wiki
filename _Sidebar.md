@@ -6,7 +6,7 @@
 
 # Lab Manual
 - [VS Code]
-- [Stata] 
+- [Stata](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Stata)
 - [LaTex]
 - [Python]
 - [Writing Briefs]
