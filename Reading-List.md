@@ -9,7 +9,6 @@
 Libkey Nomad is a browser extension provided by the University of Virginia that instantly identifies links to articles for full text access either through the library's holdings or through Open Access sources. You should be able to access the vast majority of academic texts relevant to your work through libkey. Installation instructions can be found [here](https://guides.lib.virginia.edu/eresources/libkeynomad).
 
 ## Background Essentials 
-* _Pricing the Priceless: A History of Environmental Economics_ by Spencer Banzhaf  
 * Banzhaf, Ma, and Timmins (2019) [“Environmental Justice: The Economics of Race, Place, and Pollution”](https://www.aeaweb.org/articles?id=10.1257/jep.33.1.185), JEP   
 * Cain et al., (2024) [“Recent Findings and Methodologies in Economics Research in Environmental Justice”](https://www.journals.uchicago.edu/doi/abs/10.1086/728100?journalCode=reep), REEP
 * Mohai et al., (2009) [“Environmental Justice”](https://doi.org/10.1146/annurev-environ-082508-094348), Annual Review of Environment and Resources
@@ -25,8 +24,8 @@ Libkey Nomad is a browser extension provided by the University of Virginia that 
 ## Wildfires
 ## Clean Energy Transition
 
-# Bonus: Non-Academic Literature (For Fun!)
-If you like to read in your free time, here are some good (mostly) non-academic reads on economics, environmental justice, and related topics.
+# Core Readings 
+Outside of academic papers and textbooks, it's essential to keep reading on environmental economics and adjacent topics, as this can serve as inspiration for future research. Here are some recommendations of where to start. 
 * [_Pricing the Priceless (Historical Perspectives on Modern Economics) Historical Perspectives on Modern Economics A History of Environmental Economics_](https://www.amazon.com/gp/product/1108792065/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)" by H. Spencer Banzhaf
 * [_Evicted_](https://www.amazon.com/Evicted-Poverty-Profit-American-City/dp/0553447459) by Matthew Desmond
 * [_Poverty by America_](https://www.penguinrandomhouse.com/books/675683/poverty-by-america-by-matthew-desmond/) by Matthew Desmond (more op-ed, but still a good critical read)
