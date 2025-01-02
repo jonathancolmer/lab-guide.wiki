@@ -11,5 +11,5 @@
 - [Python](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Python)
 - [Writing Briefs](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Writing-Briefs)
 
-# Graduate School Resources
+# Grad School Resources
 - [Undergraduate Course Guide](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
