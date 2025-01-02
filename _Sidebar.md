@@ -1,9 +1,9 @@
 # Orientation
 - [Start Here](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki)
-- [Lab Practices]
-- [Communication]
-- [Tips for Research]
-- [Reading List](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki)
+- [Lab Practices](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Lab-Practices)
+- [Communication](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Communication)
+- [Research Tips](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Research-Tips)
+- [Reading List](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Reading-List)
 
 # Lab Manual
 - [VS Code](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/VS-Code)
