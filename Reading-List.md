@@ -1,4 +1,5 @@
 # Empirical Texts
+**maybe do a little preface here?**
 1. _Mastering Metrics_ by Joshua Angrist and Jörn-Steffen Pischke
 2. _Causal Inference: The Mixtape_ by Scott Cunningham
 3. _Mostly Harmless Econometrics_ by Joshua Angrist
@@ -24,14 +25,19 @@ Libkey Nomad is a browser extension provided by the University of Virginia that 
 ## Wildfires
 ## Clean Energy Transition
 
-# For Fun!
-_good econ reads for your free time_
-_the things Jonathan sent me when I requested book recs_
-_i have read one of them_
-* "[Pricing the Priceless (Historical Perspectives on Modern Economics) Historical Perspectives on Modern Economics A History of Environmental Economics](https://www.amazon.com/gp/product/1108792065/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)"
-* "Eviction" by Matthew Desmond
-* "Poverty by America" by Matthew Desmond (more op-ed, but still a good critical read).
-* "First You Write a Sentence: The Elements of Reading, Writing... and Life"
-* "[Unbound: How Inequality Constricts Our Economy and What We Can Do about It (https://www.amazon.com/gp/product/0674919319/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)"
-* Unsustainable Inequalities: Social Justice and the Environment
-* Half-Earth: Our Planet's Fight for Life Our Planet's Fight for Life (not an endorsement, but a good critical read). (edited)
+# Bonus: Non-Academic Literature (For Fun!)
+If you like to read in your free time, here are some good (mostly) non-academic reads on economics, environmental justice, and related topics.
+* [_Pricing the Priceless (Historical Perspectives on Modern Economics) Historical Perspectives on Modern Economics A History of Environmental Economics_](https://www.amazon.com/gp/product/1108792065/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)" by H. Spencer Banzhaf
+* [_Evicted_](https://www.amazon.com/Evicted-Poverty-Profit-American-City/dp/0553447459) by Matthew Desmond
+* [_Poverty by America_](https://www.penguinrandomhouse.com/books/675683/poverty-by-america-by-matthew-desmond/) by Matthew Desmond (more op-ed, but still a good critical read)
+* [_First You Write a Sentence: The Elements of Reading, Writing... and Life_](https://www.amazon.com/First-You-Write-Sentence-Elements/dp/0143134345) by Joe Moran
+* [_Braiding Sweetgrass_](https://milkweed.org/book/braiding-sweetgrass) by Robin Wall Kimmerer
+* [_Unbound: How Inequality Constricts Our Economy and What We Can Do about It_](https://www.amazon.com/gp/product/0674919319/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Heather Boushey
+* [_Unsustainable Inequalities: Social Justice and the Environment_](https://www.hup.harvard.edu/books/9780674984653) by Lucas Chancel
+* [_Half-Earth: Our Planet's Fight for Life Our Planet's Fight for Life_](https://www.amazon.com/Half-Earth-Our-Planets-Fight-Life/dp/1631492527) by E.O. Wilson
+* [_Good Economics for Hard Times_](https://www.amazon.com/gp/product/1610399501/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Abhijit Banerjee and Esther Duflo
+* [_Chicago Price Theory_](https://www.amazon.com/gp/product/0691192979/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Robert Minton, Sonia Jaffe, Casey Mulligan, and Kevin Murphy
+* [_Whole Earth Discipline: Why Dense Cities, Nuclear Power, Transgenic Crops, Restored Wildlands, and Geoengineering Are Necessary_](https://www.amazon.com/Whole-Earth-Discipline-Transgenic-Geoengineering/dp/0143118285) by Steward Brand (a good critical read)
+* [_The Outlaw Ocean_](https://www.penguinrandomhouse.com/books/538736/the-outlaw-ocean-by-ian-urbina/) by Ian Urbina
+* After _The Outlaw Ocean_, [_The Deep: The Hidden Wonders of Our Oceans and How We Can Protect Them The Hidden Wonders of Our Oceans and How We Can Protect Them_](https://www.amazon.com/Deep-Hidden-Wonders-Oceans-Protect/dp/1472253930) by Alex Rogers
+* [_Rebirding: Winner of the Wainwright Prize for Writing on Global Conservation: Restoring Britain's Wildlife_](https://www.amazon.com/Rebirding-Wainwright-Conservation-Restoring-Britains/dp/1784272191) by Benedict MacDonald
