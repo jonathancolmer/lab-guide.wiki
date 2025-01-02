@@ -3,7 +3,7 @@
 - [Lab Practices](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Lab-Practices)
 - [Communication](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Communication)
 - [Research Tips](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Research-Tips)
-- [Reading List](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/Reading-List)
+- [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
 
 # Lab Manual
 - [VS Code](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/VS-Code)
