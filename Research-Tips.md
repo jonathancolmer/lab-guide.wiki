@@ -1,1 +1,3 @@
-# Get comfortable with not knowing what's going on. 
+# Get comfortable with not knowing.
+# Ask for help.
+# Be a sponge. 
