@@ -45,7 +45,7 @@ It’s good practice to send an agenda email at least a day before the meeting, 
 that participants are reminded that they need to attend and to ensure participants
 are prepared to discuss the agenda.
 
-## Scheduling Zoom Meetings using Outlook
+## Scheduling Zoom Meetings Using Outlook
 It is best to send meeting invites through Outlook since this will attach it to each participant's email calendar. Many professionals rely on their email calendars to keep track of their commitments, so it is important to send out meeting invites in a timely fashion so all participants are aware of the meeting. To schedule a meeting on Outlook with an attached Zoom link:
 1. Install the [Zoom for Outlook add-in](https://appsource.microsoft.com/en-us/product/office/WA104381712?tab=Overview)
 2. Open Outlook and navigate to the calendar tab, the second option located in the sidebar on the left side of the screen.
