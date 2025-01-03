@@ -1,5 +1,5 @@
 # Orientation
-- [Start Here](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki)
+- [Start Here](https://github.com/jonathancolmer/lab-guide/wiki/Start-Here)
 - [Lab Practices](https://github.com/jonathancolmer/lab-guide/wiki/Lab-Practices)
 - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
 - [Research Tips](https://github.com/jonathancolmer/lab-guide/wiki/Research-Tips)
