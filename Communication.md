@@ -1,5 +1,5 @@
 # Slack
-Slack is our platform for communication with other members of the lab. You will use it to converse with both your peers and Jonathan. It's a great platform for asking questions, sharing brief updates. It's also less formal than an email, but more professional than just chatting with friends. 
+Slack is our platform for communication with other members of the lab. You will use it to converse with both your peers and Jonathan. It's a great platform for asking questions and sharing brief updates. It's also less formal than an email, but more professional than just chatting with friends. 
 ## Slack Installation
 1. Install slack using [this link for Windows](https://slack.com/intl/en-gb/downloads/windows) or [this link for Mac](https://slack.com/downloads/mac). 
 2. Login using your UVA email address, and enter the verification code sent to your email. 
@@ -61,10 +61,10 @@ It is best to send meeting invites through Outlook since this will attach it to 
 8. Click the "Save" button in the upper left corner to send the invite to attendees. 
 
 ## Meeting Notes
-Taking meeting notes is a c
+Taking meeting notes is a crucial professional skill, and something that you will likely be asked to do as an RA. 
 * Record the title of the meeting, the date, and the participants (and their roles, if necessary)
 * If the meeting has the agenda, use that agenda to make an outline for the notes and fill in the details discussed on each topic
-* Zoom "Meeting Summary" tool is helpful for checking your notes to make sure you have everything
+* Zoom "Meeting Summary" tool is helpful for checking your notes, though it should not be relied upon for accuracy. 
 
 # How and When to Communicate 
 ## Managing Up
