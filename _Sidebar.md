@@ -12,7 +12,7 @@
 - [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python)
 - [Writing](https://github.com/jonathancolmer/lab-guide/wiki/Writing-Briefs)
   - [Blog Posts]
-  - [Briefs]
+  - [Briefs](https://github.com/jonathancolmer/lab-guide/wiki/Briefs)
 
 # Grad School Resources
 - [Undergraduate Course Guide](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
