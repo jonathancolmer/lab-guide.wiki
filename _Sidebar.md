@@ -10,7 +10,9 @@
 - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python)
-- [Writing Briefs]
+- [Writing](https://github.com/jonathancolmer/lab-guide/wiki/Writing-Briefs)
+  - [Blog Posts]
+  - [Briefs]
 
 # Grad School Resources
 - [Undergraduate Course Guide](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
