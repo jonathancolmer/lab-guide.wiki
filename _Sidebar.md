@@ -16,6 +16,8 @@
   - [Briefs](https://github.com/jonathancolmer/lab-guide/wiki/Briefs)
 - [Literature Reviews]
 - [Real Time Analysis]
+  - [Code]
+  - [Briefs]
 
 # Grad School Resources
 - [Undergraduate Math Course Guide](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
