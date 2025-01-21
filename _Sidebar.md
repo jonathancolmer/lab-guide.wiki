@@ -1,6 +1,7 @@
 # Orientation
 - [Start Here](https://github.com/jonathancolmer/lab-guide/wiki/Start-Here)
 - [Organizing Collaborative Work](https://github.com/jonathancolmer/lab-guide/wiki/Organizing-Collaborative-Work)
+- [Managing Your Time]
 - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
 - [Research Tips](https://github.com/jonathancolmer/lab-guide/wiki/Research-Tips)
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
