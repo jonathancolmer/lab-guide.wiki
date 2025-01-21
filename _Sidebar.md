@@ -9,7 +9,7 @@
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
 - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
-- [Python]
+- [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python)
 - [Writing Briefs]
 
 # Grad School Resources
