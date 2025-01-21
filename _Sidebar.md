@@ -6,11 +6,11 @@
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
 
 # Lab Manual
-- [VS Code](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/VS-Code)
-- [Stata](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Stata)
-- [LaTex](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/LaTex)
-- [Python](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Python)
-- [Writing Briefs](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Writing-Briefs)
+- [VS Code]
+- [Stata]
+- [LaTeX]
+- [Python]
+- [Writing Briefs]
 
 # Grad School Resources
 - [Undergraduate Course Guide](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
