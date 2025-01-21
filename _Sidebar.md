@@ -6,7 +6,7 @@
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
 
 # Lab Manual
-- [VS Code]
+- [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
 - [Stata]
 - [LaTeX]
 - [Python]
