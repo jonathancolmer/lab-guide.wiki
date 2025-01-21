@@ -8,7 +8,7 @@
 # Lab Manual
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
 - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
-- [LaTeX]
+- [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [Python]
 - [Writing Briefs]
 
