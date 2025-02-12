@@ -8,7 +8,7 @@
 
 # Lab Manual
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
-  - [Installation and Basic Setup] (https://github.com/jonathancolmer/lab-guide/wiki/Installation-and-Basic-Setup)
+  - [Installation and Basic Setup](https://github.com/jonathancolmer/lab-guide/wiki/Installation-and-Basic-Setup)
   - [Git in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Git-in-VS-Code)
   - [LaTeX in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX-in-VS-Code)
   - [Python in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Python-in-VS-Code)
