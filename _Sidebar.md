@@ -19,7 +19,7 @@
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python)
 - [R]
-  - [R Installation]
+  - [R Installation] (https://github.com/jonathancolmer/lab-guide/wiki/R-Installation)
 - [Writing](https://github.com/jonathancolmer/lab-guide/wiki/Writing-Briefs)
   - [Blog Posts](https://github.com/jonathancolmer/lab-guide/wiki/Blog-Posts)
   - [Briefs](https://github.com/jonathancolmer/lab-guide/wiki/Briefs)
