@@ -8,13 +8,6 @@
 
 # Lab Manual
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
-  - [Installation and Basic Setup](https://github.com/jonathancolmer/lab-guide/wiki/Installation-and-Basic-Setup)
-  - [Git in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Git-in-VS-Code)
-  - [LaTeX in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX-in-VS-Code)
-  - [Python in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Python-in-VS-Code)
-  - [Stata in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Stata-in-VS-Code)
-  - [R in VS Code](https://github.com/jonathancolmer/lab-guide/wiki/R-in-VS-Code)
-  - [Copilot](https://github.com/jonathancolmer/lab-guide/wiki/Copilot)
 - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python)
