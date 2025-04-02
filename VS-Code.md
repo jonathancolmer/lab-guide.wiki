@@ -178,15 +178,12 @@ For R development, VS Code provides an integrated terminal and enhanced support 
 
 ### **Setting Up R in VS Code**
 
-4. **Use Radian for an Enhanced Console:**  
+1. Use Radian for an Enhanced Console:  
    * Install Radian via (in your R terminal): `pip3 install radian`  
    * Open the settings.json (cmd+shift+P for mac users)  
    * Type in the following command:   
      `“r.rterm.mac”: “/usr/local/bin/radian”`  
-5. For a better user experience, install the following packages: languageserver, httpgd, and lintr. In the R Console run th  
-6. e following commands: install.packages(“\<package\_name\>”)
-
-### **Running R Code**This guide provides everything a research assistant needs to set up VS Code for efficient development with **Git, Python, Stata, R, and LaTeX**. By following these steps, you will have a fully configured workspace tailored to your research workflow.
+2. For a better user experience, install the following packages: languageserver, httpgd, and lintr. In the R Console run the following commands: `install.packages(“<package_name>”)`
 
 For additional help, refer to:
 
@@ -194,13 +191,11 @@ For additional help, refer to:
 * [GitHub Docs](https://docs.github.com)  
 * [R Language Server Setup](https://github.com/REditorSupport/languageserver)
 
-### 
+### **Running R Files**
 
 * Create a new `.R` file via **File \> New File \> R Document**.  
 * To run code:  
   * Select code and press **Ctrl+Enter** to execute it in the R terminal.  
   * To source an entire file, use **Ctrl+Shift+S**.
-
----
 
 
