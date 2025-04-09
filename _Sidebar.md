@@ -13,7 +13,8 @@
 - [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python)
   - [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python-Install)
 - [R]
-  - [Scatterplot](https://github.com/jonathancolmer/lab-guide/wiki/R-Installation)
+  - [Setting a Working Directory](https://github.com/jonathancolmer/lab-guide/wiki/Working-Directory)
+  - [Scatterplot](https://github.com/jonathancolmer/lab-guide/wiki/Scatterplots)
 - [Writing](https://github.com/jonathancolmer/lab-guide/wiki/Writing-Briefs)
   - [Blog Posts](https://github.com/jonathancolmer/lab-guide/wiki/Blog-Posts)
   - [Briefs](https://github.com/jonathancolmer/lab-guide/wiki/Briefs)
