@@ -10,14 +10,6 @@ data <- data.frame(
   variable2 = 2 * rnorm(100) + 1  # generate a relationship with some noise
 )
 
-# Create a scatterplot with a line of best fit using ggplot2
-ggplot(data, aes(x = variable1, y = variable2)) +  # Initialize the plot with 'data'; map 'variable1' to x-axis and 'variable2' to y-axis
-  geom_point(color = "red") +        # Add red scatterplot points 
-  geom_smooth(method = "lm", se = FALSE, color = "blue") +  # Overlay a linear model fit (line of best fit) without a confidence interval ribbon; line colored blue
-  labs(title = "Scatterplot with Line of Best Fit",  # Add a title 
-       x = "Variable 1",                # Label for the x-axis
-       y = "Variable 2")                # Label for the y-axis
-
 # Create scatterplot with a line of best fit and a 99% confidence interval
 ggplot(data, aes(x = variable1, y = variable2)) +
   geom_point(color = "red") +   # Scatterplot points in red
