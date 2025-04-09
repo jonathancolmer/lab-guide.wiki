@@ -1,4 +1,4 @@
-'''
+```
 # Install and load ggplot2 package if not already done
 install.packages("ggplot2")
 library(ggplot2)
@@ -28,4 +28,4 @@ ggplot(data, aes(x = variable1, y = variable2)) +
   labs(title = "Scatterplot with Line of Best Fit and 99% Confidence Interval",
        x = "Variable 1", 
        y = "Variable 2")
-'''
+```
