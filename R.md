@@ -98,57 +98,44 @@ Many simple data tasks can be completed using *dyplr* or standard R code. *Dyplr
 
 Example Workflow:
 
-```
-library(dplyr)  # Load the dplyr package for data manipulation`
+library(dplyr)  # Load the dplyr package for data manipulation
 
-data <- read_csv("mydata.csv") %>%  # Read data from "mydata.csv" into a data frame`
+data <- read_csv("mydata.csv") %>%  # Read data from "mydata.csv" into a data frame
 
-filter(year == 2020, country == "USA") %>%  # Keep only rows where 'year' is 2020 and 'country' is "USA"`
+filter(year == 2020, country == "USA") %>%  # Keep only rows where 'year' is 2020 and 'country' is "USA"
 
-mutate(gdp_pc = GDP / population) %>%  # Create a new column 'gdp_pc' by dividing the 'GDP' by 'population'`
+mutate(gdp_pc = GDP / population) %>%  # Create a new column 'gdp_pc' by dividing the 'GDP' by 'population'
 
-select(country, year, gdp_pc, unemployment_rate)  # Select only the specified columns for further analysis`
-```
+select(country, year, gdp_pc, unemployment_rate)  # Select only the specified columns for further analysis
 
 \* Note: The pipe operator %\>% allows you to chain these operations in a clear, left-to-right flow, which saves you from needing to specify the data being modified in every function. 
 
-## Summarizing and Reshaping Data
+## Summarizing Data
+
+The command summary(data) in R gives you a quick statistical summary of the dataset's columns. For numeric variables, it outputs key statistics like the minimum, 1st quartile, median, mean, 3rd quartile, and maximum values. For factor or categorical variables, it displays the count of each level, and for logical variables, it shows the number of TRUE, FALSE, and missing (NA) values.
 
 Grouped Summaries:
 
 * Combine group\_by() with summarise() to calculate statistics by group:
 
-Data Reshaping:
-
-* Use the *tidyr* package (part of the tidyverse) for reshaping tasks:  
-  * pivot\_longer(): Converts wide data to long format.  
-  * pivot\_wider(): Converts long data to wide format.
-
-Example Workflow:  
-``` 
+Example Workflow:   
 # Load the dplyr package for data manipulation functions
 
-library(dplyr)
+library(dplyr)`
 
 # Assume 'data' is your data frame containing the columns 'year' and 'gdp_pc'
 
-summary_data <- data %>% 
+summary_data <- data %>%
 
 group_by(year) %>%          # Group the data by the 'year' column
 
 summarise(mean_gdp_pc = mean(gdp_pc, na.rm = TRUE))  # Compute the mean of 'gdp_pc' for each group, ignoring missing values (NA)
 
-Print the summary data frame to display the results
+# Print the summary data frame to display the results
 
-print(summary_data)`
-
-```
+print(summary_data)
 
 ## Additional Tips
-
-Data Integrity:
-
-* Always keep raw data unchanged and use scripts to transform it, ensuring reproducibility.
 
 Handling Missing Values:
 
@@ -156,6 +143,8 @@ Handling Missing Values:
   * **na.rm \= TRUE:** Instructs functions to ignore or remove any missing values (NAs) during calculations, ensuring that summary statistics (like mean, sum, etc.) are computed only on available data.
 
   * **na.rm \= FALSE:** Tells functions to include missing values in the calculation. If any NA is present, the result may be NA, reflecting incomplete data in the calculation.
+
+Example code for the following data wrangling tasks has been attached as a subpage of this wiki: combining datasets, creating and modifying variables, filtering rows and columns, and merging datasets. 
 
 ---
 
@@ -166,3 +155,11 @@ Data visualization in R is streamlined using **ggplot2**, a core tidyverse packa
 *Note: You may need to install ggplot2 using `install.packages("ggplot2")` or as part of `install.packages("tidyverse")`.* 
 
 Example code has been provided for histograms, bar graphs, line graphs, and scatterplots.
+
+---
+
+## **4\. Regression**
+
+Regression in R is commonly performed using functions like lm() for ordinary least squares (OLS) models, which estimate the relationship between a dependent variable and one or more predictors. Additional functions such as glm() enable logistic or other types of regression, while packages like AER extend capabilities to instrumental variable regressions. These tools help you interpret coefficients, assess model fit, and perform diagnostic checks on your economic or statistical analyses.
+
+Example code has been provided for OLS, IV, and LOGIT models. 
