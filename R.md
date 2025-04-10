@@ -65,7 +65,7 @@ CSV Files:
 
 * Use the package `readr` (tidyverse):
 
-  * ##### `read_csv("file.csv")` 
+  * `read_csv("file.csv")` 
 
 Excel Files:
 
