@@ -6,7 +6,7 @@
 # Lab Manual
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
-- [R]
+- [R](https://github.com/jonathancolmer/lab-guide/wiki/R)
   - [Bar Graph](https://github.com/jonathancolmer/lab-guide/wiki/Bar-Graph-(R))
   - [Combining Datasets (Append)](https://github.com/jonathancolmer/lab-guide/wiki/Combining-Datasets-(Append)-(R))
   - [Creating and Modifying Variables](https://github.com/jonathancolmer/lab-guide/wiki/Creating-and-Modifying-Variables-(R))
