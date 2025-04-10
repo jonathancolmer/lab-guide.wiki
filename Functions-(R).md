@@ -1,3 +1,6 @@
+Functions in R are reusable blocks of code that take inputs, perform computations, and return outputs. They help simplify complex tasks by encapsulating operations so you can call (run) the function multiple times with different arguments. 
+
+```
 # Install tidyverse package (if not installed already): 
 packages.install("tidyverse")
 
@@ -38,3 +41,4 @@ append_function <- function(i, s) {
 # For each pair (current year, previous year), the function 'append_function'
 # is applied, creating a new, tagged version of the dataset.
 mapply(i = year_t_list, s = year_tminus1_list, append_function)
+```
