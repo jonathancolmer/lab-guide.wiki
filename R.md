@@ -98,6 +98,7 @@ Many simple data tasks can be completed using *dyplr* or standard R code. *Dyplr
 
 Example Workflow:
 
+```
 library(dplyr)  # Load the dplyr package for data manipulation
 
 data <- read_csv("mydata.csv") %>%  # Read data from "mydata.csv" into a data frame
@@ -107,7 +108,7 @@ filter(year == 2020, country == "USA") %>%  # Keep only rows where 'year' is 202
 mutate(gdp_pc = GDP / population) %>%  # Create a new column 'gdp_pc' by dividing the 'GDP' by 'population'
 
 select(country, year, gdp_pc, unemployment_rate)  # Select only the specified columns for further analysis
-
+```
 \* Note: The pipe operator %\>% allows you to chain these operations in a clear, left-to-right flow, which saves you from needing to specify the data being modified in every function. 
 
 ## Summarizing Data
@@ -118,7 +119,8 @@ Grouped Summaries:
 
 * Combine group\_by() with summarise() to calculate statistics by group:
 
-Example Workflow:   
+Example Workflow:  
+``` 
 # Load the dplyr package for data manipulation functions
 
 library(dplyr)`
@@ -134,6 +136,7 @@ summarise(mean_gdp_pc = mean(gdp_pc, na.rm = TRUE))  # Compute the mean of 'gdp_
 # Print the summary data frame to display the results
 
 print(summary_data)
+```
 
 ## Additional Tips
 
