@@ -49,8 +49,7 @@ Here are some essential things to know when working with R:
   * Reusable blocks of code that perform specific tasks  
   * Call a function by writing its name followed by parentheses containing any required inputs (parameters)  
   * Many useful functions have been programmed into packages, but you can also write your own  
-    * Example: `sum(3, 5)`  
-* `Working Direcory`
+    * Example: `sum(3, 5)`
 
 ---
 
@@ -59,34 +58,6 @@ Here are some essential things to know when working with R:
 Data wrangling is essential in research for cleaning and transforming raw data into analysis-ready formats. The tidyverse provides a suite of integrated packages that simplify these tasks through consistent syntax and design.
 
 As always, when coding, keep your script as easy-to-read as possible, and use comments generously. The [tidyverse style guide](https://style.tidyverse.org/) provides wonderful best-practices for R. 
-
-## Setting a Working Directory
-
-* The working directory is the folder where R reads and writes files  
-* Set the working directory at the start of your script.  
-* Use `getwd()` to display the current working directory.  
-* Use `setwd("your/path/here")` to change the working directory.  
-* After setting a working directory, when uploading files, you only need to enter the file path beyond what is included in your working directory
-
-Example Code:
-
-`# Check the current working directory`
-
-`current_dir <- getwd()`
-
-`print(current_dir)  # Displays the current working directory`
-
-`# Set the working directory to the folder that contains your data file`
-
-`setwd("C:/Users/kwv4pt/The Lab Dropbox/Kate Bachman/EPA_pollution_figures/Data/Raw Data")`
-
-`# Now, you can upload the file by specifying only the file name`
-
-`data <- read_csv("naaqs-concentrations-data_co.csv")`
-
-##### `# This is equivalent to the full path:`
-
-`# data <- read_csv("C:/Users/kwv4pt/The Lab Dropbox/Kate Bachman/EPA_pollution_figures/Data/Raw Data/naaqs-concentrations-data_co.csv")`
 
 ## Importing Data
 
@@ -127,6 +98,7 @@ Many simple data tasks can be completed using *dyplr* or standard R code. *Dyplr
 
 Example Workflow:
 
+```
 `library(dplyr)  # Load the dplyr package for data manipulation`
 
 `data <- read_csv("mydata.csv") %>%  # Read data from "mydata.csv" into a data frame`
@@ -136,6 +108,7 @@ Example Workflow:
 `mutate(gdp_pc = GDP / population) %>%  # Create a new column 'gdp_pc' by dividing the 'GDP' by 'population'`
 
 `select(country, year, gdp_pc, unemployment_rate)  # Select only the specified columns for further analysis`
+```
 
 \* Note: The pipe operator %\>% allows you to chain these operations in a clear, left-to-right flow, which saves you from needing to specify the data being modified in every function. 
 
@@ -151,7 +124,8 @@ Data Reshaping:
   * pivot\_longer(): Converts wide data to long format.  
   * pivot\_wider(): Converts long data to wide format.
 
-Example Workflow:   
+Example Workflow:  
+``` 
 `# Load the dplyr package for data manipulation functions`
 
 `library(dplyr)`
@@ -168,6 +142,8 @@ Example Workflow:
 
 `print(summary_data)`
 
+```
+
 ## Additional Tips
 
 Data Integrity:
@@ -182,3 +158,11 @@ Handling Missing Values:
   * **na.rm \= FALSE:** Tells functions to include missing values in the calculation. If any NA is present, the result may be NA, reflecting incomplete data in the calculation.
 
 ---
+
+## **3\. Visualization**
+
+Data visualization in R is streamlined using **ggplot2**, a core tidyverse package that employs a layered grammar of graphics. This means you start with a base plot specifying your data and aesthetic mappings (linking variables in your data to your plot), then add layers (geoms) that tell ggplot2 how to represent the data visually.
+
+*Note: You may need to install ggplot2 using `install.packages("ggplot2")` or as part of `install.packages("tidyverse")`.* 
+
+Example code has been provided for histograms, bar graphs, line graphs, and scatterplots.
