@@ -7,8 +7,8 @@
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [R]
-  - [Append](https://github.com/jonathancolmer/lab-guide/wiki/Combining-Datasets-(Append)-(R))
   - [Bar Graph](https://github.com/jonathancolmer/lab-guide/wiki/Bar-Graph-(R))
+  - [Combining Datasets (Append)](https://github.com/jonathancolmer/lab-guide/wiki/Combining-Datasets-(Append)-(R))
   - [Creating and Modifying Variables](https://github.com/jonathancolmer/lab-guide/wiki/Creating-and-Modifying-Variables-(R))
   - [Histogram](https://github.com/jonathancolmer/lab-guide/wiki/Histogram-(R))
   - [Line Graph](https://github.com/jonathancolmer/lab-guide/wiki/Line-Graph-(R))
