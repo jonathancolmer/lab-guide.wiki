@@ -10,6 +10,7 @@
   - [Bar Graph](https://github.com/jonathancolmer/lab-guide/wiki/Bar-Graph-(R))
   - [Combining Datasets (Append)](https://github.com/jonathancolmer/lab-guide/wiki/Combining-Datasets-(Append)-(R))
   - [Creating and Modifying Variables](https://github.com/jonathancolmer/lab-guide/wiki/Creating-and-Modifying-Variables-(R))
+  - [Filtering Rows and Columns](https://github.com/jonathancolmer/lab-guide/wiki/Filter-Rows-and-Columns-(R))
   - [Histogram](https://github.com/jonathancolmer/lab-guide/wiki/Histogram-(R))
   - [Line Graph](https://github.com/jonathancolmer/lab-guide/wiki/Line-Graph-(R))
   - [Setting a Working Directory](https://github.com/jonathancolmer/lab-guide/wiki/Setting-a-Working-Directory-(R))
