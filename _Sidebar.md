@@ -15,6 +15,7 @@
   - [Functions](https://github.com/jonathancolmer/lab-guide/wiki/Functions-(R))
   - [Histogram](https://github.com/jonathancolmer/lab-guide/wiki/Histogram-(R))
   - [Line Graph](https://github.com/jonathancolmer/lab-guide/wiki/Line-Graph-(R))
+  - [Merge](https://github.com/jonathancolmer/lab-guide/wiki/Merge-(R))
   - [Setting a Working Directory](https://github.com/jonathancolmer/lab-guide/wiki/Setting-a-Working-Directory-(R))
   - [Scatterplot](https://github.com/jonathancolmer/lab-guide/wiki/Scatterplots-(R))
 - [Writing](https://github.com/jonathancolmer/lab-guide/wiki/Writing-Briefs)
