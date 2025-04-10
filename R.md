@@ -71,13 +71,13 @@ Excel Files:
 
 * Use the `readxl` package:
 
-  * ##### `read_excel("file.xlsx")` 
+  * `read_excel("file.xlsx")` 
 
 Stata, SPSS, SAS Files:
 
 * Use the *haven* Package:
 
-  * ##### `read_dta("file.dta")` to import Stata files.
+  * `read_dta("file.dta")` to import Stata files.
 
 Output:
 
@@ -99,15 +99,15 @@ Many simple data tasks can be completed using *dyplr* or standard R code. *Dyplr
 Example Workflow:
 
 ```
-`library(dplyr)  # Load the dplyr package for data manipulation`
+library(dplyr)  # Load the dplyr package for data manipulation`
 
-`data <- read_csv("mydata.csv") %>%  # Read data from "mydata.csv" into a data frame`
+data <- read_csv("mydata.csv") %>%  # Read data from "mydata.csv" into a data frame`
 
-`filter(year == 2020, country == "USA") %>%  # Keep only rows where 'year' is 2020 and 'country' is "USA"`
+filter(year == 2020, country == "USA") %>%  # Keep only rows where 'year' is 2020 and 'country' is "USA"`
 
-`mutate(gdp_pc = GDP / population) %>%  # Create a new column 'gdp_pc' by dividing the 'GDP' by 'population'`
+mutate(gdp_pc = GDP / population) %>%  # Create a new column 'gdp_pc' by dividing the 'GDP' by 'population'`
 
-`select(country, year, gdp_pc, unemployment_rate)  # Select only the specified columns for further analysis`
+select(country, year, gdp_pc, unemployment_rate)  # Select only the specified columns for further analysis`
 ```
 
 \* Note: The pipe operator %\>% allows you to chain these operations in a clear, left-to-right flow, which saves you from needing to specify the data being modified in every function. 
@@ -126,21 +126,21 @@ Data Reshaping:
 
 Example Workflow:  
 ``` 
-`# Load the dplyr package for data manipulation functions`
+# Load the dplyr package for data manipulation functions
 
-`library(dplyr)`
+library(dplyr)
 
-`# Assume 'data' is your data frame containing the columns 'year' and 'gdp_pc'`
+# Assume 'data' is your data frame containing the columns 'year' and 'gdp_pc'
 
-`summary_data <- data %>%` 
+summary_data <- data %>% 
 
-`group_by(year) %>%          # Group the data by the 'year' column`
+group_by(year) %>%          # Group the data by the 'year' column
 
-`summarise(mean_gdp_pc = mean(gdp_pc, na.rm = TRUE))  # Compute the mean of 'gdp_pc' for each group, ignoring missing values (NA)`
+summarise(mean_gdp_pc = mean(gdp_pc, na.rm = TRUE))  # Compute the mean of 'gdp_pc' for each group, ignoring missing values (NA)
 
-`# Print the summary data frame to display the results`
+Print the summary data frame to display the results
 
-`print(summary_data)`
+print(summary_data)`
 
 ```
 
