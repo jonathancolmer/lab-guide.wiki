@@ -11,6 +11,7 @@
   - [Combining Datasets (Append)](https://github.com/jonathancolmer/lab-guide/wiki/Combining-Datasets-(Append)-(R))
   - [Creating and Modifying Variables](https://github.com/jonathancolmer/lab-guide/wiki/Creating-and-Modifying-Variables-(R))
   - [Filtering Rows and Columns](https://github.com/jonathancolmer/lab-guide/wiki/Filter-Rows-and-Columns-(R))
+  - [For Loops](https://github.com/jonathancolmer/lab-guide/wiki/For-Loops-(R))
   - [Functions](https://github.com/jonathancolmer/lab-guide/wiki/Functions-(R))
   - [Histogram](https://github.com/jonathancolmer/lab-guide/wiki/Histogram-(R))
   - [Line Graph](https://github.com/jonathancolmer/lab-guide/wiki/Line-Graph-(R))
