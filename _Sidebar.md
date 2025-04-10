@@ -8,11 +8,9 @@
 
 # Lab Manual
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
-- [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
-- [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python)
-  - [Python](https://github.com/jonathancolmer/lab-guide/wiki/Python-Install)
 - [R]
+  - [Append](https://github.com/jonathancolmer/lab-guide/wiki/Combining-Datasets-(Append)-(R))
   - [Setting a Working Directory](https://github.com/jonathancolmer/lab-guide/wiki/Setting-a-Working-Directory-(R))
   - [Scatterplot](https://github.com/jonathancolmer/lab-guide/wiki/Scatterplots-(R))
   - [Histogram](https://github.com/jonathancolmer/lab-guide/wiki/Histogram-(R))
@@ -21,14 +19,3 @@
 - [Writing](https://github.com/jonathancolmer/lab-guide/wiki/Writing-Briefs)
   - [Blog Posts](https://github.com/jonathancolmer/lab-guide/wiki/Blog-Posts)
   - [Briefs](https://github.com/jonathancolmer/lab-guide/wiki/Briefs)
-- [Literature Reviews]
-- [Real Time Analysis]
-  - [Code]
-  - [Briefs]
-
-# Grad School Resources
-- [Undergraduate Math Course Guide](https://github.com/kbbachman/Environmental-Inequality-Lab-Wiki/wiki/Recommended-Undergraduate-Courses)
-- [Predoc Resources]
-  - [Applications]
-  - [Making the most of a Predoc]
-- [PhD Application Resources]
