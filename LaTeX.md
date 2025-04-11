@@ -128,13 +128,13 @@ Similar to tables, you will often have to include figures and images in your LaT
 
 `\begin{figure}[h]`
 
-  `\centering`
+  	`\centering`
 
-  `\includegraphics[width=0.8\textwidth]{“file path to image/fig”}`
+  	`\includegraphics[width=0.8\textwidth]{“file path to image/fig”}`
 
-  `\caption{Example of a plotted result}`
+  	`\caption{Example of a plotted result}`
 
-  `\label{fig:example}`
+  	`\label{fig:example}`
 
 `\end{figure}`
 
