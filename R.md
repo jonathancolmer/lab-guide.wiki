@@ -50,7 +50,7 @@ Here are some essential things to know when working with R:
   * Reusable blocks of code that perform specific tasks  
   * Call a function by writing its name followed by parentheses containing any required inputs (parameters)  
   * Many useful functions have been programmed into packages, but you can also write your own  
-  * Example: the sum function –  *sum(3, 5)*
+  * Example: the sum function –  `sum(3, 5)`
 
 ---
 
