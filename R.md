@@ -45,11 +45,12 @@ Here are some essential things to know when working with R:
   * Use `getwd()` to display the current working directory  
   * Use `setwd("your/path/here")` to change the working directory.  
   * After setting a working directory, when uploading files, you only need to enter the file path beyond what is included in your working directory  
+  * Example code for setting a working directory can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/working_directory.R). 
 * **Functions:**  
   * Reusable blocks of code that perform specific tasks  
   * Call a function by writing its name followed by parentheses containing any required inputs (parameters)  
   * Many useful functions have been programmed into packages, but you can also write your own  
-    * Example: `sum(3, 5)`
+  * Example: the sum function –  sum(3, 5)
 
 ---
 
