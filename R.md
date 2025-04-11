@@ -50,7 +50,7 @@ Here are some essential things to know when working with R:
   * Reusable blocks of code that perform specific tasks  
   * Call a function by writing its name followed by parentheses containing any required inputs (parameters)  
   * Many useful functions have been programmed into packages, but you can also write your own  
-  * Example: the sum function –  sum(3, 5)
+  * Example: the sum function –  *sum(3, 5)*
 
 ---
 
@@ -150,6 +150,16 @@ Handling Missing Values:
 
 Example code for the following data wrangling tasks has been attached as a subpage of this wiki: combining datasets, creating and modifying variables, filtering rows and columns, and merging datasets. 
 
+## Example Code
+
+Example code for the following data manipulation tasks can be found at these links: 
+* [Combining Datasets (adding columns)](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/combining%20datasets%20--%20adding%20columns.R)
+* [Combining Datasets (adding rows)](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/combining%20datasets%20--%20adding%20rows.R)
+* [Creating and Modifying Variables](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/modifying_columns.R)
+* [Filtering Rows and Columns](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/filter_rows_columns.R)
+* [For Loops](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/for_loops.R)
+* [Functions](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/functions.R)
+
 ---
 
 ## **3\. Visualization**
@@ -158,12 +168,18 @@ Data visualization in R is streamlined using **ggplot2**, a core tidyverse packa
 
 *Note: You may need to install ggplot2 using `install.packages("ggplot2")` or as part of `install.packages("tidyverse")`.* 
 
-Example code has been provided for histograms, bar graphs, line graphs, and scatterplots.
+
+## Example Code
+Example code for the the following data visualization tasks can be found at these links: 
+* [Bar Graphs](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/bar_graph.R)
+* [Histograms](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/histogram.R)
+* [Line Graphs](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/line_graph.R)
+* [Scatterplots](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/scatterplot.R)
 
 ---
 
 ## **4\. Regression**
 
-Regression in R is commonly performed using functions like lm() for ordinary least squares (OLS) models, which estimate the relationship between a dependent variable and one or more predictors. Additional functions such as glm() enable logistic or other types of regression, while packages like AER extend capabilities to instrumental variable regressions. These tools help you interpret coefficients, assess model fit, and perform diagnostic checks on your economic or statistical analyses.
+While base R has regression function, the *fixest* package contains the best toolkit for performing regressions in R. As an RA, you will likely be asked to run simple linear regressions, intercept-only regressions to find means with standard errors, and calculate linear combinations of regressions coefficients. 
 
-Example code has been provided for OLS, IV, and LOGIT models. 
+Example code for regression can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/regression.R). 
