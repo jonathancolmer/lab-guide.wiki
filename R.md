@@ -60,7 +60,7 @@ Data wrangling is essential in research for cleaning and transforming raw data i
 
 As always, when coding, keep your script as easy-to-read as possible, and use comments generously. The [tidyverse style guide](https://style.tidyverse.org/) provides wonderful best-practices for R. 
 
-## Importing Data
+### Importing Data
 
 CSV Files:
 
@@ -85,7 +85,7 @@ Output:
 * These functions return a data frame R’s core table structure.  
 * Inspect your data with `head()` or `str()`.
 
-## Data Manipulation 
+### Data Manipulation 
 
 Use *dplyr*, a core tidyverse package for data manipulation. Key functions of *dyplr* include: 
 
@@ -112,7 +112,7 @@ select(country, year, gdp_pc, unemployment_rate)  # Select only the specified co
 ```
 \* Note: The pipe operator %\>% allows you to chain these operations in a clear, left-to-right flow, which saves you from needing to specify the data being modified in every function. 
 
-## Summarizing Data
+### Summarizing Data
 
 The command summary(data) in R gives you a quick statistical summary of the dataset's columns. For numeric variables, it outputs key statistics like the minimum, 1st quartile, median, mean, 3rd quartile, and maximum values. For factor or categorical variables, it displays the count of each level, and for logical variables, it shows the number of TRUE, FALSE, and missing (NA) values.
 
@@ -139,7 +139,7 @@ summarise(mean_gdp_pc = mean(gdp_pc, na.rm = TRUE))  # Compute the mean of 'gdp_
 print(summary_data)
 ```
 
-## Additional Tips
+### Additional Tips
 
 Handling Missing Values:
 
@@ -150,7 +150,7 @@ Handling Missing Values:
 
 Example code for the following data wrangling tasks has been attached as a subpage of this wiki: combining datasets, creating and modifying variables, filtering rows and columns, and merging datasets. 
 
-## Example Code
+### Example Code
 
 Example code for the following data manipulation tasks can be found at these links: 
 * [Combining Datasets (adding columns)](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/combining%20datasets%20--%20adding%20columns.R)
@@ -169,7 +169,7 @@ Data visualization in R is streamlined using **ggplot2**, a core tidyverse packa
 *Note: You may need to install ggplot2 using `install.packages("ggplot2")` or as part of `install.packages("tidyverse")`.* 
 
 
-## Example Code
+### Example Code
 Example code for the the following data visualization tasks can be found at these links: 
 * [Bar Graphs](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/bar_graph.R)
 * [Histograms](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/histogram.R)
