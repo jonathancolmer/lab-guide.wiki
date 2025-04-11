@@ -4,7 +4,7 @@ R is a free, open-source programming language and environment designed specifica
 
 ## **1\. Setting Up R**
 
-## Installation
+### Installation
 
 Download and install R from the [Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/#:~:text=CRAN%20is%20a%20network%20of,use%20the%20CRAN%20mirror) website. Once R is installed, you must choose an environment to write and run R code:
 
@@ -19,7 +19,7 @@ You can also write and run R code in **VS Code.**
 * Install the “languageserver” package in R  
   * Open RStudio and run this line of code: `install.packages("languageserver")`)
 
-## Basics
+### Basics
 
 Here are some essential things to know when working with R:
 
