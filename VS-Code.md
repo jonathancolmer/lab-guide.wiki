@@ -92,7 +92,6 @@ VS Code supports LaTeX via the **LaTeX Workshop** extension. In order to run LaT
 2. **Compiling LaTeX Documents:**  
    * Create or open a`.tex` file.  
    * Click the **Compile** button (top-right of the editor, next to the play button).  
-   * If VS Code cannot find a LaTeX compiler, follow these directions.  
 3. **Cleaning Auxiliary Files:**  
    LaTeX generates auxiliary files such as `.aux`, `.bbl`, `.blg`, and `.fls`. To clean these automatically:  
    * Go to **Extensions \> LaTeX Workshop \> Settings**  
