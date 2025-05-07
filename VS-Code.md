@@ -184,16 +184,17 @@ For R development, VS Code provides an integrated terminal and enhanced support 
      `“r.rterm.mac”: “/usr/local/bin/radian”`  
 2. For a better user experience, install the following packages: languageserver, httpgd, and lintr. In the R Console run the following commands: `install.packages(“<package_name>”)`
 
-For additional help, refer to:
-
-* [VS Code Documentation](https://code.visualstudio.com/docs)  
-* [GitHub Docs](https://docs.github.com)  
-
 ### **Running R Files**
 
 * Create a new `.R` file via **File \> New File \> R Document**.  
 * To run code:  
   * Select code and press **Ctrl+Enter** to execute it in the R terminal.  
   * To source an entire file, use **Ctrl+Shift+S**.
+
+## For additional help
+
+* [VS Code Documentation](https://code.visualstudio.com/docs)  
+* [Keyboard Shortcuts for Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+* [Keyboard Shortcuts for macOS](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
 
 
