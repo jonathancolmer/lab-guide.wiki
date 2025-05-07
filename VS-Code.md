@@ -188,7 +188,6 @@ For additional help, refer to:
 
 * [VS Code Documentation](https://code.visualstudio.com/docs)  
 * [GitHub Docs](https://docs.github.com)  
-* [R Language Server Setup](https://github.com/REditorSupport/languageserver)
 
 ### **Running R Files**
 
