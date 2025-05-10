@@ -184,6 +184,7 @@ Stata treats missing values as extremely large numbers, so use logic carefully. 
 `* Step 3: Merge the datasets using 'make' as the key`  
 `use auto_part1.dta, clear`  
 `merge 1:1 make using auto_part2.dta`
+
 `* Result: _merge variable tells you the source of each observation`  
 
 ---
