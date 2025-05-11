@@ -1,5 +1,6 @@
 # Slack
-Slack is our platform for communication with other members of the lab. You will use it to converse with both your peers and Jonathan. It's a great platform for asking questions and sharing brief updates. It's also less formal than an email, but more professional than just chatting with friends. 
+Slack is our platform for communication with other members of the lab. You will use it to converse with both your peers and Jonathan; often to ask questions and share brief updates. It's also less formal than an email, but more professional than just chatting with friends. 
+
 ## Slack Installation
 1. Install slack using [this link for Windows](https://slack.com/intl/en-gb/downloads/windows) or [this link for Mac](https://slack.com/downloads/mac). 
 2. Login using your UVA email address, and enter the verification code sent to your email. 
