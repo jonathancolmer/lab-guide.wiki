@@ -8,6 +8,3 @@
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [R](https://github.com/jonathancolmer/lab-guide/wiki/R)
 - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
-- [Writing](https://github.com/jonathancolmer/lab-guide/wiki/Writing-Briefs)
-  - [Blog Posts](https://github.com/jonathancolmer/lab-guide/wiki/Blog-Posts)
-  - [Briefs](https://github.com/jonathancolmer/lab-guide/wiki/Briefs)
