@@ -193,10 +193,10 @@ Stata treats missing values as extremely large numbers, so use logic carefully. 
 
 ### **Example Code**
 
-* Histogram  
-* Scatterplot  
-* Line graph  
-* Bar graph
+* [Histogram](histogram_.do)
+* [Scatterplot](scatter_plot_.do)
+* [Line Graph](line_graph_.do)
+* [Bar Graph](bar_graph_.do)
 
 ---
 
