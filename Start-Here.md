@@ -1,2 +1,0 @@
-# Welcome to the Environmental Inequality Lab!
-This wiki will serve as your guide to the lab. It consists of two parts - a training section, intended to be read from front-to-back, and an open resource section, which you can reference as you encounter different tasks.
