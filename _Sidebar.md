@@ -1,5 +1,5 @@
 # Orientation
-- [Start Here](https://github.com/jonathancolmer/lab-guide/wiki/Start-Here)
+- [Home](https://github.com/jonathancolmer/lab-guide/wiki)
 - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
 
