@@ -145,8 +145,6 @@ Handling Missing Values:
 
   * **na.rm \= FALSE:** Tells functions to include missing values in the calculation. If any NA is present, the result may be NA, reflecting incomplete data in the calculation.
 
-Example code for the following data wrangling tasks has been attached as a subpage of this wiki: combining datasets, creating and modifying variables, filtering rows and columns, and merging datasets. 
-
 ### Example Code
 
 Example code for the following data manipulation tasks can be found at these links: 
