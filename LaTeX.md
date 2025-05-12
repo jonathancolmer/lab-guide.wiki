@@ -8,7 +8,7 @@ LaTeX is a typesetting tool commonly used to neatly handle equations, tables, an
 
 There are two ways to get started with LaTeX: using a browser-based editor called Overleaf, or installing LaTeX locally. We recommend familiarizing yourself with both options.
 
-* **Using LaTeX via Overleaf**
+**1.1 Using LaTeX via Overleaf**
 
 Overleaf is particularly useful when projects require collaboration between multiple parties. 
 
@@ -16,7 +16,8 @@ UVA provides free Overleaf professional accounts for students and faculty. Follo
 
 1. Follow this [link](https://www.overleaf.com/edu/virginia) ([https://www.overleaf.com/edu/virginia](https://www.overleaf.com/edu/virginia)) and click ‘Sign Up’  
 2. Follow account setup instructions (name, password, institution, etc.). Click ‘Skip’ if asked about Premium.   
-* **Installing LaTeX locally**
+
+**1.2 Installing LaTeX locally**
 
 Local installations of LaTeX are useful when you are the sole collaborator on a project. LaTeX requires both a *compiler* and an *editor* to be used properly. In most cases it is best to use VSCode (with the LaTeX extension, see VSCode guide) as the front-end editor for best functionality.  
 
