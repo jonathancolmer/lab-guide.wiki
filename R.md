@@ -86,11 +86,11 @@ Output:
 
 Use *dplyr*, a core tidyverse package for data manipulation. Key functions of *dyplr* include: 
 
-* filter(): Subset rows based on conditions.  
-* select(): Choose specific columns.  
-* mutate(): Create or transform columns.  
-* arrange(): Sort rows.  
-* summarise(): Compute aggregate statistics.
+* `filter()`: Subset rows based on conditions.  
+* `select()`: Choose specific columns.  
+* `mutate()`: Create or transform columns.  
+* `arrange()`: Sort rows.  
+* `summarise()`: Compute aggregate statistics.
 
 Many simple data tasks can be completed using *dyplr* or standard R code. *Dyplr* has the advantage on many fronts – it is easier to read, work with, and integrated with other functions in the tidyverse package.
 
