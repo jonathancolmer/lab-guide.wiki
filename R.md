@@ -55,7 +55,7 @@ Here are some essential things to know when working with R:
 
 Data wrangling is essential in research for cleaning and transforming raw data into analysis-ready formats. The tidyverse provides a suite of integrated packages that simplify these tasks through consistent syntax and design.
 
-As always, when coding, keep your script as easy-to-read as possible, and use comments generously. The [tidyverse style guide](https://style.tidyverse.org/) provides wonderful best-practices for R. 
+Keep your script as easy-to-read as possible, and use comments generously. The [tidyverse style guide](https://style.tidyverse.org/) provides wonderful best-practices for R. 
 
 ### Importing Data
 
