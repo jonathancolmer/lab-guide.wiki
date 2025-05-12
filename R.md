@@ -1,6 +1,6 @@
 # **Getting Started with R** 
 
-R is a free, open-source programming language and environment designed specifically for statistical computing and graphics. It is often used for data cleaning, running regressions, and creating figures. 
+R is an open-source programming language and environment designed specifically for statistical computing and graphics. It is often used for data cleaning, running regressions, and creating figures. 
 
 ## **1\. Setting Up R**
 
@@ -15,7 +15,7 @@ Download and install R from the [Comprehensive R Archive Network (CRAN)](https:/
 
 You can also write and run R code in **VS Code.**
 
-* Install the R extension in VS Code (version: v2.8.4, developer: REditorSupport)  
+* Install the R extension in VS Code (version: v2.8.4 (or most recent version), developer: REditorSupport)  
 * Install the “languageserver” package in R  
   * Open RStudio and run this line of code: `install.packages("languageserver")`)
 
@@ -40,11 +40,8 @@ Here are some essential things to know when working with R:
   * A bundled collection of functions, data, and documentation that allows you to add new features and tools to your environment  
   * Install new packages with `install.packages("packageName")` and load them using `library(packageName)`.  
 * **Working Directory**  
-  * The working directory is the folder where R reads and writes files  
-  * Set the working directory at the start of your script.  
   * Use `getwd()` to display the current working directory  
   * Use `setwd("your/path/here")` to change the working directory.  
-  * After setting a working directory, when uploading files, you only need to enter the file path beyond what is included in your working directory  
   * Example code for setting a working directory can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/r-example-code/working_directory.R). 
 * **Functions:**  
   * Reusable blocks of code that perform specific tasks  
