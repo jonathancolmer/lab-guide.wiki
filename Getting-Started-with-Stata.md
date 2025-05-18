@@ -191,10 +191,10 @@ Stata treats missing values as extremely large numbers, so use logic carefully. 
 
 ### **Example Code**
 
-* [Histogram](histogram_.do)
-* [Scatterplot](scatter_plot_.do)
-* [Line Graph](line_graph_.do)
-* [Bar Graph](bar_graph_.do)
+* [Histogram](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/stata-example-code/histogram_.do)
+* [Scatterplot](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/stata-example-code/scatter_plot_.do)
+* [Line Graph](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/stata-example-code/line_graph_.do)
+* [Bar Graph](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/stata-example-code/bar_graph_.do)
 
 ---
 
