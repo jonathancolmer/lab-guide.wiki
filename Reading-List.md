@@ -1,42 +1,55 @@
-# Empirical Texts
-**maybe do a little preface here?**
-1. _Mastering Metrics_ by Joshua Angrist and Jörn-Steffen Pischke
-2. _Causal Inference: The Mixtape_ by Scott Cunningham
-3. _Mostly Harmless Econometrics_ by Joshua Angrist
-# Environmental Economics and Environmental Justice Background
-  
 ### Preface: Libkey
 Libkey Nomad is a browser extension provided by the University of Virginia that instantly identifies links to articles for full text access either through the library's holdings or through Open Access sources. You should be able to access the vast majority of academic texts relevant to your work through libkey. Installation instructions can be found [here](https://guides.lib.virginia.edu/eresources/libkeynomad).
 
+# Scientific Inquiry and Causal Inference
+
+Before we dive into coding, data cleaning, or regression analysis, it’s worth stepping back and asking: What and why are we doing this? Below is a list of readings and books that help ground our work in the core logic of scientific inquiry and causal reasoning. They provide a foundation for thinking clearly and critically about data, evidence, and inference.
+
+* Karl Popper, “Science: Conjectures and Refutations” (1953): This is a reminder that empirical work is ultimately about falsification, not confirmation. We’re not here to prove hypotheses right, but to subject them to tests that could show them wrong. A brief, accessible read that sharpens your sense of what it means to do science.
+
+* Paul Holland, “Statistics and Causal Inference” (1986) _Journal of the American Statistical Association_: A classic paper that forces you to slow down and think carefully about what it means to make causal claims. Worth re-reading as you develop as a researcher.
+
+*Angrist & Pischke, Mastering Metrics: A friendly and intuitive introduction to the core empirical strategies used by applied economists. This is where theory meets practice, with just the right amount of math. 
+
+*Angrist & Pischke, Mostly Harmless Econometrics: A deeper dive into the econometric toolkit. Clear, rigorous, and packed with examples, this is the book you turn to when you’re ready to get serious about causal inference.
+
+Scott Cunningham, Causal Inference: The Mixtape: A free, accessible, and thorough guide to modern causal inference. Think of it as your toolkit for empirical work. It's well-explained, example-rich, and pragmatic. It’s especially good for revisiting core concepts as your projects progress.
+
+
+# Environmental Economics Background
+  
 ## Background Essentials 
+
+* [_Pricing the Priceless (Historical Perspectives on Modern Economics) Historical Perspectives on Modern Economics A History of Environmental Economics_](https://www.amazon.com/gp/product/1108792065/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)" by H. Spencer Banzhaf: This readable and engaging history traces how economists have approached environmental problems over the last century.
+
+*Charles Kolstad, Environmental Economics: A rigorous, policy-oriented introduction widely used in graduate and advanced undergraduate courses. Covers externalities, pollution regulation, and climate change with clear economic modeling.
+
+*Tom Tietenberg & Lynne Lewis, Environmental and Natural Resource Economics: A classic, widely adopted undergraduate text. Strong on policy institutions and real-world applications. Less math-heavy than Kolstad, but conceptually solid and broad in scope.
+
+* Shapiro and Balboni (2025) [“Spatial Environmental Economics”](https://ies.princeton.edu/wp-content/uploads/2024/09/Spatial_Environmental_Economics.pdf), Handbook of Regional and Urban Economics: A comprehensive and up-to-date overview of the spatial dimensions of environmental economics. 
+
+## Environmental Inequality
+
 * Banzhaf, Ma, and Timmins (2019) [“Environmental Justice: The Economics of Race, Place, and Pollution”](https://www.aeaweb.org/articles?id=10.1257/jep.33.1.185), JEP   
 * Cain et al., (2024) [“Recent Findings and Methodologies in Economics Research in Environmental Justice”](https://www.journals.uchicago.edu/doi/abs/10.1086/728100?journalCode=reep), REEP
 * Mohai et al., (2009) [“Environmental Justice”](https://doi.org/10.1146/annurev-environ-082508-094348), Annual Review of Environment and Resources
-* Shapiro (2022) [“Pollution Trends and US Environmental Policy: Lessons from the Last Half Century”](https://www.journals.uchicago.edu/doi/10.1086/718054), REEP
-* Shapiro and Balboni (2025) [“Spatial Environmental Economics”](https://ies.princeton.edu/wp-content/uploads/2024/09/Spatial_Environmental_Economics.pdf), Handbook of Regional and Urban Economics
 * Hsiang, Oliva, and Walker (2019) [“The Distribution of Environmental Damages”](https://www.nber.org/papers/w23882), REEP
+
 ## Air Pollution
+
 * Currie and Walker (2021) [“What Do Economists Have to Say About the Clean Air Act 50 Years After the Establishment of the Environmental Protection Agency”](https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.33.4.3), JEP
 * Aguilar Gomez et al. [“This is Air: The ‘Non-Health’ Effects of Air Pollution”](https://www.nber.org/papers/w29848), Annual Review of Resource Economics
+* Shapiro (2022) [“Pollution Trends and US Environmental Policy: Lessons from the Last Half Century”](https://www.journals.uchicago.edu/doi/10.1086/718054), REEP
+
+
 ## Extreme Heat
 ## Sea Level Rise
 ## Hurricanes
 ## Wildfires
 ## Clean Energy Transition
 
-# Core Readings 
-Outside of academic papers and textbooks, it's essential to keep reading on environmental economics and adjacent topics, as this can serve as inspiration for future research. Here are some recommendations of where to start. 
-* [_Pricing the Priceless (Historical Perspectives on Modern Economics) Historical Perspectives on Modern Economics A History of Environmental Economics_](https://www.amazon.com/gp/product/1108792065/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)" by H. Spencer Banzhaf
-* [_Evicted_](https://www.amazon.com/Evicted-Poverty-Profit-American-City/dp/0553447459) by Matthew Desmond
-* [_Poverty by America_](https://www.penguinrandomhouse.com/books/675683/poverty-by-america-by-matthew-desmond/) by Matthew Desmond (more op-ed, but still a good critical read)
-* [_First You Write a Sentence: The Elements of Reading, Writing... and Life_](https://www.amazon.com/First-You-Write-Sentence-Elements/dp/0143134345) by Joe Moran
-* [_Braiding Sweetgrass_](https://milkweed.org/book/braiding-sweetgrass) by Robin Wall Kimmerer
-* [_Unbound: How Inequality Constricts Our Economy and What We Can Do about It_](https://www.amazon.com/gp/product/0674919319/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Heather Boushey
-* [_Unsustainable Inequalities: Social Justice and the Environment_](https://www.hup.harvard.edu/books/9780674984653) by Lucas Chancel
-* [_Half-Earth: Our Planet's Fight for Life Our Planet's Fight for Life_](https://www.amazon.com/Half-Earth-Our-Planets-Fight-Life/dp/1631492527) by E.O. Wilson
-* [_Good Economics for Hard Times_](https://www.amazon.com/gp/product/1610399501/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Abhijit Banerjee and Esther Duflo
-* [_Chicago Price Theory_](https://www.amazon.com/gp/product/0691192979/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Robert Minton, Sonia Jaffe, Casey Mulligan, and Kevin Murphy
-* [_Whole Earth Discipline: Why Dense Cities, Nuclear Power, Transgenic Crops, Restored Wildlands, and Geoengineering Are Necessary_](https://www.amazon.com/Whole-Earth-Discipline-Transgenic-Geoengineering/dp/0143118285) by Steward Brand (a good critical read)
-* [_The Outlaw Ocean_](https://www.penguinrandomhouse.com/books/538736/the-outlaw-ocean-by-ian-urbina/) by Ian Urbina
-* After _The Outlaw Ocean_, [_The Deep: The Hidden Wonders of Our Oceans and How We Can Protect Them The Hidden Wonders of Our Oceans and How We Can Protect Them_](https://www.amazon.com/Deep-Hidden-Wonders-Oceans-Protect/dp/1472253930) by Alex Rogers
-* [_Rebirding: Winner of the Wainwright Prize for Writing on Global Conservation: Restoring Britain's Wildlife_](https://www.amazon.com/Rebirding-Wainwright-Conservation-Restoring-Britains/dp/1784272191) by Benedict MacDonald
+# Reading and Writing
+
+* “How to Read a Book: The Classical Guide to Intelligent Reading”. Even if you just read the first few chapters it will serve you well and save you a lot of time.
+* “First You Write a Sentence: The Elements of Reading, Writing...and Life.”: Communicating clearly and effectively is essential. This book has been one of the more helpful books on writing that I’ve read over the years. 
+* Anne Lamott, "Shitty First Drafts"
