@@ -1,5 +1,3 @@
-# **Getting Started with VS Code**
-
 Visual Studio Code (VS Code) is a lightweight source code editor that supports debugging, version control with Git, and multiple programming languages, including Python, Stata, R, and LaTeX. 
 
 ---
