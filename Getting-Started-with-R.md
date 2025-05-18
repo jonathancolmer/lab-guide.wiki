@@ -1,5 +1,3 @@
-# **Getting Started with R** 
-
 R is an open-source programming language and environment designed specifically for statistical computing and graphics. It is often used for data cleaning, running regressions, and creating figures. 
 
 ## **1\. Setting Up R**
