@@ -8,3 +8,5 @@
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [R](https://github.com/jonathancolmer/lab-guide/wiki/R)
 - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
+
+# Appendices
