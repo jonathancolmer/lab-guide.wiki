@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/119e2b2b-b642-46de-abc4-78326d75760d" alt="EIL Logo" width="300"/>
+  <img src="https://github.com/user-attachments/assets/119e2b2b-b642-46de-abc4-78326d75760d" alt="EIL Logo" width="200"/>
 </p>
 
 # Welcome to the Environmental Inequality Lab!
@@ -13,4 +13,3 @@ It consists of three parts:
 * Appendices – Additional resources, links, and documentation. 
 
 Whether you're joining as an intern, RA, pre-doc, or collaborator, this is your starting point. Explore the pages below (and in the sidebar).
-
