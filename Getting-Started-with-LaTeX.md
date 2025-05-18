@@ -1,5 +1,3 @@
-# **Getting Started with LaTeX**
-
 LaTeX is a typesetting tool commonly used to neatly handle equations, tables, and figures. Most papers are written in LaTeX using Overleaf, an online editor that allows for easy collaboration.
 
 ---
