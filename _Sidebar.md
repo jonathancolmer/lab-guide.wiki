@@ -3,6 +3,7 @@
 - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
 
 # Lab Manual
+- [Workflow](https://github.com/jonathancolmer/lab-guide/wiki/Workflow)
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
 - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki/LaTeX)
 - [R](https://github.com/jonathancolmer/lab-guide/wiki/R)
