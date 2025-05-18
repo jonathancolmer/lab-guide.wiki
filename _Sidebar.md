@@ -1,7 +1,6 @@
 # Orientation
 - [Home](https://github.com/jonathancolmer/lab-guide/wiki)
 - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
-- [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
 
 # Lab Manual
 - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/VS-Code)
@@ -10,3 +9,4 @@
 - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Stata)
 
 # Appendices
+- [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
