@@ -19,7 +19,7 @@ It is helpful to have an email signature, especially when emailing people who
 may not be familiar with who you are. To create a signature in Outlook, click Insert
 &gt; Signature &gt; Signatures... &gt; New Signature. Here is an example.
 <p align="center">
-Kate Bachman<br>
+John Doe<br>
 University of Virginia, Class of 2026<br>
 B.A. Economics, B.S. Environmental Science<br>
 Research Assistant, Environmental Inequality Lab<br>
