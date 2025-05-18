@@ -1,6 +1,6 @@
 # Orientation
-- [Home](https://github.com/jonathancolmer/lab-guide/wiki)
-- [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
+- [Start Here](https://github.com/jonathancolmer/lab-guide/wiki)
+   - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
 
 # Lab Manual
 - [Workflow & Toolkit](https://github.com/jonathancolmer/lab-guide/wiki/Workflow)
