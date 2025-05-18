@@ -1,5 +1,3 @@
-# **Getting Started with Stata**
-
 Stata is widely used in economics and social sciences for data cleaning, analysis, and visualization. This guide will get you up and running quickly.
 
 ---
