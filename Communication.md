@@ -22,7 +22,7 @@ may not be familiar with who you are. To create a signature in Outlook, click In
 Kate Bachman<br>
 University of Virginia, Class of 2026<br>
 B.A. Economics, B.S. Environmental Science<br>
-Lead Research Assistant, Environmental Inequality Lab<br>
+Research Assistant, Environmental Inequality Lab<br>
 <a href="mailto:kwv4pt@virginia.edu">kwv4pt@virginia.edu</a>
 </p>
 <br>
