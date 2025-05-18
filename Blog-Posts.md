@@ -1,1 +1,0 @@
-Guide to writing blog posts
