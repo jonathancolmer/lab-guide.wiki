@@ -9,11 +9,11 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 
 * Paul Holland, “Statistics and Causal Inference” (1986) _Journal of the American Statistical Association_: A classic paper that forces you to slow down and think carefully about what it means to make causal claims. Worth re-reading as you develop as a researcher.
 
-*Angrist & Pischke, Mastering Metrics: A friendly and intuitive introduction to the core empirical strategies used by applied economists. This is where theory meets practice, with just the right amount of math. 
+* Angrist & Pischke, Mastering Metrics: A friendly and intuitive introduction to the core empirical strategies used by applied economists. This is where theory meets practice, with just the right amount of math. 
 
-*Angrist & Pischke, Mostly Harmless Econometrics: A deeper dive into the econometric toolkit. Clear, rigorous, and packed with examples, this is the book you turn to when you’re ready to get serious about causal inference.
+* Angrist & Pischke, Mostly Harmless Econometrics: A deeper dive into the econometric toolkit. Clear, rigorous, and packed with examples, this is the book you turn to when you’re ready to get serious about causal inference.
 
-Scott Cunningham, Causal Inference: The Mixtape: A free, accessible, and thorough guide to modern causal inference. Think of it as your toolkit for empirical work. It's well-explained, example-rich, and pragmatic. It’s especially good for revisiting core concepts as your projects progress.
+* Scott Cunningham, Causal Inference: The Mixtape: A free, accessible, and thorough guide to modern causal inference. Think of it as your toolkit for empirical work. It's well-explained, example-rich, and pragmatic. It’s especially good for revisiting core concepts as your projects progress.
 
 
 # Environmental Economics Background
@@ -22,9 +22,9 @@ Scott Cunningham, Causal Inference: The Mixtape: A free, accessible, and thoroug
 
 * [_Pricing the Priceless (Historical Perspectives on Modern Economics) Historical Perspectives on Modern Economics A History of Environmental Economics_](https://www.amazon.com/gp/product/1108792065/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)" by H. Spencer Banzhaf: This readable and engaging history traces how economists have approached environmental problems over the last century.
 
-*Charles Kolstad, Environmental Economics: A rigorous, policy-oriented introduction widely used in graduate and advanced undergraduate courses. Covers externalities, pollution regulation, and climate change with clear economic modeling.
+* Charles Kolstad, Environmental Economics: A rigorous, policy-oriented introduction widely used in graduate and advanced undergraduate courses. Covers externalities, pollution regulation, and climate change with clear economic modeling.
 
-*Tom Tietenberg & Lynne Lewis, Environmental and Natural Resource Economics: A classic, widely adopted undergraduate text. Strong on policy institutions and real-world applications. Less math-heavy than Kolstad, but conceptually solid and broad in scope.
+* Tom Tietenberg & Lynne Lewis, Environmental and Natural Resource Economics: A classic, widely adopted undergraduate text. Strong on policy institutions and real-world applications. Less math-heavy than Kolstad, but conceptually solid and broad in scope.
 
 * Shapiro and Balboni (2025) [“Spatial Environmental Economics”](https://ies.princeton.edu/wp-content/uploads/2024/09/Spatial_Environmental_Economics.pdf), Handbook of Regional and Urban Economics: A comprehensive and up-to-date overview of the spatial dimensions of environmental economics. 
 
