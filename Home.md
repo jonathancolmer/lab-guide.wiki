@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/119e2b2b-b642-46de-abc4-78326d75760d" alt="EIL Logo" width="300"/>
 </p>
 
