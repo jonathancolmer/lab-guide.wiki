@@ -18,9 +18,11 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 
 # Environmental Economics Background
   
-## Background Essentials 
+## Background Reading 
 
 * [_Pricing the Priceless (Historical Perspectives on Modern Economics) Historical Perspectives on Modern Economics A History of Environmental Economics_](https://www.amazon.com/gp/product/1108792065/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)" by H. Spencer Banzhaf: This readable and engaging history traces how economists have approached environmental problems over the last century.
+
+* Krutilla, J. (1967) "Conservation Reconsidered", American Economic Review, 57(4) pp. 777-786. 
 
 * Charles Kolstad, Environmental Economics: A rigorous, policy-oriented introduction widely used in graduate and advanced undergraduate courses. Covers externalities, pollution regulation, and climate change with clear economic modeling.
 
