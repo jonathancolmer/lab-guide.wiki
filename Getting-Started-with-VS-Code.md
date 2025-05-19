@@ -51,6 +51,9 @@ We recommend the installing the following extensions:
 * **LaTeX Workshop**  
   * Version: v10.4.1  
   * Developer: James Yu
+* **Rewrap Revived**
+  * Version: v1.16.3
+  * Developer: Drew Nutter
 
 Additional Information on managing extensions using VSCode’s extension marketplace can be found [here.](https://code.visualstudio.com/docs/editor/extension-marketplace#:~:text=You%20can%20browse%20and%20install,on%20the%20VS%20Code%20Marketplace.) 
 
