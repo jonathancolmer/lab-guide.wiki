@@ -23,6 +23,8 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 
 * Krutilla, J. (1967) "Conservation Reconsidered", American Economic Review, 57(4) pp. 777-786. 
 
+* Solow, R. (1991) "Sustainability: An Economist's Perspective", The Eighteenth J. Seward Johnson Lecture.
+
 * Charles Kolstad, Environmental Economics: A rigorous, policy-oriented introduction widely used in graduate and advanced undergraduate courses. Covers externalities, pollution regulation, and climate change with clear economic modeling.
 
 * Tom Tietenberg & Lynne Lewis, Environmental and Natural Resource Economics: A classic, widely adopted undergraduate text. Strong on policy institutions and real-world applications. Less math-heavy than Kolstad, but conceptually solid and broad in scope.
