@@ -15,7 +15,6 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 
 * Scott Cunningham, Causal Inference: The Mixtape: A free, accessible, and thorough guide to modern causal inference. Think of it as your toolkit for empirical work. It's well-explained, example-rich, and pragmatic. It’s especially good for revisiting core concepts as your projects progress.
 
-
 # Environmental Economics Background
   
 ## Background Reading 
@@ -29,6 +28,8 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 * Tom Tietenberg & Lynne Lewis, Environmental and Natural Resource Economics: A classic, widely adopted undergraduate text. Strong on policy institutions and real-world applications. Less math-heavy than Kolstad, but conceptually solid and broad in scope.
 
 * Shapiro and Balboni (2025) [“Spatial Environmental Economics”](https://ies.princeton.edu/wp-content/uploads/2024/09/Spatial_Environmental_Economics.pdf), Handbook of Regional and Urban Economics: A comprehensive and up-to-date overview of the spatial dimensions of environmental economics. 
+
+* Become familiar with your PI's publications and working papers.
 
 ## Environmental Inequality
 
