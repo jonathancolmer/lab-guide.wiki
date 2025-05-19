@@ -31,28 +31,20 @@ Extensions enhance VS Code’s functionality. To install them:
 We recommend the installing the following extensions:
 
 * **Python**   
-  * Version: v2024.14.1  
   * Developer: Microsoft  
 * **Python Debugger**  
-  * Version: v2024.10.1  
   * Developer: Microsoft  
-* **PyLance**  
-  * Version: v2024.9.2  
+* **PyLance**   
   * Developer: Microsoft  
 * **stataRun**  
-  * Version: v2.0.3  
   * Developer: Yeaoh Media Inc.  
 * **Stata Enhanced**  
-  * Version: v1.6.1  
   * Developer: Kyle Barron  
-* **R**  
-  * Version: v2.8.4  
+* **R**   
   * Developer: REditorSupport  
 * **LaTeX Workshop**  
-  * Version: v10.4.1  
   * Developer: James Yu
 * **Rewrap Revived**
-  * Version: v1.16.3
   * Developer: Drew Nutter
 
 Additional Information on managing extensions using VSCode’s extension marketplace can be found [here.](https://code.visualstudio.com/docs/editor/extension-marketplace#:~:text=You%20can%20browse%20and%20install,on%20the%20VS%20Code%20Marketplace.) 
