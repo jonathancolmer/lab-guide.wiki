@@ -16,7 +16,7 @@
 **BC-1759 Notarization**
 * To ensure that the notarization process runs smoothly, bring the BC-1759 form _unmarked_ to a local UPS store or Bank (look up notarization places near you). 
 * Bringing this form unmarked is important, as the notary needs to see you sign the form in person.
-* In addition, bring a witness; though some areas allow for the notary to also serve as a witness, this is not always the case.
+* In addition, bring a _witness_; though some areas allow for the notary to also serve as a witness, this is not always the case.
 * A witness is someone who is not in a position to benefit from the contract nor a relative of the signer. Bring a friend!
 
 **Fingerprinting Process**
