@@ -30,4 +30,4 @@
 
 **Data Handling Trainings**
 * A Census Bureau employee will send a set of data handling courses to you once your application has been approved. Make sure to save your certificates at the end of each training module and fill them out accordingly:
-   * Associated institution: University of Virginia, sponsor at the Census: John Voorheis
+   * _Associated institution: University of Virginia, sponsor at the Census: John Voorheis_
