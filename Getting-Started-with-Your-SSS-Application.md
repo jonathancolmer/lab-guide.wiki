@@ -17,7 +17,7 @@
 * To ensure that the notarization process runs smoothly, _bring the BC-1759 form unmarked_ to a local UPS store or Bank (look up notarization places near you). 
 * Bringing this form unmarked is important, as the notary needs to see you sign the form in person.
 * In addition, _bring a witness_; though some areas allow for the notary to also serve as a witness, this is not always the case.
-     * A witness is someone who is not in a position to benefit from the contract nor a relative of the signer. Bring a friend!
+   * A witness is someone who is not in a position to benefit from the contract nor a relative of the signer. Bring a friend!
 
 **Fingerprinting Process**
 * _Pre-appointment_: You will be required to send two fingerprinted cards (either SF87 or FD258) to the Census Bureau. Although the SF87 and FD258 forms are publicly available, you cannot print these forms for use as fingerprints can only be taken on official cardstock. Order fingerprint cards online or obtain them from an FBI office.
