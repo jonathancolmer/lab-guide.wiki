@@ -1,6 +1,6 @@
 **Disclaimer**: The exact details of this process may change; be sure to cross-check this guide with the instructions you receive from the Census Bureau. In addition, the information below does not encompass all of the SSS steps; rather, these are the important things to remember when going through the process. 
 
-**Background Information:**
+## **Background Information:**
 
 **What is Special Sworn Status (SSS)?**
 * SSS is a designation granted to an individual by the Census Bureau to access confidential microdata. This status allows researchers to access highly specific data, while keeping respondents’ information private.
