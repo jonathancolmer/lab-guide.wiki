@@ -9,7 +9,7 @@
    - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki//Getting-Started-with-LaTeX)
    - [R](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-R)
    - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Stata)
-   - [SSS Guidelines](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-With-SSS-Application)
+   - [SSS Application](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-With-SSS-Application)
 
 # Appendices
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
