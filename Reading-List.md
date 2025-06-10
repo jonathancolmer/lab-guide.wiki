@@ -37,6 +37,9 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 
 * Banzhaf, Ma, and Timmins (2019) [“Environmental Justice: The Economics of Race, Place, and Pollution”](https://www.aeaweb.org/articles?id=10.1257/jep.33.1.185), JEP   
 * Cain et al., (2024) [“Recent Findings and Methodologies in Economics Research in Environmental Justice”](https://www.journals.uchicago.edu/doi/abs/10.1086/728100?journalCode=reep), REEP
+* Colmer et al., (2020) ["Disparities in PM2.5 Air Pollution in the United States"] (https://www.science.org/doi/10.1126/science.aaz9353), Science
+* Colmer et al., (2025) ["Income, Wealth, and Environmental Inequality in the United States"] (https://drive.google.com/file/d/1TSRzyrU2ZnRNOYaolFWMWLFpkevD5u8y/view), Under Review
+* Currie, Voorheis, and Walker (2023) ["What Caused Racial Disparities in Particulate Exposure to Fall? New Evidence from the Clean Air Act and Satellite-Based Measures of Air Quality"] (https://www.aeaweb.org/articles?id=10.1257/aer.20191957), American Economic Review
 * Mohai et al., (2009) [“Environmental Justice”](https://doi.org/10.1146/annurev-environ-082508-094348), Annual Review of Environment and Resources
 * Hsiang, Oliva, and Walker (2019) [“The Distribution of Environmental Damages”](https://www.nber.org/papers/w23882), REEP
 
@@ -46,6 +49,10 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 * Aguilar Gomez et al. [“This is Air: The ‘Non-Health’ Effects of Air Pollution”](https://www.nber.org/papers/w29848), Annual Review of Resource Economics
 * Shapiro (2022) [“Pollution Trends and US Environmental Policy: Lessons from the Last Half Century”](https://www.journals.uchicago.edu/doi/10.1086/718054), REEP
 
+## Environmental Impacts Frame
+
+* Voorheis et al., (2024) ["The Census Environmental Impacts Frame"] (https://drive.google.com/file/d/14b8HKmq5_0uWMLGzJEsXitvcel_1PkVD/view), Revise & Resubmit, Review of Environmental Economics and Policy
+* Voorheis et al., (2024) ["The Privacy-Protected Gridded Environmental Impacts Frame], (https://drive.google.com/file/d/1nf9E4H1fsOcrkur8pSNOZTTdk_ab3y3S/view), Under Review
 
 ## Extreme Heat
 ## Sea Level Rise
