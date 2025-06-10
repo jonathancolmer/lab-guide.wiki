@@ -1,6 +1,6 @@
 **Disclaimer**: The exact details of this process may change; be sure to cross-check this guide with the instructions you receive from the Census Bureau. In addition, the information below does not encompass all of the SSS steps; rather, these are the important things to remember when going through the process. 
 
-## **Background Information:**
+## **Background Information**
 
 **What is Special Sworn Status (SSS)?**
 * SSS is a designation granted to an individual by the Census Bureau to access confidential microdata. This status allows researchers to access highly specific data, while keeping respondents’ information private.
@@ -11,7 +11,7 @@
 **How do I get started?**
 * Your supervisor will initiate the SSS application process with the Census Bureau. An employee from the Census Bureau will then reach out to you with 1) instructions on how to access and complete the application forms and 2) an invitation to join Kiteworks, a platform for secure file transfers. Follow the Kiteworks instructions thoroughly, filling out all of the required forms.
 
-**Tips for Completing Your Application:**
+## **Tips for Completing Your Application**
 
 **BC-1759 Notarization**
 * To ensure that the notarization process runs smoothly, _bring the BC-1759 form unmarked_ to a local UPS store or Bank (look up notarization places near you). 
