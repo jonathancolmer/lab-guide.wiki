@@ -51,8 +51,8 @@ Before we dive into coding, data cleaning, or regression analysis, it’s worth 
 
 ## Environmental Impacts Frame
 
-* Voorheis et al., (2024) "The Census Environmental Impacts Frame" https://drive.google.com/file/d/14b8HKmq5_0uWMLGzJEsXitvcel_1PkVD/view, Revise & Resubmit, Review of Environmental Economics and Policy
-* Voorheis et al., (2024) "The Privacy-Protected Gridded Environmental Impacts Frame, https://drive.google.com/file/d/1nf9E4H1fsOcrkur8pSNOZTTdk_ab3y3S/view, Under Review
+* Voorheis et al., (2024) ["The Census Environmental Impacts Frame"](https://drive.google.com/file/d/14b8HKmq5_0uWMLGzJEsXitvcel_1PkVD/view), Revise & Resubmit, Review of Environmental Economics and Policy
+* Voorheis et al., (2024) ["The Privacy-Protected Gridded Environmental Impacts Frame](https://drive.google.com/file/d/1nf9E4H1fsOcrkur8pSNOZTTdk_ab3y3S/view), Under Review
 
 ## Extreme Heat
 ## Sea Level Rise
