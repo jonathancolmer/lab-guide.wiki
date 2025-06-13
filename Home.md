@@ -12,4 +12,4 @@ It consists of three parts:
 * Lab Manual – A reference for tools, workflows, and best practices. Reference it as needed when working on tasks. 
 * Appendices – Additional resources, links, and documentation. 
 
-Explore the pages below (and in the sidebar).
+Explore the pages in the sidebar.
