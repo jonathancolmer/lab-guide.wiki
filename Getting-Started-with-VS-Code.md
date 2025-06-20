@@ -136,7 +136,7 @@ VS Code provides built-in debugging capabilities for Python using the **Python D
 
 ## **7\. Working with Stata in VS Code**
 
-VS Code supports Stata scripting via the stataRun and Stata Enhanced extensions. First, confirm that you have Stata installed on your local device, and determine the version (Eg. StataBE, StataSE, or StataMP). 
+VS Code supports Stata scripting via the stataRun and Stata Enhanced extensions. First, confirm that you have Stata installed on your local device, and determine the version (Eg. StataBE, StataSE, or StataMP). PLEASE NOTE THAT NO VERSION OF STATA BE IS COMPATIBLE WITH VS CODE, NO MATTER THE EXTENSION. 
 
 ### **Setting up stataRun**
 
