@@ -7,9 +7,30 @@
 
 # A Philosophy for Working with AI
 
-* treat as a research asssistant
-* don't outsource judgement
-* AI as a collaborator, "best available human": would the best available AI in a particular moment, in a particular place, do a better job solving a problem than the best available human that is actually able to help in a particular situation? 
+To get the most out of AI, adopt an **augmentation mindset**—treat the system as a partner in your research rather than a shortcut to avoid thinking. Key principles include:
+
+- **Treat AI as your research assistant**  
+  Think of the model as a junior RA who can scaffold plans, draft text, crunch data, and suggest ideas. You guide its work, check its reasoning, and integrate its output into your own thinking.
+
+- **Don’t outsource judgment**  
+  AI can expose gaps in your reasoning or surface new angles, but you remain responsible for the conclusions. Always critically evaluate every suggestion, fact, or code snippet it produces.
+
+- **Collaborate, don’t compete**  
+  Ask follow-up questions, refine prompts, and push the model to explain its reasoning. The goal is to leverage “the best available AI” **and** “the best available human” in tandem—choosing whichever is most capable for each subtask.
+
+- **Prompting is thinking**  
+  Crafting clear, specific prompts forces you to articulate exactly what you want. That clarity both improves AI output and sharpens your own understanding of the problem.
+
+- **Question everything**  
+  Treat AI-generated content as provisional. Verify facts, test code, and probe assumptions—just as you would with any research assistant or source.
+
+- **Document the process**  
+  Record your prompts, iterations, and manual edits. Transparency ensures reproducibility and helps teammates understand how AI contributed to the final work.
+
+- **Train it, then check it**  
+  Provide examples and feedback to guide the model’s behavior. But always verify that it hasn’t “hallucinated,” overlooked nuance, or introduced bias.
+
+By combining AI’s pattern-recognition and automation strengths with human judgment, context, and ethics, you’ll produce work that is more accurate, creative, and responsible than either could achieve alone.  
 
 # AI Use in Practice
 ## AI-Augmented RA Task Pipeline  
