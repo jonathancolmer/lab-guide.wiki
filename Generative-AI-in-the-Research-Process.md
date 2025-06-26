@@ -90,6 +90,7 @@ An IDE‐integrated assistant that suggests code completions and snippets in rea
 _Recommended for:_ Any technical language supported in VS Code. 
 
 _Key benefits:_  Reduces boilerplate, seamless debugging, autofills code as it is written.
+
 ---
 
 ### NotebookLM
