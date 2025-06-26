@@ -110,8 +110,8 @@ _Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF an
   > “Summarize the core ideas of this paper in 5 bullet points.”
 
 - **Best Practices:**  
-  > **Validate:** Skim the original document to confirm the bullets capture the main logic, key concepts, and any important nuance.  
-  > **Follow up:** If something seems unclear or missing, ask targeted questions like “Can you expand on the methodology?” or “What assumptions underpin their conclusions?”
+  1. Validate: Skim the original document to confirm the bullets capture the main logic, key concepts, and any important nuance.  
+  2. Follow up: If something seems unclear or missing, ask targeted questions like “Can you expand on the methodology?” or “What assumptions underpin their conclusions?”
 
 ---
 
@@ -125,6 +125,6 @@ _Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF an
   > “I am working with data that has the following structure...can you write Stata/R/python code to do X?”  
 
 - **Best Practices:**  
-  > **Define your goal:** Clearly state your starting point and desired outcome before you prompt.  
-  > **Validate:** Don’t copy-paste blindly; read, test, and step through the generated code.  
-  > **Iterate:** If the first response isn’t quite right, refine your prompt—e.g. “Can you optimize this for large datasets?” or “Can you add error handling?”  
+  1. Define your goal: Clearly state your starting point and desired outcome before you prompt.  
+  2. Validate: Don’t copy-paste blindly; read, test, and step through the generated code.  
+  3. Iterate: If the first response isn’t quite right, refine your prompt—e.g. “Can you optimize this for large datasets?” or “Can you add error handling?”  
