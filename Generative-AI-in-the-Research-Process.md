@@ -109,8 +109,8 @@ _Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF an
 - **Example Prompt:**  
   > “Summarize the core ideas of this paper in 5 bullet points.”
 
-- **Validate:** Skim the original document to confirm the bullets capture the main logic, key concepts, and any important nuance.  
-- **Follow up:** If something seems unclear or missing, ask targeted questions like “Can you expand on the methodology?” or “What assumptions underpin their conclusions?”
+- Skim the original document to confirm the bullets capture the main logic, key concepts, and any important nuance.  
+- If something seems unclear or missing, ask targeted questions like “Can you expand on the methodology?” or “What assumptions underpin their conclusions?”
 
 ---
 
@@ -123,6 +123,6 @@ _Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF an
   > “Please add comments explaining each step.”  
   > “I am working with data that has the following structure...can you write Stata/R/python code to do X?”  
 
-- **Define your goal:** Clearly state your starting point and desired outcome before you prompt.  
-- **Validate:** Don’t copy-paste blindly; read, test, and step through the generated code.  
-- **Iterate:** If the first response isn’t quite right, refine your prompt—e.g. “Can you optimize this for large datasets?” or “Can you add error handling?”  
+- Clearly state your starting point and desired outcome before you prompt.  
+- Don’t copy-paste blindly; read, test, and step through the generated code.  
+- If the first response isn’t quite right, refine your prompt—e.g. “Can you optimize this for large datasets?” or “Can you add error handling?”  
