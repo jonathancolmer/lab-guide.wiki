@@ -56,30 +56,48 @@ Research assistants can work with AI through a structured, iterative workflow:
 
 ---
 
-## Different AIs and Best Uses
+## AI Models and their Best Uses
 
-### ChatGPT 4.0 pro
-A versatile generative LLM that excels at drafting prose, summarizing literature, and explaining code. Use it to brainstorm ideas, generate first drafts of emails or reports, and walk through step-by-step coding questions. Always review its outputs for factual accuracy and refine prompts iteratively.
-BEST: Overall coding questions; it ranked highest out of all chat bots for qualitative coding assistance
+### ChatGPT
+A versatile generative LLM that excels at drafting prose, summarizing literature, and explaining code. Always review its outputs for factual accuracy and refine prompts iteratively.
 
-### Gemini 2.5 flash (pro)
-The AI assistant is a large language model, trained by Google. It is designed to assist with a wide range of tasks by providing information and generating text. Its skills include understanding and responding to natural language queries, generating various creative text formats, and performing tasks like data extraction and code generation based on user instructions and provided contexts.
-BEST: Overleaf (LaTeX)  
-Advantage: Free for students 
+_Recommended for:_ Coding questions -- ranked highest for qualitative coding assistance.
 
-### Claude 
-An LLM designed with an emphasis on safety and conversational clarity. Well-suited for exploratory research conversations, ethical reasoning prompts, and long-form brainstorming. It’s a good complement to ChatGPT when you need additional guardrails against biased or unsafe content.
-BEST: Stata BE
-ADVANTAGE: Claude regular (no subscription) offers limited free usage every day. If you do not want to pay for a coding model but need to figure out an issue, use Claude.
+_Key benefits:_ Contextual awareness across long discussions or documents, fast iteration on drafts and explanations  
 
-### Copilot pro
-An IDE-integrated predictive AI that suggests code completions, snippets, and small functions as you type. Ideal for accelerating routine coding tasks, discovering API usage patterns, and reducing boilerplate. Treat its suggestions as a starting point—read and test every line before committing.
-BEST: Any technical language that partners with VS STUDIO
+---
 
-### NotebookLM  
-A research-focused generative AI built to work with PDFs and notebooks. Use it to ingest papers or slides, generate concise summaries, and cross-reference findings across multiple documents. It shines when you need a first pass at digesting large literatures or building annotated notes.
-BEST: Summarize long texts
-ADVANTAGE: Made by google, so Gemini and Notebook LM can be used hand in hand.
+### Gemini Flash (Pro)
+Google’s general‐purpose assistant, capable of handling natural‐language queries, creative text generation, data extraction, and code generation.
+
+_Recommended for:_  LaTeX / Overleaf support.
+
+_Key benefits:_  Free for students, seamless integration with Google ecosystem.  
+
+---
+
+### Claude
+An LLM tuned for safety and clarity. Great for exploratory research discussions, ethical reasoning, and long‐form brainstorming.
+
+_Recommended for:_ Debugging and explaining Stata code.
+
+_Key benefits:_ Free daily usage without subscription, strong guardrails against biased or unsafe content.  
+
+---
+### Copilot Pro
+An IDE‐integrated assistant that suggests code completions and snippets in real time as you type.
+
+_Recommended for:_ Any technical language supported in VS Code. 
+
+_Key benefits:_  Reduces boilerplate, seamless debugging, autofills code as it is written.
+---
+
+### NotebookLM
+A research‐focused generative AI optimized for ingesting PDFs and notebook files to produce summaries and cross‐document insights.
+
+_Recommended for:_  Summarizing long texts and slide decks.
+
+_Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF and note‐taking integration, generates podcasts based on content (good for studying!).  
 
 ---
 ## Example Use Cases
