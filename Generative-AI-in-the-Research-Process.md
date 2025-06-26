@@ -58,17 +58,28 @@ Research assistants can work with AI through a structured, iterative workflow:
 
 ## Different AIs and Best Uses
 
-### ChatGPT  
+### ChatGPT 4.0 pro
 A versatile generative LLM that excels at drafting prose, summarizing literature, and explaining code. Use it to brainstorm ideas, generate first drafts of emails or reports, and walk through step-by-step coding questions. Always review its outputs for factual accuracy and refine prompts iteratively.
+BEST: Overall coding questions; it ranked highest out of all chat bots for qualitative coding assistance
 
-### Claude  
+### Gemini 2.5 flash (pro)
+The AI assistant is a large language model, trained by Google. It is designed to assist with a wide range of tasks by providing information and generating text. Its skills include understanding and responding to natural language queries, generating various creative text formats, and performing tasks like data extraction and code generation based on user instructions and provided contexts.
+BEST: Overleaf (LaTeX)  
+Advantage: Free for students 
+
+### Claude 
 An LLM designed with an emphasis on safety and conversational clarity. Well-suited for exploratory research conversations, ethical reasoning prompts, and long-form brainstorming. It’s a good complement to ChatGPT when you need additional guardrails against biased or unsafe content.
+BEST: Stata BE
+ADVANTAGE: Claude regular (no subscription) offers limited free usage every day. If you do not want to pay for a coding model but need to figure out an issue, use Claude.
 
-### Copilot  
+### Copilot pro
 An IDE-integrated predictive AI that suggests code completions, snippets, and small functions as you type. Ideal for accelerating routine coding tasks, discovering API usage patterns, and reducing boilerplate. Treat its suggestions as a starting point—read and test every line before committing.
+BEST: Any technical language that partners with VS STUDIO
 
 ### NotebookLM  
 A research-focused generative AI built to work with PDFs and notebooks. Use it to ingest papers or slides, generate concise summaries, and cross-reference findings across multiple documents. It shines when you need a first pass at digesting large literatures or building annotated notes.
+BEST: Summarize long texts
+ADVANTAGE: Made by google, so Gemini and Notebook LM can be used hand in hand.
 
 ---
 ## Example Use Cases
