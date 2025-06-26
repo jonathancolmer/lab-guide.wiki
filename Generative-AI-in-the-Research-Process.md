@@ -16,7 +16,7 @@ To get the most out of AI, adopt an **augmentation mindset**—treat the system 
   AI can expose gaps in your reasoning or surface new angles, but you remain responsible for the conclusions. Always critically evaluate every suggestion, fact, or code snippet it produces.
 
 - **Collaborate, don’t compete**  
-  Ask follow-up questions, refine prompts, and push the model to explain its reasoning. The goal is to leverage “the best available AI” **and** “the best available human” in tandem—choosing whichever is most capable for each subtask.
+  Ask follow-up questions, refine prompts, and push the model to explain its reasoning. Imagine AI as “the best available human.” Whenever the AI can outperform the most capable person you have on hand, make it your collaborator.
 
 - **Prompting is thinking**  
   Crafting clear, specific prompts forces you to articulate exactly what you want. That clarity both improves AI output and sharpens your own understanding of the problem.
