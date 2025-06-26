@@ -12,7 +12,7 @@
    - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki//Getting-Started-with-LaTeX)
    - [R](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-R)
    - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Stata)
-- [Augmenting Research with AI] (https://github.com/jonathancolmer/lab-guide/wiki/Augmenting-Research-with-AI)
+- [Augmenting Research with AI](https://github.com/jonathancolmer/lab-guide/wiki/Augmenting-Research-with-AI)
 
 # Appendices
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
