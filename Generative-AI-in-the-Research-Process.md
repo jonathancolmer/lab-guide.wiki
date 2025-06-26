@@ -1,4 +1,4 @@
-# # What is AI? 
+# What is AI? 
 1. **Rules-Based AI:**  
    Rules-based systems follow explicitly programmed instructions and logical “if–then” rules crafted by experts. Because their decision paths are hardcoded rather than learned, they’re very fast, reliable, and transparent—but also inflexible and unable to adapt beyond their predefined logic.
 
@@ -7,7 +7,8 @@
 
 3. **Generative AI:**  
    Generative AI is what most people think of when they hear “AI.” It uses complex neural networks to learn patterns from massive datasets and then creates new content—whether text, images, or code—based on those learned patterns. While remarkably creative, it can sometimes produce unexpected or “hallucinated” results that must be carefully reviewed.
-# # Role of AI in the Research Process
-# # AI Use in Practice
-## ## Different AIs and Best Uses
-## ## Example Use Cases
+
+# Role of AI in the Research Process
+# AI Use in Practice
+## Different AIs and Best Uses
+## Example Use Cases
