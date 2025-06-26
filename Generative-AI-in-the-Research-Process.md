@@ -52,7 +52,7 @@ Research assistants can work with AI through a structured, iterative workflow:
    Provide targeted feedback and revised prompts to the AI. Repeat multiple rounds of prompting and correction to progressively improve the quality of the result.
 
 6. **Finalize & Document:**  
-   Integrate the AI-generated work into your write-up or codebase. Document your prompts, the AI’s role, and any manual edits you made so that your process remains transparent and reproducible.
+   Integrate the AI-generated work into your write-up or codebase. **Document your prompts, the AI’s role, and any manual edits you made so that your process remains transparent and reproducible.**
 
 ---
 
@@ -103,15 +103,28 @@ _Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF an
 ---
 ## Example Use Cases
 ### Summarizing Literature
-You can use AI as a first pass when digesting large amounts of written material quickly. One might use the following prompt and check:  
-Prompt: Summarize the core ideas of this paper in 5 bullet points.
-Check: Skim. Does the response capture the core logic, key concepts, and nuance? Where there is uncertainty read more deeply.
 
-### Coding Help 
-AI can also be extremely helpful in writing, understanding, and learning how to code. A few potential prompts are: 
-Prompt 1: _What does this code do?_
-Prompt 2: _Please comment the code._
-Prompt 3: _I am working with data that has the following structure$\ldots$ can you write Stata/R/python code to do X._
-Prompt 4: _How do I...?_
-Check:  _Don’t just copy-paste: Read, verify, and check the output._
-Before each task have a clear idea of what your starting point is, and what your end goal is. 
+- **Purpose:** Quickly get a first‐pass synthesis of long papers or articles.
+
+- **Example Prompt:**  
+  > “Summarize the core ideas of this paper in 5 bullet points.”
+
+- **Best Practices:**  
+  1. **Validate:** Skim the original document to confirm the bullets capture the main logic, key concepts, and any important nuance.  
+  2. **Follow up:** If something seems unclear or missing, ask targeted questions like “Can you expand on the methodology?” or “What assumptions underpin their conclusions?”
+
+---
+
+### Coding Help
+
+- **Purpose:** Use AI to understand, document, or generate code, while still owning the final solution.
+
+- **Example Prompts:**  
+  1. “What does this code do?”  
+  2. “Please add comments explaining each step.”  
+  3. “I am working with data that has the following structure...can you write Stata/R/python code to do X?”  
+
+- **Best Practices:**  
+  1. **Define your goal:** Clearly state your starting point and desired outcome before you prompt.  
+  2. **Validate:** Don’t copy-paste blindly; read, test, and step through the generated code.  
+  3. **Iterate:** If the first response isn’t quite right, refine your prompt—e.g. “Can you optimize this for large datasets?” or “Can you add error handling?”  
