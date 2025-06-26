@@ -1,7 +1,7 @@
 # What is AI? 
 1. **Rules-Based AI:** Systems that follow explicitly programmed instructions and logical “if–then” rules crafted by experts. Because these are hardcoded, they are fast, reliable, and transparent — but also inflexible and unable to adapt beyond their predefined logic.
 
-2. **Predictive AI:**  Analyze historical data using statistical and machine-learning techniques to uncover patterns and forecast future outcomes. Trained on labeled datasets, they learn relationships between inputs and outputs, making them invaluable for tasks like demand forecasting, risk assessment, and anomaly detection.
+2. **Predictive AI:**  Analyzes historical data using statistical and machine-learning techniques to uncover patterns and forecast future outcomes. Trained on labeled datasets, they learn relationships between inputs and outputs, making them invaluable for tasks like demand forecasting, risk assessment, and anomaly detection.
 
 3. **Generative AI:** What most people think of when they hear “AI.” It uses complex neural networks to learn patterns from massive datasets and then creates text, images, or code based on those learned patterns.
 
@@ -103,4 +103,15 @@ _Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF an
 ---
 ## Example Use Cases
 ### Summarizing Literature
+You can use AI as a first pass when digesting large amounts of written material quickly. One might use the following prompt and check:  
+Prompt: Summarize the core ideas of this paper in 5 bullet points.
+Check: Skim. Does the response capture the core logic, key concepts, and nuance? Where there is uncertainty read more deeply.
+
 ### Coding Help 
+AI can also be extremely helpful in writing, understanding, and learning how to code. A few potential prompts are: 
+Prompt 1: _What does this code do?_
+Prompt 2: _Please comment the code._
+Prompt 3: _I am working with data that has the following structure$\ldots$ can you write Stata/R/python code to do X._
+Prompt 4: _How do I...?_
+Check:  _Don’t just copy-paste: Read, verify, and check the output._
+Before each task have a clear idea of what your starting point is, and what your end goal is. 
