@@ -156,12 +156,3 @@ In practice, generative AI can be immensely helpful in writing scripts for data 
 2. Enter this outline into a generative AI model, along with all relevant HTML code and links to webpages. When copying HTML, use "copy OuterHTML" to ensure you capture all nested elements. Ask the AI to write the script. 
 3. Test the script and see if it works. 
 4. If the script doesn't work, inspect the sections causing the issue and use AI to troubleshoot by sending it smaller snippets of HTML code relevant to each specific section. 
-
-
-## Further Resources
-
-- [BeautifulSoup Documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
-- [Requests Documentation](https://requests.readthedocs.io/)
-- [Selenium Python Docs](https://selenium-python.readthedocs.io/)
-
-
