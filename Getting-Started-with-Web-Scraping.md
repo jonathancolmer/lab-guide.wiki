@@ -39,6 +39,8 @@ In a typical scraping workflow, `requests.get()` retrieves a page by URL, and th
 - `response.json()` – Parses the response as JSON (if applicable).
 - `requests.post(url, data=...)` – Sends a POST request with form data.
 
+Basic `requests` example code can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/python-example-code/data-scraping/requests-basic-example-code.py).
+
 ### Headers, Cookies, and Sessions
 
 Many websites expect requests to include headers — especially a `User-Agent` — to identify the client making the request. Without these, a request might be blocked or return different content. Headers can be added using the `headers` argument in `requests.get()` or `requests.post()`.
@@ -53,7 +55,7 @@ When making HTTP requests, it's common to encounter issues such as broken links,
 
 Use a `try`/`except` block to catch exceptions like connection errors, timeouts, or invalid responses. The `raise_for_status()` method is useful for catching HTTP errors (like 403 or 500), and the timeout parameter prevents requests from hanging indefinitely.
 
-Example code using `requests` can be found [INSERT LINK HERE].
+Example code with error handling, headers, and sessions can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/python-example-code/data-scraping/requests-sessions-headers-example-code.py).
 
 ---
 
@@ -76,7 +78,7 @@ In a typical data scraping workflow, the process often starts by using a tool li
 - `element.attrs` – Returns all attributes of an element as a dictionary.
 - `soup.prettify()` – Formats the HTML with indentation for easier reading.
 
-Example code using `BeautifulSoup` can be found [INSERT LINK HERE].
+Example code using `BeautifulSoup` can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/python-example-code/data-scraping/beautifulsoup-example-code.py).
 
 ---
 ## Selenium
@@ -104,7 +106,7 @@ In a data scraping workflow, Selenium is typically used when the target webpage 
 - Selenium is slower and more resource-intensive but essential for sites that require interaction to reveal data.
 - A common pattern is to use Selenium to load the page, then pass `driver.page_source` to BeautifulSoup for parsing.
 
-Example code using `Selenium` can be found [INSERT LINK HERE].
+Example code using `Selenium` can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/python-example-code/data-scraping/selenium-example-code.py).
 
 ---
 
