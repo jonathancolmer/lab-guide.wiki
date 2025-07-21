@@ -23,8 +23,6 @@ You can right-click on a webpage and select **“Inspect”** to open the browse
 ---
 ## Requests
 
-## Requests
-
 [Requests](https://docs.python-requests.org/en/latest/) is a Python library for sending HTTP requests and receiving responses. It is commonly used in web scraping to download HTML content from webpages.
 
 In a typical scraping workflow, `requests.get()` retrieves a page by URL, and the response object provides access to the HTML (`response.text`), status code, headers, and more. This HTML can then be parsed with a tool like BeautifulSoup. In addition to retrieving data, `requests.post()` can be used to send data to a server—useful for submitting forms or interacting with APIs.
