@@ -101,7 +101,7 @@ In a data scraping workflow, Selenium is typically used when the target webpage 
 
 - Use **`requests` + `BeautifulSoup`** for static pages where content is directly available in the HTML source.
 - Use **`Selenium`** when content is loaded dynamically via JavaScript, such as after scrolling, clicking, or waiting for API responses.
-- Selenium is slower and more resource-intensive but essential for sites that require interaction to reveal data.
+- Selenium is slower and more resource-intensive but essential for sites that require clicking or scrolling.
 - A common pattern is to use Selenium to load the page, then pass `driver.page_source` to BeautifulSoup for parsing.
 
 Example code using `Selenium` can be found [here](https://github.com/jonathancolmer/lab-guide/blob/main/example-code/python-example-code/data-scraping/selenium-example-code.py).
