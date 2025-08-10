@@ -1,15 +1,19 @@
 # Writing Clean, Replicable, and Efficient Code
 
 ## Why Code Matters
-A couple of decades ago, empirical research required expensive, underpowered computers and large teams. Today, powerful machines, accessible data, and excellent software tools let you replicate work that has won Nobel Prizes — often in an afternoon.  
+A couple of decades ago, empirical research required expensive, underpowered computers and large teams. Today, powerful machines, accessible data, and excellent software tools lets you replicate most classical papers in an afternoon.
 
-Almost all modern economics research involves **coding**: writing clear, unambiguous instructions for a computer. Like a mischievous genie, a computer will interpret instructions literally — any ambiguity leads to errors. Good instructions unlock powerful results.
+Almost all modern economics research involves **coding**: writing clear, unambiguous instructions for a computer. Like "a mischievous genie" (Arthur Turrell), a computer will interpret instructions literally. If your instructions are even slightly ambiguous your work will lead to errors. Get the instructions right though and you can unlock powerful results.
 
-Your code is not just a means to an end. It is part of your research output. Think of yourself as writing **recipes** (scripts, folder structures, documentation) that others can follow, not serving one-off meals. Good recipes help future collaborators — and your future self — reproduce and build on the work.
+Your code is not just a means to an end. It is part of your research output and as much an end as the paper itself.
 
+Think of yourself as writing **recipes** (scripts, folder structures, documentation) that others can follow to create excellent **meals** (high-quality research papers). An excellent RA is a great recipe writer not a great chef. Good recipes help future collaborators —- and your future self —- reproduce and build on the work.
+
+https://www.youtube.com/watch?v=XWe4iohhmIw
 ---
 
 ## General Principles
+
 For collaborative or long-term projects, **consistency is key**:
 - Organize files in a logical, documented structure.
 - Agree on naming conventions and stick to them.
@@ -23,9 +27,15 @@ Short-lived personal projects can be less formal, but good habits pay off.
 - Organized file and folder structures.
 - Consistent formatting and style.
 - Descriptive names for files, variables, and functions.
-- Avoid repetition (“DRY”: Don’t Repeat Yourself).
+- Minimal repetition (“DRY”: Don’t Repeat Yourself).
 - Clear logical flow: one main task per script or function.
 - Modular structure: distinct components with clear inputs and outputs.
+
+## Feelings to Avoid
+
+<img width="1085" height="1043" alt="xkcd_1" src="https://github.com/user-attachments/assets/59f85a89-989d-4f0c-aaea-30b637cfd835" />
+
+<img width="1506" height="539" alt="xkcd_2" src="https://github.com/user-attachments/assets/75ce9899-a2db-494c-a381-5b9fcd366f81" />
 
 ---
 
