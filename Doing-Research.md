@@ -46,18 +46,20 @@ You might enter at any stage — and loop back when things change.
 You often won’t see the whole path ahead — only the next steps. Keep moving.
 
 ### Work on Yourself
-Your productivity is a function of your energy, skills, and focus. Both hard and soft skills matter. Aim to operate close to your own "Production Possibility Frontier" (this will evolve over time).
+Your productivity is a function of your energy, skills, and focus. Both hard and soft skills matter. Your "production possibility frontier" will develop over time.
 
 ### Compound Knowledge
 Small, consistent improvements build long-term capability. Work smart, not just hard.
 
 ### Don’t Pretend
-Saying “I don’t know” is fine — it’s an opportunity to learn. Curiosity beats looking smart. There are diminishing returns to smart. 
+Don't cap your potential by worrying about looking smart. At this stage everyone is smart, it's what got you an interview. Differences in output come from differences in hours worked and what is done within those hours. Efficiency and hard work are observationally equivalent. Hard work and efficiency is an unbeatable combination.
 
-At this stage everyone is smart, it's what got you an interview. Differences in output come from differences in hours worked and what is done within those hours. Efficiency and hard work are observationally equivalent. Hard work and efficiency is an unbeatable combination.
+Saying “I don’t know” is an opportunity to find out. 
+
+Curiosity is more important than smart.
 
 ### Embrace Uncertainty
-If we already knew the answer, it wouldn’t be research. Hold confidence and doubt in balance.
+If we already knew the answer, it wouldn’t be research. You have to become comfortable working with incomplete information. You are looking for resolution. Until then, bewilderment and perplexity (tension) is the common state of being. 
 
 ---
 
@@ -70,7 +72,7 @@ If we already knew the answer, it wouldn’t be research. Hold confidence and do
 - Build in breaks  
 - Review weekly: What worked? What didn’t?  
 
-### Avoid Procrastination
+### Avoid Procrastination (good luck...)
 - Break large tasks into smaller steps  
 - Start each day with a written plan and priorities  
 - Use the **Two-Minute Rule**: do it now if it takes <2 min  
@@ -87,18 +89,18 @@ If we already knew the answer, it wouldn’t be research. Hold confidence and do
 ---
 
 ## 6. The Three Zones of Thinking and Working
-1. **Creative Zone** – Insight, autonomy, problem-solving; needs space and low urgency  
-2. **Engine Room Zone** – Focused task completion; moderate pressure, clear goals  
-3. **Crunch Zone** – High stress, short-term fixes; avoid living here  
+Zone 1. **Creative Zone** – generating ideas, design, problem-solving, writing; needs space and low urgency  
+Zone 2. **Engine Room Zone** – Focused, goal-oriented, and deliberate. We're completing tasks. moderate pressure, clear goals  
+Zone 3. **Crunch Zone** – High stress, short-term fixes, reactive, scrambling, tight deadlines; avoid living here.
 
-RAs will mostly be in Zone 2. Zone 1 needs intentional space. Zone 3 is sometimes unavoidable — when it happens, we triage together and debrief.
+You will mostly be in Zone 2. Zone 1 needs intentional space. Zone 3 is sometimes unavoidable — when it happens, we triage together and debrief after.
 
 ---
 
 ## 7. Working with Others
 
 ### Managing Up
-Proactively align your work with your PI’s expectations. Good communication improves research quality and job satisfaction.
+Proactively align your work with expectations. Good communication improves research quality and job satisfaction.
 
 ### Effective Communication
 - **Regular updates** — share progress and challenges  
