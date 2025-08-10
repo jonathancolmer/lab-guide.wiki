@@ -33,9 +33,9 @@ Short-lived personal projects can be less formal, but good habits pay off.
 
 ## Feelings to Avoid
 
-<img width="1085" height="1043" alt="xkcd_1" src="https://imgs.xkcd.com/comics/code_quality_2.png" />
+<img width="700" alt="xkcd_1" src="https://imgs.xkcd.com/comics/code_quality_2.png" />
 
-<img width="1506" height="539" alt="xkcd_2" src="https://imgs.xkcd.com/comics/code_quality.png" />
+<img width="700" alt="xkcd_2" src="https://imgs.xkcd.com/comics/code_quality.png" />
 
 ---
 
