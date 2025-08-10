@@ -52,7 +52,9 @@ Your productivity is a function of your energy, skills, and focus. Both hard and
 Small, consistent improvements build long-term capability. Work smart, not just hard.
 
 ### Don’t Pretend
-Saying “I don’t know” is fine — it’s an opportunity to learn. Curiosity beats looking smart. There are diminishing returns to smart. In grad school everyone is smart (the distribution is very compressed) --- working hard and effectively is what matters. 
+Saying “I don’t know” is fine — it’s an opportunity to learn. Curiosity beats looking smart. There are diminishing returns to smart. 
+
+At this stage everyone is smart, it's what got you an interview. Differences in output come from differences in hours worked and what is done within those hours. Efficiency and hard work are observationally equivalent. Hard work and efficiency is an unbeatable combination.
 
 ### Embrace Uncertainty
 If we already knew the answer, it wouldn’t be research. Hold confidence and doubt in balance.
