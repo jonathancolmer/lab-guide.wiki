@@ -16,5 +16,7 @@ The following pages provide more detail on how to get started:
      * Web scraping is the process of extracting data from websites using automated scripts. It can be used to collect datasets not available in standard formats.
 * [High Performance Computing]()
      * High Performance Computing (HPC) provides access to powerful computing clusters for running large-scale or computationally intensive analyses.
+* [Reading Academic Papers](https://github.com/jonathancolmer/lab-guide/wiki/Reading-Academic-Papers)
+     * A guide to reading with purpose, asking the right questions, and using tools to annotate, organize, and synthesize academic work.
 * [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
      * A literature review systematically surveys and synthesizes existing research to provide context, identify gaps, and position your work in the broader academic conversation.
