@@ -1,4 +1,7 @@
 The following pages detail how to get set up and running:
+
+* [Github](https://github.com/jonathancolmer/lab-guide/wiki/Git)
+     * 
 * [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-VS-Code)
      * Visual Studio Code (VS Code) is a lightweight source code editor that supports debugging, version control with Git, and multiple programming languages, including Python, Stata, R, and LaTeX.
 * [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki//Getting-Started-with-LaTeX)
