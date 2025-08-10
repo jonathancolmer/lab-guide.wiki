@@ -10,7 +10,7 @@
 - [Workflow & Toolkit](https://github.com/jonathancolmer/lab-guide/wiki/Workflow)
 - [Writing Clean, Clear, and Efficient Code](https://github.com/jonathancolmer/lab-guide/wiki/Coding)
 - [Augmenting Research with AI](https://github.com/jonathancolmer/lab-guide/wiki/Augmenting-Research-with-AI)
-- [More Detailed Guides](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started)
+- [Getting Started](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started)
    - [Git](https://github.com/jonathancolmer/lab-guide/wiki/Git)
    - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-VS-Code)
    - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki//Getting-Started-with-LaTeX)
