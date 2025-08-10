@@ -1,7 +1,7 @@
 The following pages provide more detail on how to get set up and running:
 
 * [Github](https://github.com/jonathancolmer/lab-guide/wiki/Git)
-     * 
+     * GitHub is a platform for version control and collaboration using Git. It allows you to store, share, and track changes to code, data, and documents. We use GitHub to manage research projects, collaborate with others, and ensure all changes are documented and reversible.
 * [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-VS-Code)
      * Visual Studio Code (VS Code) is a lightweight source code editor that supports debugging, version control with Git, and multiple programming languages, including Python, Stata, R, and LaTeX.
 * [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki//Getting-Started-with-LaTeX)
@@ -9,8 +9,12 @@ The following pages provide more detail on how to get set up and running:
 * [R](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-R)
      * R is an open-source programming language and environment designed specifically for statistical computing and graphics. It is often used for data cleaning, running regressions, and creating figures.
 * [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Stata)
-     * Stata is widely used in economics and social sciences for data cleaning, analysis, and visualization. This guide will get you up and running quickly.
-* [Quarto]()
-* [Web Scraping]()
+     * Stata is widely used in economics and social sciences for data cleaning, analysis, and visualization.
+* [Quarto](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Quarto)
+     * Quarto is an open-source publishing system for creating reproducible documents, reports, and presentations from R, Python, or other languages. It integrates code, results, and narrative text into a single document, making it ideal for reproducible research workflows.
+* [Web Scraping](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Web-Scraping)
+     * Web scraping is the process of extracting data from websites using automated scripts. It can be used to collect datasets not available in standard formats.
 * [High Performance Computing]()
-* [Conducting a Literature Review]()
+     * High Performance Computing (HPC) provides access to powerful computing clusters for running large-scale or computationally intensive analyses.
+* [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
+     * A literature review systematically surveys and synthesizes existing research to provide context, identify gaps, and position your work in the broader academic conversation.
