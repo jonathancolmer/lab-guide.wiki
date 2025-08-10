@@ -19,6 +19,7 @@
    - [Quarto](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Quarto)
    - [Web Scraping](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Web-Scraping)
    - [HPC and Rivanna](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-High%E2%80%90Powered-Computing-with-Rivanna)
+   - [Reading Academic Papers](https://github.com/jonathancolmer/lab-guide/wiki/Reading-Academic-Papers)
    - [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
 
 # Appendices
