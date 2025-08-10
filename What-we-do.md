@@ -24,7 +24,8 @@ We take a data-driven approach to understanding the answers to these questions. 
 
 ## Truth 
 
-What is true? 
+**What is true?**
+ 
 - Not what feels true. 
 - Not what we hope is true.
 - Not what we can persuade others to believe.
