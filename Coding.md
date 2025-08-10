@@ -35,7 +35,7 @@ Short-lived personal projects can be less formal, but good habits pay off.
 
 <img width="1085" height="1043" alt="xkcd_1" src="https://github.com/user-attachments/assets/59f85a89-989d-4f0c-aaea-30b637cfd835" />
 
-<img width="1506" height="539" alt="xkcd_2" src="https://github.com/user-attachments/assets/75ce9899-a2db-494c-a381-5b9fcd366f81" />
+<img width="1506" height="539" alt="xkcd_2" src="https://imgs.xkcd.com/comics/code_quality.png" />
 
 ---
 
