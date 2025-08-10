@@ -60,7 +60,7 @@ We recommend the installing the following extensions:
 
 Additional Information on managing extensions using VSCode’s extension marketplace can be found [here.](https://code.visualstudio.com/docs/editor/extension-marketplace#:~:text=You%20can%20browse%20and%20install,on%20the%20VS%20Code%20Marketplace.) 
 
-## Using GitHub Copilot
+## **4\.Using GitHub Copilot**
 
 GitHub Copilot is an AI code assistant that can suggest code, functions, and documentation as you type. It can be especially useful for speeding up routine coding tasks, learning new libraries, and drafting boilerplate code.
 
@@ -70,7 +70,7 @@ If you have an .edu email address, you can get Copilot for free via the [GitHub 
 
 ---
 
-## **4\. Working with Git in VS Code**
+## **5\. Working with Git in VS Code**
 
 Version control is essential for collaborative projects, and VS Code has built-in Git support.
 
@@ -92,7 +92,7 @@ Version control is essential for collaborative projects, and VS Code has built-i
 
 ---
 
-## **5\. Working with LaTeX in VS Code**
+## **6\. Working with LaTeX in VS Code**
 
 VS Code supports LaTeX via the **LaTeX Workshop** extension. In order to run LaTeX in VSCode, you must have a locally installed compiler. Instructions can be found here. 
 
@@ -115,7 +115,7 @@ VS Code supports LaTeX via the **LaTeX Workshop** extension. In order to run LaT
 
 ---
 
-## **6\. Working with Python in VS Code**
+## **7\. Working with Python in VS Code**
 
 VS Code is an excellent Python editor with support for virtual environments, debugging, and Jupyter notebooks.
 
@@ -153,7 +153,7 @@ VS Code provides built-in debugging capabilities for Python using the **Python D
 
 ---
 
-## **7\. Working with Stata in VS Code**
+## **8\. Working with Stata in VS Code**
 
 VS Code supports Stata scripting via the stataRun and Stata Enhanced extensions. First, confirm that you have Stata installed on your local device, and determine the version (Eg. StataBE, StataSE, or StataMP). StataBE is not supported. 
 
@@ -183,7 +183,7 @@ Run the Stata script using:
 
 ---
 
-## **8\. Working with R in VS Code**
+## **9\. Working with R in VS Code**
 
 For R development, VS Code provides an integrated terminal and enhanced support via extensions.
 
