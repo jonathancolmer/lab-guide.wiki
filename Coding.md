@@ -41,16 +41,19 @@ Short-lived personal projects can be less formal, but good habits pay off.
 ---
 
 ## Folder and File Structure
-A typical project might include:
-- **code/**: split into modules (e.g., `tidy`, `clean`, `map`) with numbered scripts (`01_`, `02_`…) to indicate execution order.
-- A **README.md** at each level explaining what to run, in what order, and what each script does.
-- A **master script** to run the full workflow in sequence.
-- Optional: a **global paths script** to define all file paths in one place.
+A good system of folder organization is essential. 
+
+- **code/**: split into modules with numbered scripts (`01_`, `02_`…) to indicate execution order. 
+- Each module should have a `00_setup file` where directories and programs are installed up front. This is the only file that someone should have to edit and run the entire module. This will act as the master script for the module.
+- A **README.md** file should be created for the project. We use the AEA data editor template (https://aeadataeditor.github.io/posts/2020-12-08-template-readme) 
+- Each script should also contain a "Dear reader" README file, explaining the code and what it does. It should be titled in the same way as the script, e.g., `01_*_README.txt`. CoPilot can be very effective for drafting the structure of these files. This is not a substitute for you checking and thinking about whether the documentation is sufficient.
+
 
 Within scripts:
 - Start with a **preamble**: file name, author, purpose, date updated, inputs, and outputs.
 - Load inputs at the top, save outputs at the end.
 - Keep scripts short enough to follow but long enough to do the job — if it’s 1,000+ lines, reconsider structure.
+- All scripts should be clearly documented. CoPilot can be very effective for drafting comments. This is not a substitute for you checking and thinking about whether the comments are sufficient.
 
 ---
 
