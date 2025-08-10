@@ -46,12 +46,25 @@ A good system of folder organization is essential.
 - **code/**: split into modules with numbered scripts (`01_`, `02_`…) to indicate execution order. 
 - Each module should have a `00_setup file` where directories and programs are installed up front. This is the only file that someone should have to edit and run the entire module. This will act as the master script for the module.
 - A **README.md** file should be created for the project. We use the AEA data editor template (https://aeadataeditor.github.io/posts/2020-12-08-template-readme) 
+- Each module should also have a **module_README.md** file that explains what the module does.
 - Each script should also contain a "Dear reader" README file, explaining the code and what it does. It should be titled in the same way as the script, e.g., `01_*_README.txt`. CoPilot can be very effective for drafting the structure of these files. This is not a substitute for you checking and thinking about whether the documentation is sufficient.
-
 
 Within scripts:
 - Start with a **preamble**: file name, author, purpose, date updated, inputs, and outputs.
 - Load inputs at the top, save outputs at the end.
+
+/*==============================================================================
+FILE NAME: Create_Air_Panel.do
+AUTHOR: Marina Starikovsky
+PURPOSE: This .do file creates Air_Panel dataset used in analysis.
+INPUTS: NSR_Permits_Clean.dta, TitleV_Permits_Clean.dta, facility_characteristics.dta,
+Investigations_Clean.dta, IN_vio_cat.dta, Notice_of_Violation_Clean.dta Enforcements_Clean.dta, incidents.dta, industry_air_complaints.dta, incidents_clean.dta,
+county complaints.dta, county air complaints.dta, region complaints.dta, region air complaints.dta, area complaints.dta, area air complaints.dta, Emissions_events.dta
+OUTPUTS: Panel_inv_cat.dta, SIC_2digit`X'_panel.dta, Air_Panel.dta
+UPDATED: 9 July 2025
+==============================================================================*/
+
+
 - Keep scripts short enough to follow but long enough to do the job — if it’s 1,000+ lines, reconsider structure.
 - All scripts should be clearly documented. CoPilot can be very effective for drafting comments. This is not a substitute for you checking and thinking about whether the comments are sufficient.
 
