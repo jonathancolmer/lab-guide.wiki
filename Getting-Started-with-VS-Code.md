@@ -36,14 +36,24 @@ We recommend the installing the following extensions:
   * Developer: Microsoft  
 * **PyLance**   
   * Developer: Microsoft  
+* **Jupyter**
+  * Developer: Microsoft
+* **GitHub Copilot**
+  * Developer: GitHub
 * **stataRun**  
   * Developer: Yeaoh Media Inc.  
 * **Stata Enhanced**  
   * Developer: Kyle Barron  
 * **R**   
-  * Developer: REditorSupport  
+  * Developer: REditorSupport
+* **R Extension Pack**
+  * Developer: Yuki Ueda
+* ** R Debugger**
+  * Developer: R Debugger
 * **LaTeX Workshop**  
   * Developer: James Yu
+* ** Quarto**
+  * Developer: Quarto
 * **Rewrap Revived**
   * Developer: Drew Nutter
 
