@@ -137,11 +137,23 @@ From Jed Kolko’s reflections:
 
 ## 3. Writing Matters ([Feld et al., 2024](https://www.sciencedirect.com/science/article/pii/S0167268123004225))
 
-**Study:** The impact of writing quality on economists’ perceptions of academic papers.  
-- 30 papers, each with original and language-edited versions.  
-- Experts judged writing quality; economists judged academic quality.  
-- Treatment involved ~12 hours of editing per paper.  
-- Editing improved structure, style, and clarity — and economists rated edited papers more highly.
+**Study:** Investigates the impact of writing quality on economists’ perceptions of academic papers.  
+- **Sample:** 30 economics papers, each prepared in both an original version and a professionally language-edited version.  
+- **Writing Quality Assessment:** 18 writing experts evaluated papers for clarity, structure, and style.  
+- **Academic Quality Assessment:** 30 economists evaluated papers for overall quality and contribution.  
+
+**Randomization Design:**
+- Each expert evaluated 5 papers in their original form and 5 in edited form (no expert saw both versions of the same paper).  
+- Each economist evaluated 5 papers in their original form and 5 in edited form (again, no one saw both versions of the same paper).  
+- No participants were told that some papers had been edited.  
+- This ensured that any differences in evaluations could be attributed to writing quality alone.
+
+**Treatment:**  
+- Editing involved ~12 hours per paper, improving structure, polishing sentences and word choice, and confirming with authors that meaning was retained.
+
+**Key Findings:**  
+- Edited papers were rated higher for writing quality.  
+- Economists also rated the **academic quality** of edited papers higher — even though the underlying content was unchanged.
 
 ---
 
