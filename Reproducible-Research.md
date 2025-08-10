@@ -1,6 +1,6 @@
 # Fundamentals of Reproducible Research
 
-Reproducibility is essential in economics and social science research. It ensures that results can be independently verified, extended, and trusted — both by others and by your future self. This page explains why reproducibility matters in our lab, what it looks like in practice, and how to make it part of your day-to-day workflow.
+Reproducibility is essential. It ensures that results can be independently verified, extended, and trusted — both by others and by your future self. This page explains why reproducibility matters in our lab, what it looks like in practice, and how to make it part of your day-to-day workflow.
 
 ---
 
