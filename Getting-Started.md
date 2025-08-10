@@ -21,5 +21,5 @@ The following pages provide more detail on how to get started:
 * [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
      * A literature review systematically surveys and synthesizes existing research to provide context, identify gaps, and position your work in the broader academic conversation.
 * [Writing for Academic and Policy Audiences](https://github.com/jonathancolmer/lab-guide/wiki/Writing-for-Academic-and-Policy-Audiences)
-     * Guidance on crafting clear, persuasive writing for scholarly publications and translating research effectively for policy audiences.
+     * Guidance on crafting clear, precise writing for scholarly publications and translating research effectively for policy audiences.
 
