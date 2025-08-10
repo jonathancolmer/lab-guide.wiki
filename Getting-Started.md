@@ -1,4 +1,4 @@
-The following pages detail how to get set up and running:
+The following pages provide more detail on how to get set up and running:
 
 * [Github](https://github.com/jonathancolmer/lab-guide/wiki/Git)
      * 
