@@ -5,6 +5,7 @@
    - [SSS Application Guidelines](https://github.com/jonathancolmer/lab-guide/wiki/SSS-Application-Guidelines)
 
 # Lab Manual
+- [Doing Research](https://github.com/jonathancolmer/lab-guide/wiki/Doing-Research)
 - [Fundamentals of Reproducible Research](https://github.com/jonathancolmer/lab-guide/wiki/Reproducible-Research)
 - [Workflow & Toolkit](https://github.com/jonathancolmer/lab-guide/wiki/Workflow)
 - [Writing Clean, Clear, and Efficient Code](https://github.com/jonathancolmer/lab-guide/wiki/Coding)
