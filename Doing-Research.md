@@ -2,6 +2,7 @@
 
 ## 1. Overview
 Research is messy, iterative, and human. The goal here is to give you practical guidance on how projects get built, where they can fall apart, and how you can do great work.  
+
 Your role is both technical and collaborative — from data wrangling to problem-solving to communicating progress.
 
 ---
