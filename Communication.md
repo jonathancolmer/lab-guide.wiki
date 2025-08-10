@@ -1,5 +1,5 @@
 # Slack
-Slack is our platform for communication with other members of the lab. You will use it to communicate with both your peers and Jonathan; often to ask questions and share brief updates.
+Slack is our main platform for communication with other members of the lab. You will use it to communicate with both your peers and Jonathan; often to ask questions and share brief updates.
 
 ## Slack Installation
 1. Install slack using [this link for Windows](https://slack.com/intl/en-gb/downloads/windows) or [this link for Mac](https://slack.com/downloads/mac). 
@@ -49,7 +49,7 @@ that participants are reminded that they need to attend and to ensure participan
 are prepared to discuss the agenda.
 
 ## Scheduling Zoom Meetings Using Outlook
-It is best to send meeting invites through Outlook since this will attach it to each participant's email calendar. Many professionals rely on their email calendars to keep track of their commitments, so it is important to send out meeting invites in a timely fashion so all participants are aware of the meeting. To schedule a meeting on Outlook with an attached Zoom link:
+It is best to send meeting invites through Outlook since this will attach it to each participant's email calendar. Many people rely on their email calendars to keep track of their commitments, so it is important to send out meeting invites in a timely fashion so all participants are aware of the meeting. To schedule a meeting on Outlook with an attached Zoom link:
 1. Install the [Zoom for Outlook add-in](https://appsource.microsoft.com/en-us/product/office/WA104381712?tab=Overview)
 2. Open Outlook and navigate to the calendar tab, the second option located in the sidebar on the left side of the screen.
 3. Click the blue "New Event" box in the upper left corner of the screen.
@@ -63,4 +63,6 @@ It is best to send meeting invites through Outlook since this will attach it to 
 Taking meeting notes is a crucial professional skill, and something that is expected. 
 * Record the title of the meeting, the date, and the participants (and their roles, if necessary)
 * If the meeting has the agenda, use that agenda to make an outline for the notes and fill in the details discussed on each topic
-* Zoom "Meeting Summary" tool is helpful for checking your notes, though it should not be relied upon for accuracy. 
+* Include an overall summary, key points, action items for each member, and remaining questions.
+* The Zoom "Meeting Summary" tool is helpful for checking your notes, though it should not be relied upon for accuracy. 
+* The ChatGPT App allows you to record audio from your desktop, and provide meeting summaries, which is also helpful for providing structure to your notes.
