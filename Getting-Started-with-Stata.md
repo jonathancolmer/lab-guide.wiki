@@ -6,9 +6,7 @@ Stata is widely used in economics and social sciences for data cleaning, analysi
 
 ### **Installation**
 
-If you don’t have a license to run Stata on your local device, reach out to us and we can help you get set up. We recommend purchasing the 6-month Stata BE license at a student rate ([https://www.stata.com/order/new/edu/profplus/student-pricing/](https://www.stata.com/order/new/edu/profplus/student-pricing/)). It is the most affordable option and should be sufficient for your work. 
-
-When your order for the stata license has been processed you will receive an email with your license and Activation Key documents. 
+If you don’t have a license to run Stata on your local device, reach out to us and we can help you get set up. 
 
 To install Stata:
 
@@ -20,8 +18,7 @@ To install Stata:
 
 #### **Running Code:**
 
-* **Command Window:** Type one command at a time and hit Return.  
-* **Do-Files:** Scripts with multiple lines of code. Saves your work and makes it easy to rerun. We recommend doing all of your coding in do-files.
+* **Do-Files:** Do all of your coding in do-files.
 
 **Running Do-Files:**  
 Depending on which mode you prefer you can run a do-file in a few different ways:
