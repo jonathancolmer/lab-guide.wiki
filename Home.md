@@ -8,8 +8,7 @@ This wiki is your guide to how we work in the lab — what tools we use, how we 
 
 It consists of three parts:
 
-* Orientation – An introduction to the lab intended to be read from front-to-back. 
+* Orientation – An introduction to the lab.
 * Lab Manual – A reference for tools, workflows, and best practices. Reference it as needed when working on tasks. 
-* Appendices – Additional resources, links, and documentation. 
 
 Explore the pages in the sidebar.
