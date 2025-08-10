@@ -50,9 +50,9 @@ A good system of folder organization is essential.
 - Each script should also contain a "Dear reader" README file, explaining the code and what it does. It should be titled in the same way as the script, e.g., `01_*_README.txt`. CoPilot can be very effective for drafting the structure of these files. This is not a substitute for you checking and thinking about whether the documentation is sufficient.
 
 Within scripts:
-- Start with a **preamble**: file name, author, purpose, date updated, inputs, and outputs.
-- Load inputs at the top, save outputs at the end.
+Within 30 seconds of opening a script the reader should know, the reason it exists, last update, inputs, and outputs.
 
+- Start with a **preamble**: file name, author, purpose, date updated, inputs, and outputs.
 <pre>
 /*==============================================================================
 FILE NAME: Create_Air_Panel.do
@@ -65,7 +65,7 @@ CREATED: 9 August 2024
 UPDATED: 9 July 2025
 ==============================================================================*/
 </pre>
-
+- Load inputs at the top, save outputs at the end.
 - Keep scripts short enough to follow but long enough to do the job — if it’s 1,000+ lines, reconsider structure.
 - All scripts should be clearly documented. CoPilot can be very effective for drafting comments. This is not a substitute for you checking and thinking about whether the comments are sufficient.
 
@@ -95,7 +95,7 @@ Readable code is easier to debug, share, and maintain:
 - Automate everything with scripts — avoid manual steps.
 - Document your workflow in READMEs and comments.
 - Use version control (Git).
-- Use package managers or virtual environments for reproducible dependencies.
+- Use package managers or virtual environments for reproducible dependencies. Projects can last years and packages may change or be updated. We should know that R version 4.1 was used and what versions of each package was used. The replication package should be frozen in time.
 - Make projects “one-click” runnable from the master script.
 
 ---
