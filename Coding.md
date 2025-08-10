@@ -1,8 +1,7 @@
 # Writing Clean, Replicable, and Efficient Code
 
 ## Why Code Matters
-We’re working in the best time in history to study economics.  
-A few decades ago, empirical research required expensive, underpowered computers and large RA teams. Today, powerful machines, accessible data, and excellent software tools let you replicate work that once won Nobel Prizes — often in an afternoon.  
+A couple of decades ago, empirical research required expensive, underpowered computers and large teams. Today, powerful machines, accessible data, and excellent software tools let you replicate work that has won Nobel Prizes — often in an afternoon.  
 
 Almost all modern economics research involves **coding**: writing clear, unambiguous instructions for a computer. Like a mischievous genie, a computer will interpret instructions literally — any ambiguity leads to errors. Good instructions unlock powerful results.
 
