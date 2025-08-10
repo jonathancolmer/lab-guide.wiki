@@ -45,13 +45,13 @@ You might enter at any stage — and loop back when things change.
 You often won’t see the whole path ahead — only the next steps. Keep moving.
 
 ### Work on Yourself
-Your productivity is a function of your energy, skills, and focus. Both hard and soft skills matter. Aim to operate close to your own **Production Possibility Frontier**.
+Your productivity is a function of your energy, skills, and focus. Both hard and soft skills matter. Aim to operate close to your own "Production Possibility Frontier" (this will evolve over time).
 
 ### Compound Knowledge
 Small, consistent improvements build long-term capability. Work smart, not just hard.
 
 ### Don’t Pretend
-Saying “I don’t know” is fine — it’s an opportunity to learn. Curiosity beats looking smart.
+Saying “I don’t know” is fine — it’s an opportunity to learn. Curiosity beats looking smart. There are diminishing returns to smart. In grad school everyone is smart (the distribution is very compressed) --- working hard and effectively is what matters. 
 
 ### Embrace Uncertainty
 If we already knew the answer, it wouldn’t be research. Hold confidence and doubt in balance.
