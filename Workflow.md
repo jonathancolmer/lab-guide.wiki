@@ -4,20 +4,28 @@ This page outlines the tools we use and how we use them. All team members are ex
 
 ## Communication and Coordination 
 ### Slack (Communication & Ideas)
-Slack is our central hub for team communication.
+Slack is our main tool for communication.
+
+**Why Slack?** 
+* It streamlines communications and is less formal than email. 
+* It supports file sharing and integrations. 
+* It offers a searchable message history and threaded discussions.
+
+**How we use it:** 
 * Use channels for topic-specific discussions (e.g., #general, #research, #projectQ)
 * Use DMs for quick clarifications
 * Share early-stage ideas, links, or quick questions
-* Threads help maintain organized, searchable conversations
+* Use threads to maintain organized, searchable conversations.
+* Please use make one point or question per post so we can thread discussions effectively.
 * Speak face-to-face when it is possible and more efficient to do so.
 
 ### Todoist (Task Management)
-Keep track of tasks using Todoist.
-* Write your tasks with due dates and priorities
-* Jonathan may assign tasks to you as well, but most of the time you are responsible for posting tasks
+This is the tool we use for organizing and tracking tasks. 
+* Write your tasks including self-assigned and adjustable deadlines and priorities. 
+* Jonathan may assign tasks to you as well, but most of the time you are responsible for posting tasks.
 * Break larger tasks into subtasks
 * Use comments to share updates and attach files
-* When a task is finished create a task for Jonathan to look at the work and sign off.
+* When a task is finished create a task and assign it to Jonathan to look at the work and sign off.
 * Track your own work on your personal board
 
 ## Code and Analysis
@@ -25,13 +33,13 @@ Keep track of tasks using Todoist.
 * We primarily use R and Stata. 
 * We occasionally use Python.
 * Clear, organized, commented code is necessary whatever language is being used. 
-* README files should be created for each script.
+* "Dear reader" README files should be created for each script.
 
 ### IDE: VS Code
 We recommend VS Code for writing and managing code across languages.
 * Supports R, Python, Stata, LaTeX, Markdown, and Git integration.
 * Use extensions such as stataRun, R, and Python.
-* Co-Pilot is your friend.
+* Co-Pilot is your friend, but remember that it is a productivity tool, not a shortcut for thinking.
 * You may also want to explore Cursor, an AI-enhanced version of VS Code.
 
 ### Version Control: Git + GitHub
