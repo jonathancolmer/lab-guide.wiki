@@ -1,4 +1,5 @@
-Visual Studio Code (VS Code) is a lightweight source code editor that supports debugging, version control with Git, and multiple programming languages, including Python, Stata, R, and LaTeX. 
+# Why We Use VS Code
+VS Code is our lab’s default editor for code and reproducible research because it supports all our main languages (Python, R, Stata, LaTeX), integrates with Git for version control, and works across operating systems. This guide will walk you through installing VS Code, setting it up for our workflows, and adding the extensions we use most. It’s not exhaustive—VS Code has far more features—but it covers the essentials for getting productive quickly.
 
 ---
 
@@ -58,6 +59,14 @@ We recommend the installing the following extensions:
   * Developer: Drew Nutter
 
 Additional Information on managing extensions using VSCode’s extension marketplace can be found [here.](https://code.visualstudio.com/docs/editor/extension-marketplace#:~:text=You%20can%20browse%20and%20install,on%20the%20VS%20Code%20Marketplace.) 
+
+## Using GitHub Copilot
+
+GitHub Copilot is an AI code assistant that can suggest code, functions, and documentation as you type. It can be especially useful for speeding up routine coding tasks, learning new libraries, and drafting boilerplate code.
+
+If you have an .edu email address, you can get Copilot for free via the [GitHub Student/Teacher Benefits Program](https://education.github.com/benefits).
+ - Sign in to GitHub, apply for the education benefits, and once approved, enable Copilot in your GitHub account settings.
+ - Use Copilot as a helper, not a source of truth -- always read and understand the code before running it. It is a productivity tool, not a shortcut for thinking.
 
 ---
 
@@ -146,7 +155,7 @@ VS Code provides built-in debugging capabilities for Python using the **Python D
 
 ## **7\. Working with Stata in VS Code**
 
-VS Code supports Stata scripting via the stataRun and Stata Enhanced extensions. First, confirm that you have Stata installed on your local device, and determine the version (Eg. StataBE, StataSE, or StataMP). PLEASE NOTE THAT NO VERSION OF STATA BE IS COMPATIBLE WITH VS CODE, NO MATTER THE EXTENSION. 
+VS Code supports Stata scripting via the stataRun and Stata Enhanced extensions. First, confirm that you have Stata installed on your local device, and determine the version (Eg. StataBE, StataSE, or StataMP). StataBE is not supported. 
 
 ### **Setting up stataRun**
 
