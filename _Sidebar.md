@@ -1,5 +1,6 @@
 # Orientation
 - [Start Here](https://github.com/jonathancolmer/lab-guide/wiki)
+   - [What we do](https://github.com/jonathancolmer/lab-guide/wiki/What-we-do)
    - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
 
 # Onboarding
