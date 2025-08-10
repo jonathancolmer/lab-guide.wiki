@@ -135,7 +135,7 @@ From Jed Kolko’s reflections:
 
 ---
 
-## 3. Writing Matters (Feld et al., 2024)
+## 3. Writing Matters ([Feld et al., 2024](https://www.sciencedirect.com/science/article/pii/S0167268123004225))
 
 **Study:** The impact of writing quality on economists’ perceptions of academic papers.  
 - 30 papers, each with original and language-edited versions.  
