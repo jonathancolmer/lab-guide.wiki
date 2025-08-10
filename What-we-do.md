@@ -1,3 +1,5 @@
+# The Environmental Inequality Lab
+
 We are a non-partisan research group --- advisory, not advocacy. This distinction is important to maintain credibility and trust. We are providers of information. 
 
 We apply a data-driven approach to understanding how our environment shapes economic opportunity and well-being.
@@ -16,7 +18,7 @@ The answers to these questions is importance because they are critical inputs in
 
 We take a data-driven approach to understanding the answers to these questions. Data allows us to start from a shared reality. Credibility comes from rigor. Relevance comes from engagement with real-world problems. A data-driven approach gives us both.
 
-##Truth##
+## Truth 
 
 What is true? 
 - Not what feels true. 
