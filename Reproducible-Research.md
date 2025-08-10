@@ -4,6 +4,10 @@ Reproducibility is essential. It ensures that results can be independently verif
 
 ---
 
+## What We Are Trying To Avoid
+
+<img width="590" alt="avoid_directory" src="https://github.com/user-attachments/assets/f761280b-34e2-4564-892b-470170eb4a1a" />
+
 ## Why Reproducibility Matters
 
 - **Transparency** — Public data and code allow others to replicate, extend, and evaluate your work.  
