@@ -10,3 +10,7 @@ The following pages provide more detail on how to get set up and running:
      * R is an open-source programming language and environment designed specifically for statistical computing and graphics. It is often used for data cleaning, running regressions, and creating figures.
 * [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Stata)
      * Stata is widely used in economics and social sciences for data cleaning, analysis, and visualization. This guide will get you up and running quickly.
+* [Quarto]()
+* [Web Scraping]()
+* [High Performance Computing]()
+* [Conducting a Literature Review]()
