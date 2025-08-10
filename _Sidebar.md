@@ -2,6 +2,7 @@
 - [Start Here](https://github.com/jonathancolmer/lab-guide/wiki)
    - [What we do](https://github.com/jonathancolmer/lab-guide/wiki/What-we-do)
    - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
+   - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
    - [SSS Application Guidelines](https://github.com/jonathancolmer/lab-guide/wiki/SSS-Application-Guidelines)
 
 # Lab Manual
@@ -22,6 +23,3 @@
    - [Reading Academic Papers](https://github.com/jonathancolmer/lab-guide/wiki/Reading-Academic-Papers)
    - [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
    - [Writing for Academic and Policy Audiences](https://github.com/jonathancolmer/lab-guide/wiki/Writing-for-Academic-and-Policy-Audiences)
-
-# Appendices
-- [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
