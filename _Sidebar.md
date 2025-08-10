@@ -21,6 +21,7 @@
    - [HPC and Rivanna](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-High%E2%80%90Powered-Computing-with-Rivanna)
    - [Reading Academic Papers](https://github.com/jonathancolmer/lab-guide/wiki/Reading-Academic-Papers)
    - [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
+   - [Writing for Academic and Policy Audiences](https://github.com/jonathancolmer/lab-guide/wiki/Writing-for-Academic-and-Policy-Audiences)
 
 # Appendices
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
