@@ -1,4 +1,8 @@
-**Disclaimer**: The exact details of this process may change; be sure to cross-check this guide with the instructions you receive from the Census Bureau. In addition, the information below does not encompass all of the SSS steps; rather, these are the important things to remember when going through the process. 
+## ** Overview ** 
+
+Gaining Special Sworn Status (SSS) is a necessary step for any researcher who needs access to restricted-use Census Bureau data through the Federal Statistical Research Data Center (FSRDC) network. It is essential for ensuring both legal compliance and the protection of respondents’ confidential information.
+
+This page provides what we believe, based on our experiences, are the most important things to know when applying for SSS so you can avoid common pitfalls and keep your application on track in a timely manner. It is not a complete set of Census Bureau instructions, and procedures can change. Always follow the latest directions you receive directly from the Census Bureau, and treat this as a supplement to, not a substitute for, official guidance.
 
 ## **Background Information**
 
