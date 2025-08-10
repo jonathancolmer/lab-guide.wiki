@@ -53,16 +53,16 @@ Within scripts:
 - Start with a **preamble**: file name, author, purpose, date updated, inputs, and outputs.
 - Load inputs at the top, save outputs at the end.
 
-`/*==============================================================================
-FILE NAME: Create_Air_Panel.do
-AUTHOR: Marina Starikovsky
-PURPOSE: This .do file creates Air_Panel dataset used in analysis.
-INPUTS: NSR_Permits_Clean.dta, TitleV_Permits_Clean.dta, facility_characteristics.dta,
+`/*==============================================================================`
+`FILE NAME: Create_Air_Panel.do`
+`AUTHOR: Marina Starikovsky`
+`PURPOSE: This .do file creates Air_Panel dataset used in analysis.`
+`INPUTS: NSR_Permits_Clean.dta, TitleV_Permits_Clean.dta, facility_characteristics.dta,
 Investigations_Clean.dta, IN_vio_cat.dta, Notice_of_Violation_Clean.dta Enforcements_Clean.dta, incidents.dta, industry_air_complaints.dta, incidents_clean.dta,
-county complaints.dta, county air complaints.dta, region complaints.dta, region air complaints.dta, area complaints.dta, area air complaints.dta, Emissions_events.dta
-OUTPUTS: Panel_inv_cat.dta, SIC_2digit`X'_panel.dta, Air_Panel.dta
-UPDATED: 9 July 2025
-==============================================================================*/`
+county complaints.dta, county air complaints.dta, region complaints.dta, region air complaints.dta, area complaints.dta, area air complaints.dta, Emissions_events.dta`
+`OUTPUTS: Panel_inv_cat.dta, SIC_2digit`X'_panel.dta, Air_Panel.dta`
+`UPDATED: 9 July 2025`
+`==============================================================================*/`
 
 
 - Keep scripts short enough to follow but long enough to do the job — if it’s 1,000+ lines, reconsider structure.
