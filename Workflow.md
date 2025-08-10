@@ -36,14 +36,13 @@ This is the tool we use for organizing and tracking tasks.
 * "Dear reader" README files should be created for each script.
 
 ### IDE: VS Code
-We recommend VS Code for writing and managing code across languages.
-* Supports R, Python, Stata, LaTeX, Markdown, and Git integration.
-* Use extensions such as stataRun, R, and Python.
-* Co-Pilot is your friend, but remember that it is a productivity tool, not a shortcut for thinking.
+You should use VS Code for writing and managing code across languages.
+* It is a unified environment that supports R, Python, Stata, LaTeX, Markdown, and Git integration.
 * You may also want to explore Cursor, an AI-enhanced version of VS Code.
 
 ### Version Control: Git + GitHub
-We use Git and GitHub to manage all code and document changes. 
+Version control is essential to our workflow. It allows us to track changes to code and documents over time, maintain a full history of edits and collaborations, and enable reproducibility and transparency. We use Git and GitHub to manage all code and documentation.
+
 Our workflow follows a simplified GitHub Flow:
 
 1. Create a branch
@@ -58,6 +57,12 @@ Our workflow follows a simplified GitHub Flow:
 
 ## File Management and Documentation
 ### Dropbox (File and Data Storage)
+We use dropbox to store and organize all non-code research-related files. Dropbox is helpful because it allows:
+* Cross-device access
+* Real-time syncing
+* Version history
+* Secure sharing
+
 Dropbox is used for structured storage:
 * Raw data
 * Processed data
@@ -67,7 +72,26 @@ Dropbox is used for structured storage:
 Ensure files are saved in shared, organized, and logically named folders.
 
 ### LaTeX + Overleaf (Writing)
-We use LaTeX for scientific writing, typically through Overleaf.
+We use LaTeX for scientific writing, typically through Overleaf. It is a widely used typesetting system due to its powerful handling of formulas and citations. 
+
+We use it for:
+* Drafting research papers, reports, and presentations
+* Writing and formatting equations, tables, and figures.
+* Collaborative editing.
+
+### Plain Text:
+
+R, Stata, LaTeX, Python, and Git have a shared foundation --- plain text. 
+
+Plain text files are simple, unformatted files that power reproducible research. They are universally accessible in any basic text editor.
+
+We use plain text because it is:
+* portable, future-proof, and version-controllable. 
+* lightweight and storage-efficient.
+
+Please do not use microsoft office products.
+
+
 
 
 
