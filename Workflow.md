@@ -16,7 +16,7 @@ Slack is our main tool for communication.
 * Use DMs for quick clarifications
 * Share early-stage ideas, links, or quick questions
 * Use threads to maintain organized, searchable conversations.
-* Please use make one point or question per post so we can thread discussions effectively.
+* Each post should contain one point or question so we can thread discussions effectively.
 * Speak face-to-face when it is possible and more efficient to do so.
 
 ### Todoist (Task Management)
