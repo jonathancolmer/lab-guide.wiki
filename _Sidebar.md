@@ -3,8 +3,7 @@
    - [What we do](https://github.com/jonathancolmer/lab-guide/wiki/What-we-do)
    - [Communication](https://github.com/jonathancolmer/lab-guide/wiki/Communication)
 
-# Onboarding
-- [SSS Application Guidelines](https://github.com/jonathancolmer/lab-guide/wiki/SSS-Application-Guidelines)
+   - [SSS Application Guidelines](https://github.com/jonathancolmer/lab-guide/wiki/SSS-Application-Guidelines)
 
 # Lab Manual
 - [Workflow & Toolkit](https://github.com/jonathancolmer/lab-guide/wiki/Workflow)
