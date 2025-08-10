@@ -1,128 +1,157 @@
-# What is AI? 
-1. **Rules-Based AI:** Systems that follow explicitly programmed instructions and logical “if–then” rules crafted by experts. Because these are hardcoded, they are fast, reliable, and transparent — but also inflexible and unable to adapt beyond their predefined logic.
+# Augmenting Research with AI
 
-2. **Predictive AI:**  Analyzes historical data using statistical and machine-learning techniques to uncover patterns and forecast future outcomes. Trained on labeled datasets, they learn relationships between inputs and outputs, making them invaluable for tasks like demand forecasting, risk assessment, and anomaly detection.
+Artificial intelligence is changing how research is done. The goal is not to replace human thinking, but to work *with* AI to improve the quality, creativity, and efficiency of our work.
 
-3. **Generative AI:** What most people think of when they hear “AI.” It uses complex neural networks to learn patterns from massive datasets and then creates text, images, or code based on those learned patterns.
+---
 
-# A Philosophy for Working with AI
+## What is AI?
 
-To get the most out of AI, adopt an **augmentation mindset**—treat the system as a partner in your research rather than a shortcut to avoid thinking. Key principles include:
+### 1. Rules-Based AI
+- Follows explicitly programmed instructions and “if–then” logic crafted by experts.
+- Hardcoded, fast, reliable, transparent — but rigid and unable to adapt beyond predefined rules.
 
-- **Treat AI as your research assistant**  
-  Think of the model as a junior RA who can scaffold plans, draft text, crunch data, and suggest ideas. You guide its work, check its reasoning, and integrate its output into your own thinking.
+### 2. Predictive AI
+- Uses statistical and machine learning methods to analyze historical data, detect patterns, and forecast outcomes.
+- Trained on labeled datasets to learn relationships between inputs and outputs.
+- Common in risk assessment, demand forecasting, and anomaly detection.
+
+### 3. Generative AI
+- What most people mean when they say “AI” today.
+- Uses complex neural networks to learn patterns from massive datasets and generate new content (text, code, images, etc.).
+- Powerful for drafting, summarizing, brainstorming — but can hallucinate, miss nuance, or overconfidently be wrong.
+
+---
+
+## A Philosophy for Working with AI
+
+**Adopt an augmentation mindset** — AI is a collaborator, not a shortcut.
+
+- **Treat AI like a junior RA**  
+  It can scaffold plans, draft text, debug code, or suggest ideas. You guide its work, check its reasoning, and integrate the results into your own thinking.
 
 - **Don’t outsource judgment**  
-  AI can expose gaps in your reasoning or surface new angles, but you remain responsible for the conclusions. Always critically evaluate every suggestion, fact, or code snippet it produces.
+  You remain responsible for conclusions, accuracy, and ethics. Always critically evaluate AI’s suggestions.
 
 - **Collaborate, don’t compete**  
-  Ask follow-up questions, refine prompts, and push the model to explain its reasoning. Imagine AI as “the best available human.” Whenever the AI can outperform the most capable person you have on hand, make it your collaborator.
+  Ask follow-ups, refine prompts, and push for reasoning. Use AI when it can outperform the best human available for a sub-task.
 
-- **Prompting is thinking**  
-  Crafting clear, specific prompts forces you to articulate exactly what you want. That clarity both improves AI output and sharpens your own understanding of the problem.
+- **Prompting *is* thinking**  
+  Clear, specific prompts force you to clarify your goals — improving both AI output and your own understanding.
 
 - **Question everything**  
-  Treat AI-generated content as provisional. Verify facts, test code, and probe assumptions—just as you would with any research assistant or source.
+  Verify facts, test code, and probe assumptions before using AI output.
 
 - **Document the process**  
-  Record your prompts, iterations, and manual edits. Transparency ensures reproducibility and helps teammates understand how AI contributed to the final work.
+  Keep a record of prompts, iterations, and manual edits for transparency and reproducibility.
 
 - **Train it, then check it**  
-  Provide examples and feedback to guide the model’s behavior. But always verify that it hasn’t “hallucinated,” overlooked nuance, or introduced bias.
-
-By combining AI’s pattern-recognition and automation strengths with human judgment, context, and ethics, you’ll produce work that is more accurate, creative, and responsible than either could achieve alone.  
-
-# AI Use in Practice
-## AI-Augmented RA Task Pipeline  
-Research assistants can work with AI through a structured, iterative workflow:
-
-1. **Plan the Task:**  
-   Clarify the goal, break it into modular sub-tasks, and confirm the plan with your PI. Writing a clear initial prompt ensures AI “understands” your objectives before you begin.
-
-2. **Generate Initial AI Output:**  
-   Use AI to scaffold your work—generate outlines, draft code snippets, or sketch an analysis plan. Quickly assess whether the AI’s approach aligns with your expectations.
-
-3. **Execute:**  
-   Collaborate with the AI to carry out each sub-task—whether that’s writing a literature summary, debugging code, or building a model.
-
-4. **Review & Critically Assess:**  
-   Evaluate the AI’s output for accuracy, completeness, and relevance. Identify any gaps or errors and note where you need deeper checks or domain expertise.
-
-5. **Iterate & Refine:**  
-   Provide targeted feedback and revised prompts to the AI. Repeat multiple rounds of prompting and correction to progressively improve the quality of the result.
-
-6. **Finalize & Document:**  
-   Integrate the AI-generated work into your write-up or codebase. **Document your prompts, the AI’s role, and any manual edits you made so that your process remains transparent and reproducible.**
+  Provide examples and feedback to guide AI behavior, but always validate results.
 
 ---
 
-## AI Models and their Best Uses
+## AI Reckoning + Human Wisdom
 
-### ChatGPT
-A versatile generative LLM that excels at drafting prose, summarizing literature, and explaining code. Always review its outputs for factual accuracy and refine prompts iteratively.
+| **AI Reckoning**            | **Human Wisdom**             |
+|-----------------------------|------------------------------|
+| Pattern detection           | Practical judgment           |
+| Calculative prediction      | Storytelling & narrative     |
+| Summarization & synthesis   | Ethical reasoning            |
+| Automating routine tasks    | Framing complex questions    |
+|                             | Deep contextual understanding|
 
-_Recommended for:_ Coding questions -- ranked highest for qualitative coding assistance.
-
-_Key benefits:_ Contextual awareness across long discussions or documents, fast iteration on drafts and explanations  
-
----
-
-### Gemini Flash (Pro)
-Google’s general‐purpose assistant, capable of handling natural‐language queries, creative text generation, data extraction, and code generation.
-
-_Recommended for:_  LaTeX / Overleaf support.
-
-_Key benefits:_  Free for students, seamless integration with Google ecosystem.  
+The whole should be greater than the sum of the parts.
 
 ---
 
-### Claude
-An LLM tuned for safety and clarity. Great for exploratory research discussions, ethical reasoning, and long‐form brainstorming.
+## Best Practices
 
-_Recommended for:_ Debugging and explaining Stata code.
-
-_Key benefits:_ Free daily usage without subscription, strong guardrails against biased or unsafe content.  
-
----
-### Copilot Pro
-An IDE‐integrated assistant that suggests code completions and snippets in real time as you type.
-
-_Recommended for:_ Any technical language supported in VS Code. 
-
-_Key benefits:_  Reduces boilerplate, seamless debugging, autofills code as it is written.
+1. **Think in iterations, not essays** – Start small and build up gradually.
+2. **Use short, specific prompts** – Be direct and clear; ask AI to explain steps.
+3. **Use AI to think, not just write** – Brainstorm, clarify, iterate, explore.
+4. **Treat AI as a collaborator** – Ask follow-ups, give feedback.
+5. **Always review and stay critical** – Check all outputs before use.
 
 ---
 
-### NotebookLM
-A research‐focused generative AI optimized for ingesting PDFs and notebook files to produce summaries and cross‐document insights.
+## AI-Augmented RA Task Pipeline
 
-_Recommended for:_  Summarizing long texts and slide decks.
+1. **Plan the Task**  
+   - Clarify the goal and break it into modular sub-tasks.  
+   - Confirm the plan with your PI.  
+   - State context and objectives clearly in the first prompt.
 
-_Key benefits:_  Pairs well with Gemini for multi‐tool workflows, tight PDF and note‐taking integration, generates podcasts based on content (good for studying!).  
+2. **Generate Initial AI Output**  
+   - Use AI for scaffolding: outlines, code skeletons, analysis plans.  
+   - Assess alignment with expectations.
+
+3. **Execute**  
+   - Work with AI to complete sub-tasks (writing, coding, analysis).
+
+4. **Review & Critically Assess**  
+   - Check accuracy, completeness, and relevance.  
+   - Identify gaps or errors needing deeper expertise.
+
+5. **Iterate & Refine**  
+   - Provide targeted feedback and revised prompts.  
+   - Repeat until the output meets standards.
+
+6. **Finalize & Document**  
+   - Integrate into your project.  
+   - Document AI’s role and your edits for transparency.
 
 ---
+
 ## Example Use Cases
+
 ### Summarizing Literature
-
-- **Purpose:** Quickly get a first‐pass synthesis of long papers or articles.
-
-- **Example Prompt:**  
-  > “Summarize the core ideas of this paper in 5 bullet points.”
-
-- Skim the original document to confirm the bullets capture the main logic, key concepts, and any important nuance.  
-- If something seems unclear or missing, ask targeted questions like “Can you expand on the methodology?” or “What assumptions underpin their conclusions?”
-
----
+- **Prompt:**  
+  > "Summarize the core ideas of this paper in 5 bullet points."
+- **Check:** Skim the paper to confirm key logic and nuance are captured.
+- **Iterate:** Ask targeted follow-ups for methods, assumptions, or missing points.
 
 ### Coding Help
+- **Prompts:**  
+  > "What does this code do?"  
+  > "Please add comments explaining each step."  
+  > "Given this data structure, write Stata/R/Python code to do X."
+- **Best Practice:**  
+  - Define your start and end points before prompting.  
+  - Never copy-paste blindly — read, verify, and test.  
+  - Ask for refinements (e.g., optimization, error handling).
 
-- **Purpose:** Use AI to understand, document, or generate code, while still owning the final solution.
+---
 
-- **Example Prompts:**  
-  > “What does this code do?”  
-  > “Please add comments explaining each step.”  
-  > “I am working with data that has the following structure...can you write Stata/R/python code to do X?”  
+## Risks & Pitfalls
 
-- Clearly state your starting point and desired outcome before you prompt.  
-- Don’t copy-paste blindly; read, test, and step through the generated code.  
-- If the first response isn’t quite right, refine your prompt—e.g. “Can you optimize this for large datasets?” or “Can you add error handling?”  
+- **Overreliance:** Stifles your own critical thinking.  
+- **Laziness:** Leads to shallow understanding and a “glass ceiling” in skills.  
+- **Vague prompts:** Produce vague, unusable results.  
+- **Losing the plot:** Faster output is not the goal — better thinking is.
+
+---
+
+## Ethical & Responsible Use
+
+- Always verify facts and outputs.  
+- Be aware of bias in training data.  
+- Respect privacy and intellectual property.  
+- Keep AI contributions transparent.  
+- Share use-cases and lessons learned.
+
+---
+
+## Core Skills Going Forward
+
+AI can reduce the cognitive load of doing hard things — but you still need to build the ability and endurance to do them yourself. Thinking deeply is critical to research success, and it’s also demanding.  
+
+Train your ability to think deeply using a **"time under tension"** approach: deliberately spend sustained periods wrestling with complex ideas, arguments, and problems without rushing to a shortcut. Over time, you’ll increase your capacity to focus, reason, and connect ideas — skills that AI can support but never replace.
+
+Continue to develop your ability to:
+- Read critically  
+- Write clearly  
+- Structure arguments  
+- Learn new tools and concepts  
+- Focus and persist on challenging tasks  
+- Connect ideas across domains  
+- Relate to and collaborate with others  
+- Stay curious and explore
