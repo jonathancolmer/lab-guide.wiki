@@ -54,7 +54,6 @@ Within scripts:
 - Load inputs at the top, save outputs at the end.
 
 <pre>
-```stata
 /*==============================================================================
 FILE NAME: Create_Air_Panel.do
 PURPOSE: This .do file creates Air_Panel dataset used in analysis.
@@ -65,7 +64,6 @@ OUTPUTS: Panel_inv_cat.dta, SIC_2digit`X'_panel.dta, Air_Panel.dta
 CREATED: 9 August 2024
 UPDATED: 9 July 2025
 ==============================================================================*/
-```
 </pre>
 
 - Keep scripts short enough to follow but long enough to do the job — if it’s 1,000+ lines, reconsider structure.
