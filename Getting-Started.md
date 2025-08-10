@@ -1,4 +1,4 @@
-The following pages provide more detail on how to get set up and running:
+The following pages provide more detail on how to get started:
 
 * [Github](https://github.com/jonathancolmer/lab-guide/wiki/Git)
      * GitHub is a platform for version control and collaboration using Git. It allows you to store, share, and track changes to code, data, and documents. We use GitHub to manage research projects, collaborate with others, and ensure all changes are documented and reversible.
