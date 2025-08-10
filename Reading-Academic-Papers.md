@@ -36,7 +36,7 @@ Most research reading lives between *inspectional* and *analytical*, but aim for
 
 ## 4. Reading Research Takes Practice
 It takes time to develop the ability to distinguish between different levels of quality in research — even within the same journal.  
-It’s easy to be overly critical early on. This is a skill you will refine over time.
+It’s easy to be overly critical early on.
 
 ---
 
@@ -85,8 +85,6 @@ It’s easy to be overly critical early on. This is a skill you will refine over
 14. What are the main weaknesses or limitations?  
 15. Can those problems be addressed? How?  
 16. Propose 2–3 ideas for follow-up work.
-
-*Adapted from Amalia Miller’s list of questions, with input from Leora Friedberg and Jonathan Colmer.*
 
 ---
 
