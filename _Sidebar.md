@@ -9,13 +9,16 @@
 - [Fundamentals of Reproducible Research](https://github.com/jonathancolmer/lab-guide/wiki/Reproducible-Research)
 - [Workflow & Toolkit](https://github.com/jonathancolmer/lab-guide/wiki/Workflow)
 - [Writing Clean, Clear, and Efficient Code](https://github.com/jonathancolmer/lab-guide/wiki/Coding)
+- [Augmenting Research with AI](https://github.com/jonathancolmer/lab-guide/wiki/Augmenting-Research-with-AI)
 - [Getting Started](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started)
    - [Git](https://github.com/jonathancolmer/lab-guide/wiki/Git)
    - [VS Code](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-VS-Code)
    - [LaTeX](https://github.com/jonathancolmer/lab-guide/wiki//Getting-Started-with-LaTeX)
    - [R](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-R)
    - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Stata)
-- [Augmenting Research with AI](https://github.com/jonathancolmer/lab-guide/wiki/Augmenting-Research-with-AI)
+   - [Quarto](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Quarto)
+   - [Web Scraping](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Web-Scraping)
+   - [HPC and Rivanna](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-High%E2%80%90Powered-Computing-with-Rivanna)
 
 # Appendices
 - [Reading List](https://github.com/jonathancolmer/lab-guide/wiki/Reading-List)
