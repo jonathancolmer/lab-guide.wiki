@@ -12,7 +12,7 @@ There are three core questions we engage with:
 2) Why are some people more exposed than others?
 3) What are the consequences of exposure?
 
-The answers to these questions is importance because they are critical inputs into helping people. 
+The answers to these questions are important because they are critical inputs into helping people. 
 
 - You can't solve a problem until it's mapped. Knowing who is at risk defines the scope of a problem. 
 - One can't hope to solve a problem unless we understand it's causes. We need to understand the extent to which exposures are beyond the control or avoidance of individuals and what constraints they face in managing environmental risks. This is necessary to help determine when and how policy interventions may be necessary, and increases the likelihood that solutions are effective. 
