@@ -61,7 +61,7 @@ It is best to send meeting invites through Outlook since this will attach it to 
 
 ## Meeting Notes
 Taking meeting notes is a crucial professional skill, and something that is expected. 
-* Record the title of the meeting, the date, and the participants (and their roles, if necessary)
+* Record the title of the meeting, the date, and the participants (and their roles, if necessary).
 * If the meeting has the agenda, use that agenda to make an outline for the notes and fill in the details discussed on each topic
 * Include an overall summary, key points, action items for each member, and remaining questions.
 * The Zoom "Meeting Summary" tool is helpful for checking your notes, though it should not be relied upon for accuracy. 
