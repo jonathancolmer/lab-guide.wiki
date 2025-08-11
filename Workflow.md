@@ -12,9 +12,9 @@ Slack is our main tool for communication.
 * It offers a searchable message history and threaded discussions.
 
 **How we use it:** 
-* Use channels for topic-specific discussions (e.g., #general, #research, #projectQ)
-* Use DMs for quick clarifications
-* Share early-stage ideas, links, or quick questions
+* Use channels for topic-specific discussions (e.g., #general, #research, #projectQ).
+* Use DMs for quick clarifications.
+* Share early-stage ideas, links, or quick questions.
 * Use threads to maintain organized, searchable conversations.
 * Each post should contain one point or question so we can thread discussions effectively.
 * Speak face-to-face when it is possible and more efficient to do so.
@@ -23,10 +23,10 @@ Slack is our main tool for communication.
 This is the tool we use for organizing and tracking tasks. 
 * Write your tasks including self-assigned and adjustable deadlines and priorities. 
 * Jonathan may assign tasks to you as well, but most of the time you are responsible for posting tasks.
-* Break larger tasks into subtasks
-* Use comments to share updates and attach files
+* Break larger tasks into subtasks.
+* Use comments to share updates and attach files.
 * When a task is finished create a task and assign it to Jonathan to look at the work and sign off.
-* Track your own work on your personal board
+* Track your own work on your personal board.
 
 ## Code and Analysis
 ### Software
@@ -57,7 +57,7 @@ Our workflow follows a simplified GitHub Flow:
 
 ## File Management and Documentation
 ### Dropbox (File and Data Storage)
-We use dropbox to store and organize all non-code research-related files. Dropbox is helpful because it allows:
+We use Dropbox to store and organize all non-code research-related files. Dropbox is helpful because it allows:
 * Cross-device access
 * Real-time syncing
 * Version history
@@ -89,7 +89,7 @@ We use plain text because it is:
 * portable, future-proof, and version-controllable. 
 * lightweight and storage-efficient.
 
-Please do not use microsoft office products.
+Please do not use Microsoft Office products.
 
 
 
