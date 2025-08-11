@@ -12,7 +12,7 @@ To install Stata:
 
 * **Download Stata**: download.stata.com  
 * **Follow the instructions outlined in the installation guide** to install the edition of Stata designated on your license and activation key: [https://www.stata.com/install-guide](https://www.stata.com/install-guide)  
-* **Initialize Stata.** Launch stata, enter the requested information, and import the .postcodes file attached in your order email to automatically import your license information
+* **Initialize Stata.** Launch Stata, enter the requested information, and import the .postcodes file attached in your order email to automatically import your license information
 
 ### **Basics**
 
