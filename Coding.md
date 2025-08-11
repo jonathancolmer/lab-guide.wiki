@@ -1,9 +1,9 @@
 # Writing Clean, Replicable, and Efficient Code
 
 ## Why Code Matters
-A couple of decades ago, empirical research required expensive, underpowered computers and large teams. Today, powerful machines, accessible data, and excellent software tools lets you replicate most classical papers in an afternoon.
+A couple of decades ago, empirical research required expensive, underpowered computers and large teams. Today, powerful machines, accessible data, and excellent software tools let you replicate most classical papers in an afternoon.
 
-Almost all modern economics research involves **coding**: writing clear, unambiguous instructions for a computer. Like "a mischievous genie" (Arthur Turrell), a computer will interpret instructions literally. If your instructions are even slightly ambiguous your work will lead to errors. Get the instructions right though and you can unlock powerful results.
+Almost all modern economics research involves **coding**: writing clear, unambiguous instructions for a computer. Like "a mischievous genie" (Arthur Turrell), a computer will interpret instructions literally. If your instructions are even slightly ambiguous, your work will lead to errors. Get the instructions right though and you can unlock powerful results.
 
 Your code is not just a means to an end. It is part of your research output and as much an end as the paper itself.
 
@@ -47,10 +47,10 @@ A good system of folder organization is essential.
 - Each module should have a `00_setup file` where directories and programs are installed up front. This is the only file that someone should have to edit and run the entire module. This will act as the master script for the module.
 - A **README.md** file should be created for the project. We use the AEA data editor template (https://aeadataeditor.github.io/posts/2020-12-08-template-readme) 
 - Each module should also have a **module_README.md** file that explains what the module does.
-- Each script should also contain a "Dear reader" README file, explaining the code and what it does. It should be titled in the same way as the script, e.g., `01_*_README.txt`. CoPilot can be very effective for drafting the structure of these files. This is not a substitute for you checking and thinking about whether the documentation is sufficient.
+- Each script should also contain a "Dear reader" README file, explaining the code and what it does. It should be titled in the same way as the script, e.g., `01_*_README.txt`. Copilot can be very effective for drafting the structure of these files. This is not a substitute for you checking and thinking about whether the documentation is sufficient.
 
 Within scripts:
-Within 30 seconds of opening a script the reader should know, the reason it exists, last update, inputs, and outputs.
+Within 30 seconds of opening a script, the reader should know the reason it exists, last update, inputs, and outputs.
 
 - Start with a **preamble**: file name, author, purpose, date updated, inputs, and outputs.
 <pre>
