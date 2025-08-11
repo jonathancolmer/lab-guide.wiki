@@ -75,7 +75,7 @@ Ensure files are saved in shared, organized, and logically named folders.
 We use LaTeX for scientific writing, typically through Overleaf. It is a widely used typesetting system due to its powerful handling of formulas and citations. 
 
 We use it for:
-* Drafting research papers, reports, and presentations
+* Drafting research papers, reports, and presentations.
 * Writing and formatting equations, tables, and figures.
 * Collaborative editing.
 
