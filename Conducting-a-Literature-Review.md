@@ -8,8 +8,7 @@ Done well, it:
 - Helps you avoid duplicating effort.
 - Positions you to make a meaningful contribution.  
 
-This guide outlines a practical, structured approach to conducting a literature review for research in economics and related fields.  
-Follow it to work systematically, think critically, and produce something that is useful both to you and to the wider research team.
+This guide outlines a practical, structured approach to conducting a literature review for research in economics and related fields. Follow it to work systematically, think critically, and produce something that is useful both to you and to the wider research team.
 
 
 ## 1. Purpose of a Literature Review
