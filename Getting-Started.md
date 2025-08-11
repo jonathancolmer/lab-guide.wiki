@@ -14,7 +14,7 @@ The following pages provide more detail on how to get started:
      * Quarto is an open-source publishing system for creating reproducible documents, reports, and presentations from R, Python, or other languages. It integrates code, results, and narrative text into a single document, making it ideal for reproducible research workflows.
 * [Web Scraping](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Web-Scraping)
      * Web scraping is the process of extracting data from websites using automated scripts. It can be used to collect datasets not available in standard formats.
-* [High Performance Computing]()
+* [High Performance Computing](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-High%E2%80%90Powered-Computing-with-Rivanna)
      * High Performance Computing (HPC) provides access to powerful computing clusters for running large-scale or computationally intensive analyses.
 * [Reading Academic Papers](https://github.com/jonathancolmer/lab-guide/wiki/Reading-Academic-Papers)
      * A guide to reading with purpose, asking the right questions, and using tools to annotate, organize, and synthesize academic work.
