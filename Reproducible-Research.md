@@ -4,7 +4,7 @@ Reproducibility is essential. It ensures that results can be independently verif
 
 ---
 
-## What We Are Trying To Avoid
+## What We Are Trying to Avoid
 
 <img width="590" alt="avoid_directory" src="https://github.com/user-attachments/assets/f761280b-34e2-4564-892b-470170eb4a1a" />
 
@@ -36,7 +36,7 @@ Reproducibility is not an extra step at the end — it’s a mindset applied fro
    Treat your folder system as project scaffolding. Organize data, code, documentation, and outputs logically.
 
 2. **Modular, Reusable Scripts**  
-   Avoid ad-hoc console commands. Break work into scripts with clear inputs and outputs.
+   Avoid ad hoc console commands. Break work into scripts with clear inputs and outputs.
 
 3. **Meaningful Comments**  
    Explain *why* you did something, not just *what* you did.
