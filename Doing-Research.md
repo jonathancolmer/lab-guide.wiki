@@ -52,7 +52,7 @@ Your productivity is a function of your energy, skills, and focus. Both hard and
 Small, consistent improvements build long-term capability. Work smart, not just hard.
 
 ### Don’t Pretend
-Don't cap your potential by worrying about looking smart. At this stage everyone is smart, it's what got you an interview. Differences in output come from differences in hours worked and what is done within those hours. Efficiency and hard work are observationally equivalent. Hard work and efficiency is an unbeatable combination.
+Don't cap your potential by worrying about looking smart. At this stage everyone is smart; it's what got you an interview. Differences in output come from differences in hours worked and what is done within those hours. Efficiency and hard work are observationally equivalent. Hard work and efficiency is an unbeatable combination.
 
 Saying “I don’t know” is an opportunity to find out. 
 
@@ -89,9 +89,9 @@ If we already knew the answer, it wouldn’t be research. You have to become com
 ---
 
 ## 6. The Three Zones of Thinking and Working
-Zone 1. **Creative Zone** – generating ideas, design, problem-solving, writing; needs space and low urgency  
-Zone 2. **Engine Room Zone** – Focused, goal-oriented, and deliberate. We're completing tasks. moderate pressure, clear goals  
-Zone 3. **Crunch Zone** – High stress, short-term fixes, reactive, scrambling, tight deadlines; avoid living here.
+Zone 1. **Creative Zone** – Generating ideas, design, problem-solving, writing; needs space and low urgency  
+Zone 2. **Engine Room Zone** – Focused, goal-oriented, and deliberate. We're completing tasks. Moderate pressure, clear goals  
+Zone 3. **Crunch Zone** – High stress, short-term fixes, reactive, scrambling, tight deadlines; avoid living here
 
 You will mostly be in Zone 2. Zone 1 needs intentional space. Zone 3 is sometimes unavoidable — when it happens, we triage together and debrief after.
 
