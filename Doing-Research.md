@@ -90,13 +90,13 @@ If we already knew the answer, it wouldn’t be research. You have to become com
 
 ## 6. The Three Zones of Thinking and Working
 
-**Zone 1 – Creative Zone**. 
+**Zone 1 – Creative Zone**<br> 
 Generating ideas, design, problem-solving, writing; needs space and low urgency.  
 
-**Zone 2 – Engine Room Zone**. 
+**Zone 2 – Engine Room Zone**<br> 
 Focused, goal-oriented, and deliberate. We're completing tasks under moderate pressure with clear goals.  
 
-**Zone 3 – Crunch Zone**. 
+**Zone 3 – Crunch Zone**<br> 
 High stress, short-term fixes, reactive, scrambling, tight deadlines. Avoid living here.  
 
 You will mostly be in Zone 2. Zone 1 needs intentional space. Zone 3 is sometimes unavoidable — when it happens, we triage together and debrief after.
