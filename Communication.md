@@ -3,7 +3,7 @@ Slack is our main platform for communication with other members of the lab. You 
 
 ## Slack Installation
 1. Install slack using [this link for Windows](https://slack.com/intl/en-gb/downloads/windows) or [this link for Mac](https://slack.com/downloads/mac). 
-2. Login using your UVA email address, and enter the verification code sent to your email. 
+2. Log in using your UVA email address, and enter the verification code sent to your email. 
 3. As long as Jonathan has added you to the EIL workspace, you should see the EIL workspace when you open Slack. If you don't see the EIL workspace, you may need to remind him to add you.
 4. Please ensure that notifications are turned on and that you are responsive to Slack during working hours. 
 
