@@ -145,7 +145,7 @@ The whole should be greater than the sum of the parts.
 
 AI can reduce the cognitive load of doing hard things — but you still need to build the ability and endurance to do them yourself. Become comfortable with discomfort. Thinking deeply is critical to research success, and it’s also demanding.  
 
-Train your ability to think deeply using a **"time under tension"** approach: deliberately spend sustained periods wrestling with complex ideas, arguments, and problems without rushing to a shortcut. Over time, you’ll increase your capacity to focus, reason, and connect ideas — skills that AI can support but never replace.
+Treat "deep work" as a skill to be trained. Use a **"time under tension"** approach: deliberately spend sustained periods wrestling with complex ideas, arguments, and problems without rushing to a shortcut. This preserves the necessary friction which leads to learning. Over time, you’ll increase your capacity to focus, reason, and connect ideas — skills that AI can support but never replace.
 
 Continue to develop your ability to:
 - Read critically  
@@ -156,3 +156,4 @@ Continue to develop your ability to:
 - Connect ideas across domains  
 - Relate to and collaborate with others  
 - Stay curious and explore
+- Use AI as a thinking partner -- knowing when to work with it and when to work independently
