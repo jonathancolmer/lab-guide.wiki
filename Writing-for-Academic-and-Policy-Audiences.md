@@ -164,9 +164,9 @@ From Jed Kolko’s reflections:
 - Adjust tone and examples for diverse audiences.  
 - Iterate to make the core message resonate.
 
-### Alpha & Beta Readers
-- **Alpha readers** — trusted mentors for big-picture feedback.  
-- **Beta readers** — target audience members with fresh eyes.  
+### Getting Feedback
+- **High-level feedback ** — trusted mentors for big-picture feedback.  
+- **Detailed feedback ** — target audience members with fresh eyes.  
 - Ask what stood out, what was unclear, and what they took away.
 
 ### Narrative + Visuals
