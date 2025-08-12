@@ -32,7 +32,7 @@ Artificial intelligence is changing how research is done. The goal is not to rep
 - **Don’t outsource judgment**  
   You remain responsible for conclusions, accuracy, and ethics. Always critically evaluate AI’s suggestions.
 
-- **Collaborate, don’t compete**  
+- **Collaborate**  
   Ask follow-ups, refine prompts, and push for reasoning. Use AI when it can outperform the best human available for a sub-task.
 
 - **Prompting *is* thinking**  
@@ -68,7 +68,7 @@ The whole should be greater than the sum of the parts.
 1. **Think in iterations, not essays** – Start small and build up gradually.
 2. **Use short, specific prompts** – Be direct and clear; ask AI to explain steps.
 3. **Use AI to think, not just write** – Brainstorm, clarify, iterate, explore.
-4. **Treat AI as a collaborator** – Ask follow-ups, give feedback.
+4. **Treat AI as a collaborator/thought partner** – Converse with AI rather than just requesting outputs. Ask follow-ups, give feedback. This back-and-forth can mimic dialogue with a colleague, helping to refine ideas and surface counter-points.
 5. **Always review and stay critical** – Check all outputs before use.
 
 ---
@@ -123,26 +123,27 @@ The whole should be greater than the sum of the parts.
 
 ## Risks & Pitfalls
 
-- **Overreliance:** Stifles your own critical thinking.  
-- **Laziness:** Leads to shallow understanding and a “glass ceiling” in skills.  
+- **Overreliance:** Stifles your own critical thinking. Many breakthrough come from wrestling with mess problems. If we use AI to smooth all the friction, we risk losing the discomfort that sparks insight. 
+- **Laziness:** Leads to shallow understanding and a “glass ceiling” in skills. The harder, slower steps are often where expertise is built.
 - **Vague prompts:** Produce vague, unusable results.  
-- **Losing the plot:** Faster output is not the goal — better thinking is.
+- **Losing the plot:** Faster output is not the goal — better thinking is. Deep thinking is no longer the default, it's a deliberate choice. Don't lose sight of that.
 
 ---
 
 ## Ethical & Responsible Use
 
-- Always verify facts and outputs.  
-- Be aware of bias in training data.  
+- Always verify facts and outputs. AI can sound confident while being very wrong.
+- Be aware of bias in training data.   
 - Respect privacy and intellectual property.  
-- Keep AI contributions transparent.  
-- Share use-cases and lessons learned.
+- Keep AI contributions transparent. Colleagues should know which ideas were yours and which were AI-assisted.  
+- Share use-cases and lessons learned so others can build on what works and avoid dead ends.
+- Remember, AI can shape how you think, not just what you produce. Be intentional about how you use it.
 
 ---
 
 ## Core Skills Going Forward
 
-AI can reduce the cognitive load of doing hard things — but you still need to build the ability and endurance to do them yourself. Thinking deeply is critical to research success, and it’s also demanding.  
+AI can reduce the cognitive load of doing hard things — but you still need to build the ability and endurance to do them yourself. Become comfortable with discomfort. Thinking deeply is critical to research success, and it’s also demanding.  
 
 Train your ability to think deeply using a **"time under tension"** approach: deliberately spend sustained periods wrestling with complex ideas, arguments, and problems without rushing to a shortcut. Over time, you’ll increase your capacity to focus, reason, and connect ideas — skills that AI can support but never replace.
 
