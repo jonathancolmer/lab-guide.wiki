@@ -63,4 +63,4 @@ If you are given an unorganized project that needs organizing, start with the fi
 4. If there is an appendix, do steps 1-3 for the appendix figures and tables.
 5. If there are in-text numbers, find them in the project code and separate them into a separate file 
 
-Sounds easy enough, but there often missing datasets or miscellaneous files in the original project folder, or the project output may be very large. Take your time!
+Sounds easy enough, but there are often missing datasets or miscellaneous files in the original project folder, or the project output may be very large. Take your time!
