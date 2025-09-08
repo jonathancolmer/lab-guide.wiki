@@ -29,7 +29,7 @@ Example main script:
 
 The subfolders can be broken up into further subscripts by figure number/table number or contain them all in subscripts like the ones above. 
 
-# How do I make a main README?
+## How do I make a main README?
 
 The README should contain the following:
 * Data Availability and Provenance Statements
