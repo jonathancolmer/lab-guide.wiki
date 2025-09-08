@@ -64,3 +64,10 @@ If you are given an unorganized project that needs organizing, start with the fi
 5. If there are in-text numbers, find them in the project code and separate them into a separate file 
 
 Sounds easy enough, but there are often missing datasets or miscellaneous files in the original project folder, or the project output may be very large. Take your time!
+
+## Working with deprecated packages
+
+In replication cases, you will likely come into contact with packages that, for whatever reason, are no longer supported by the software you are using. To download these deprecated packages, you will have to do the following:
+1. Install the software version that was compatible with the package in question. You may have to actually manually download this version of R/Stata/Python, but you may also be able to circumnavigate this by setting up a virtual environment with an older version of the software (this is especially useful and quite easy in R and Python). 
+2. Find the deprecated package on the internet. An example of an archive with deprecated packages is: [Rgdal Archive](https://cran.r-project.org/src/contrib/Archive/rgdal/). If you are using someone else's materials, chances are you already have a saved version of an old package in your project's Dropbox. Alternatively, you could search for a specific package online and there may be a Github attached to it; download the package from Github.
+3. Install this package into your working environment. Make sure you are doing this in a version of the software that is compatible with the package!
