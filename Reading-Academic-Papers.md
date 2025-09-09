@@ -51,40 +51,54 @@ It’s easy to be overly critical early on.
 
 ---
 
-## 6. The Importance of Reading for Writing
-> “To write well, you must read well.” — Joe Moran
+## 6. Reading academic papers
 
-- **Read to Write** — Reading widely improves your writing.  
-- **Learn from Others** — Study how strong writers structure arguments and sentences.  
-- **Critical Reading** — Analyze style, structure, and clarity; borrow effective techniques.
+Usually, you can get to the core of what a paper is doing in about 5-10 minutes (abstract, introduction, and
+conclusion (if needed). Beyond that there will be target areas you may want to focus on: 
+
+- the data if you are interested in sources or researcher choices,
+- the methods if you are interested in the research design and how they present their ideas, 
+- the results if you want to see how the present and discuss their findings.
 
 ---
 
 ## 7. Questions to Ask When Reading a Paper
 
 ### All Papers
-1. What are the concrete questions studied?  
-2. Why do we care? (Motivation)  
-3. What’s the bottom line? (Main finding in 1–2 sentences)  
-4. What are the contributions, and how do they build on or depart from existing literature?  
+1. What is the problem/puzzle/topic? Why should we care? Do we care? (Motivation)  
+2. What is the specific research question that deals with the problem that the author thinks we should care about?
+3. What is the method/approach taken by the author? Do you think it is appropriate?
+4. What is the main result?   
+5. What is the takeaway? What is the lesson that we should learn about the problem/puzzle/topic?
+6. What are the contributions, and how do they build on or depart from existing literature? 
+7. What new questions do we have now? 
 
 ### If Theoretical
-5. What is the model? (Sketch the setup)  
-6. Is it a variation on a familiar framework?  
-7. What are the key results?  
-8. What assumptions or mechanisms drive the results?  
+1. What is the model? (Sketch the setup)  
+2. Is it a variation on a familiar framework?  
+3. What are the key results?  
+4. What assumptions or mechanisms drive the results?  
 
 ### If Empirical
-9. What is the theoretical framework (if any) motivating the empirics?  
-10. What is the empirical model? What parameters are estimated?  
-11. What is the estimation strategy? What are the identifying assumptions?  
-12. What dataset is used? Is it appropriate and well-documented?  
-13. What are the main results? (Magnitude and direction)  
+1. What is the theoretical framework (if any) motivating the empirics?  
+2. What is the empirical model? What parameters are estimated?  
+3. What is the estimation strategy? What are the identifying assumptions?  
+4. What dataset is used? Is it appropriate and well-documented?  
+5. What are the main results? (Magnitude and direction)  
 
 ### All Papers (continued)
-14. What are the main weaknesses or limitations?  
-15. Can those problems be addressed? How?  
-16. Propose 2–3 ideas for follow-up work.
+1. What are the main weaknesses or limitations?  
+2. Can those problems be addressed? How?  
+3. Propose 2–3 ideas for follow-up work.
+
+When evaluating papers, what matters is your views about the paper,
+• its importance (what did you learn from this paper?);
+• its strengths (in what ways was the paper innovative and/or persuasive?);
+• its weaknesses (in what ways did the paper fail to persuade you?);
+• how the paper might be improved (what would you do differently?);
+• how might the paper be extended (what future research might build on the methods or conclusions of the paper?)
+
+The most important question to ask is "does the paper effectively answer the question it set out to answer?"
 
 ---
 
@@ -105,3 +119,10 @@ It’s easy to be overly critical early on.
 - You don’t need a perfect system — the goal is to capture insights and revisit them.
 
 ---
+
+## 10. The Importance of Reading for Writing
+> “To write well, you must read well.” — Joe Moran
+
+- **Read to Write** — Reading widely improves your writing.  
+- **Learn from Others** — Study how strong writers structure arguments and sentences.  
+- **Critical Reading** — Analyze style, structure, and clarity; borrow effective techniques.
