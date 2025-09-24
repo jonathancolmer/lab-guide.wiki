@@ -6,8 +6,7 @@ Derived from the Census Bureau's confidential Environmental Impacts Frame (EIF) 
 
 The data is located in the following directory: Environmental Inequality Lab Shared Workspace/Data/Gridded_EIF. There are a variety of different files included in this folder, and you may need to pick and choose which ones are necessary for your own project. The subfolders (i.e., Age_Race_Sex, Race_Income, and Pollution) contain .parquet files. These files are in a column-oriented data storage format that supports efficient compression and retrieval. These subfolders contain parquet files for many years. If using the parquet files for a Real Time Analysis or a current-year project, use the most recent parquet files.
 
-If not part of The Lab Dropbox, you can also retrieve these files from [the Census website](https://www2.census.gov/ces/
-gridded_eif/).
+If not part of The Lab Dropbox, you can also retrieve these files from [the Census website](https://www2.census.gov/ces/gridded_eif/).
 
 # How to use the Gridded EIF
 
