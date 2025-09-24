@@ -11,7 +11,7 @@ gridded_eif/).
 
 # How to use the Gridded EIF
 
-In order to use the Gridded EIF with the Dropbox data, please download and use R, as it is most compatible with spatial data. Please refer to the [working With spatial data page](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-Spatial-Data#working-with-geospatial-data) for information about how to work with spatial data more generally. For a Gridded EIF merge, please download the following packages:
+In order to use the Gridded EIF with the Dropbox data, please download and use R, as it is most compatible with spatial data. Please refer to the [working with spatial data page](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-Spatial-Data#working-with-geospatial-data) for information about how to work with spatial data more generally. For a Gridded EIF merge, please download the following packages:
 *  arrow to read Parquet files
 *  dplyr and tidyr for data wrangling, part of the tidyverse
 
