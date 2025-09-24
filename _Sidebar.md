@@ -18,6 +18,7 @@
    - [R](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-R)
    - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Stata)
    - [Working with Spatial Data](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-Spatial-Data#working-with-geospatial-data)
+   - [Working with the Gridded EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-Gridded-EIF)
    - [Quarto](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Quarto)
    - [Web Scraping](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Web-Scraping)
    - [HPC and Rivanna](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-High%E2%80%90Powered-Computing-with-Rivanna)
