@@ -18,8 +18,6 @@
    - [R](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-R)
    - [Stata](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Stata)
    - [Working with Spatial Data](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-Spatial-Data#working-with-geospatial-data)
-   - [Working with the Gridded EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-Gridded-EIF)
-   - [Working with the EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-EIF)
    - [Quarto](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Quarto)
    - [Web Scraping](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-Web-Scraping)
    - [HPC and Rivanna](https://github.com/jonathancolmer/lab-guide/wiki/Getting-Started-with-High%E2%80%90Powered-Computing-with-Rivanna)
@@ -27,3 +25,7 @@
    - [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
    - [Making a Replication Package](https://github.com/jonathancolmer/lab-guide/wiki/Making-a-Replication-Package)
    - [Writing for Academic and Policy Audiences](https://github.com/jonathancolmer/lab-guide/wiki/Writing-for-Academic-and-Policy-Audiences)
+
+- [Working with the EIFs](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-EIFs)
+   - [Working with the Gridded EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-Gridded-EIF)
+   - [Working with the EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-EIF)
