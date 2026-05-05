@@ -45,7 +45,7 @@ gc()
 
 Household income is the sum of `adjgross` within `best_mafid` (since filtering to primary filers avoids double-counting within tax units).
 
-_**The 2023 databank is a special case and requires additional handling to avoid duplicate values.**_ The 2023 databank is less processed than the databanks for the over years; it is simply a pull from the raw 1040s with just AGI and variable names relabeled to match the databank. As such, individuals who both appear as a dependent and filed their own return appear twice. Immediately deduplicate by assigning those individuals to their "dependent" return:
+_**The 2023 databank is a special case and requires additional handling to avoid duplicate values.**_ In contrast to the 1999--2022 databanks, the 2023 databank is simply a pull from the raw 1040s with just AGI and variable names relabeled to match the databank. As such, individuals who both appear as a dependent and filed their own return appear twice. Immediately deduplicate by assigning those individuals to their "dependent" return:
 
 ```
 databank_2023_deduplicated <- databank_2023_withduplicates %>%
