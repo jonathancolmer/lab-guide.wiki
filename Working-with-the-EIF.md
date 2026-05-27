@@ -43,7 +43,24 @@ rm(db_small)
 gc()
 ```
 
-Household income is the sum of `adjgross` within `best_mafid` (since filtering to primary filers avoids double-counting within tax units).
+Household income is the sum of `adjgross` (the mean in the case of > 10 primary filers per mafid, to avoid implausibly large values) within `best_mafid` (since filtering to primary filers avoids double-counting within tax units). Set household income to NA in cases where `best_mafid` is NA. 
+
+```
+eif_locations <- eif_locations %>%
+  group_by(best_mafid) %>% # group by household
+  mutate(
+    n_permafid = n(),
+    household_income = sum(adjgross, na.rm = TRUE)
+  ) %>%
+  ungroup() %>%
+  mutate(
+    household_income = if_else(n_permafid>10, household_income/n_permafid, household_income), # take the mean where n in a given best_mafid > 10
+    household_income = ifelse(household_income <= 0, NA, household_income), # set non-positive AGIs to NA 
+    household_income = if_else(is.na(best_mafid), NA_real_, household_income) # set household_income to NA where best_mafid is NA
+  ) %>%
+  select(-n_permafid)
+
+```
 
 _**The 2023 databank is a special case and requires additional handling to avoid duplicate values.**_ In contrast to the 1999--2022 databanks, the 2023 databank is simply a pull from the raw 1040s with just AGI and variable names relabeled to match the databank. As such, individuals who both appear as a dependent and filed their own return appear twice. Immediately deduplicate by assigning those individuals to their "dependent" return:
 
