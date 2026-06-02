@@ -23,7 +23,7 @@ install.packages(c("sf", "terra", "tmap", "ggplot2"))
 
 **Key functions:**
 
-* **sf::sf_use_s2(FALSE)** - unless you are conducting large scale global analysis, turn off spherical geometry at the beginning of the script to speed up processing. Spherical geometry treats coordinates as points on a sphere (rather than a flat plane) for accurate area and distance calculations on the global scale. For local and regional analysis, spherical geometry is unnecessary and slows down spatial operations.
+* `sf::sf_use_s2(FALSE)` - unless you are conducting large scale global analysis, turn off spherical geometry at the beginning of the script to speed up processing. Spherical geometry treats coordinates as points on a sphere (rather than a flat plane) for accurate area and distance calculations on the global scale. For local and regional analysis, spherical geometry is unnecessary and slows down spatial operations.
 
 ## 2. Basics
 
