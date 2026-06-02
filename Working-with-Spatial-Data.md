@@ -220,7 +220,7 @@ When working with US administrative boundaries (states, counties, tracts, block 
 
 * **TIGER/Line (TL) files:** the full-resolution legal boundaries. Very high vertex density — especially along coastlines and rivers — which means longer processing time, higher memory use, and more topology errors requiring `st_make_valid()`.
 
-* **Cartographic Boundary (CB) files:** pre-simplified versions of the same geographies (available with `cb = TRUE` in `tigris`). Lighter, faster, and less error-prone.
+* **Cartographic Boundary (CB) files:** pre-simplified versions of the same geographies. Lighter, faster, and less error-prone.
 
 **When to use each:**
 
