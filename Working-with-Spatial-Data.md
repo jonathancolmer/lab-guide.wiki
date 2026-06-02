@@ -21,6 +21,10 @@ install.packages(c("sf", "terra", "tmap", "ggplot2"))
 
 * **ggplot2** – general-purpose data visualization with support for spatial layers.
 
+**Key functions:**
+
+* **sf::sf_use_s2(FALSE)** - unless you are conducting large scale global analysis, turn off spherical geometry at the beginning of the script to speed up processing. Spherical geometry treats coordinates as points on a sphere (rather than a flat plane) for accurate area and distance calculations on the global scale. For local and regional analysis, spherical geometry is unnecessary and slows down spatial operations.
+
 ## 2. Basics
 
 ### Spatial Data Types
@@ -210,7 +214,23 @@ ggplot(data = polygons) +
 
 ---
 
-## 6. Example Application: Using Distance Calculations to Examine Disparities in Access to Hurricane Shelters
+## 6. Choosing between Census Geographic Files: Cartographic Boundary vs. TIGER/Line
+
+When working with US administrative boundaries (states, counties, tracts, block groups) from the Census Bureau, you choose between two versions of the same geography:
+
+* **TIGER/Line (TL) files:** the full-resolution legal boundaries. Very high vertex density — especially along coastlines and rivers — which means longer processing time, higher memory use, and more topology errors requiring `st_make_valid()`.
+
+* **Cartographic Boundary (CB) files:** pre-simplified versions of the same geographies (available with `cb = TRUE` in `tigris`). Lighter, faster, and less error-prone.
+
+**When to use each:**
+
+* Use **CB files** for most analysis and mapping — including residential assignment (e.g., matching addresses or grid cells to counties). Their smoothed coastlines also reduce the problem of coastal points falling into artificial gaps between land and water polygons.
+
+* Use **TL files** only when you need exact legal boundaries (e.g., precise area calculations along a coastline or jurisdictional edge).
+
+---
+
+## 7. Example Application: Using Distance Calculations to Examine Disparities in Access to Hurricane Shelters
 
 We have two main datasets: one dataset containing the longitude and latitude coordinates of every hurricane shelter in Horry County, South Carolina (vector) and the Environmental Impacts Frame (EIF), which contains sociodemographic information on a 0.01 degree grid level (also vector). We want to examine how access (distance) to hurricane shelters varies by demographic group.
 
@@ -261,7 +281,7 @@ race_avgs <- horry %>%
 ---
 
 
-## 7. Additional Resources
+## 8. Additional Resources
 
 * [sf manual](https://cran.r-project.org/web/packages/sf/sf.pdf)
 
