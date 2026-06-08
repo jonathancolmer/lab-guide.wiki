@@ -71,7 +71,7 @@ databank_2023_deduplicated <- databank_2023_withduplicates %>%
 
 ### Census tract and county
 
-Census tract (`GEOID`) and county (`cty_fips`) identifiers are assigned via the `mafx_blocks` crosswalk, which links MAFIDs to Census blocks. The CONUS restriction (excluding AK, HI, and PR) is applied here:
+Census tract (`GEOID`) and county (`cty_fips`) identifiers are assigned via the `mafx_blocks` crosswalk, which links MAFIDs to Census blocks. A preliminary CONUS restriction (excluding AK, HI, and PR) is applied here:
 
 ```r
 # Merge in county and census tract identifiers
