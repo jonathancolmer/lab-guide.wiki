@@ -292,7 +292,7 @@ eif_locations <- eif_locations %>%
 
 # Restricting to the Contiguous U.S.
 
-Filtering on state FIPS alone (`TAB2010BLKST`) is insufficient for a CONUS restriction — records that failed the `mafx_blocks` crosswalk have NA for `TAB2010BLKST` and will pass through `filter(!TAB2010BLKST %in% c(2, 15, ...))` undetected, even if they are located in Alaska or Hawaii.
+Filtering on state FIPS alone (`TAB2010BLKST`) is insufficient for a CONUS restriction — records that failed the `mafx_blocks` crosswalk have NA for `TAB2010BLKST` and will pass through `filter(!TAB2010BLKST %in% c(2, 15, ...))` undetected.
 
 The solution is a hybrid approach: the FIPS filter in the `mafx_blocks` join (shown above) handles crosswalk-matched records, while a coordinate-based spatial filter handles the crosswalk failures:
 
