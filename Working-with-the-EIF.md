@@ -372,7 +372,7 @@ Do **not** use `st_simplify()` on boundary shapefiles intended for geographic as
 
 ### Avoid DuckDB 
 
-DuckDB (`to_duckdb()`) can silently return NULL for columns whose metadata originates from certain file formats (NetCDF, CSV). If summary statistics come back as NA for some variables but not others, this is the likely cause. Use Arrow's native operations instead.
+DuckDB (`to_duckdb()`) can silently return NULL for columns whose metadata originates from certain file formats (NetCDF, CSV). If you encounter NAs for some variables but not others, this is the likely cause. Use Arrow's native operations instead.
 
 
 # Submitting Jobs on the Server
