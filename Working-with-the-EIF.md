@@ -20,9 +20,6 @@ eif_locations <- eif_locations %>% filter(death_date_final > as.numeric(paste0(y
 # who died before universal digitization of death certificates by SSA
 eif_locations <- eif_locations %>% filter(numi_birth_date_final >= as.numeric(paste0(year-110, "0101")))
 
-# Remove spine from memory
-rm(skinny_spine)
-gc()
 ```
 
 ### Income data
@@ -39,8 +36,6 @@ db_small <- db_small %>%
 # Merge the databank to the EIF
 eif_locations <- left_join(eif_locations, db_small)
 
-rm(db_small)
-gc()
 ```
 
 Household income is the sum of `adjgross` (the mean in the case of > 10 primary filers per mafid, to avoid implausibly large values) within `best_mafid` (since filtering to primary filers avoids double-counting within tax units). Set household income to NA in cases where `best_mafid` is NA. 
@@ -93,9 +88,6 @@ eif_locations <- left_join(eif_locations, mafx_blocks %>%
                     filter(!TAB2010BLKST %in% c(2, 15, 60, 66, 69, 72, 78)) %>%
                     dplyr::select(best_mafid, cty_fips, GEOID, TAB2010BLKST))
 
-# Remove mafx_blocks from memory
-rm(mafx_blocks)
-gc()
 ```
 
 ### ZIP/ZCTA
@@ -170,10 +162,6 @@ eif_locations <- eif_locations %>%
 eif_locations <- left_join(eif_locations, eif_pollution %>%
                     dplyr::select(pm25_grid_x, pm25_grid_y, O3_sedac, NO2_sedac, pm25_ACAG_gwr))
 
-# Remove eif_pollution from memory
-rm(eif_pollution)
-gc()
-
 # Merge RSEI data with the EIF
 eif_locations <- left_join(eif_locations, eif_rsei %>%
                     dplyr::select(pm25_grid_x, pm25_grid_y, rsei_toxconc))
@@ -231,7 +219,6 @@ if (nrow(coords_needing_geoid) > 0) {
                                     rename(GEOID_spatial = GEOID),
                                   join = st_within,
                                   left = TRUE)
-  message("tract join complete")
 }
 
 # Extract unique coordinates that need ZIP assignment
@@ -248,7 +235,6 @@ if (nrow(coords_needing_zip) > 0) {
                                 zip_bounds[, c("ZCTA5CE10", "geometry")],
                                 join = st_within,
                                 left = TRUE)
-  message("ZIP join complete")
 }
 ```
 
@@ -265,7 +251,6 @@ if (nrow(coords_needing_zip) > 0) {
     coords_needing_zip$ZCTA5CE10[still_missing] <-
       zip_bounds$ZCTA5CE10[nearest_idx]
   }
-  message("ZIP nearest-feature rescue complete")
 ```
 
 ### Patching results back into `eif_locations`
@@ -281,9 +266,6 @@ geoid_lookup <- coords_needing_geoid %>%
 zip_lookup <- coords_needing_zip %>%
   st_drop_geometry() %>%
   select(best_longitude, best_latitude, ZCTA5CE10)
-
-rm(coords_needing_geoid, coords_needing_zip)
-gc()
 
 # Patch results back into eif_locations
 eif_locations <- eif_locations %>%
@@ -305,10 +287,6 @@ eif_locations <- eif_locations %>%
   ) %>%
   select(-GEOID_spatial, -ZCTA5CE10)
 
-rm(geoid_lookup, zip_lookup)
-gc()
-
-message("spatial fallback complete")
 ```
 
 
@@ -384,7 +362,7 @@ For spatial joins on individual-level data, collapse to unique coordinate pairs 
 
 ### Clean up large objects
 
-Use `rm()` followed by `gc()` after large objects are no longer needed, as shown throughout the code examples above.
+Use `rm()` followed by `gc()` after large objects are no longer needed.
 
 ### Use cartographic boundary files where appropriate
 
@@ -419,7 +397,7 @@ done
 
 ### Leave `message()` calls throughout the script
 
-Insert `message()` calls at key checkpoints so you can see where in the code the job is when you check the `.ER` log:
+Insert `message()` calls at key checkpoints so you can see where in the code the job is when you check the `.Rout` log:
 
 ```r
 message("loaded eif_locations")
@@ -453,4 +431,4 @@ The key numbers to look at are:
 - **rows only in eif_locations** — unmatched records (expected for `maf_zip`, worth investigating for `mafx_blocks`)
 - **rows total** — if this differs from your starting `nrow(eif_locations)`, rows are being duplicated or dropped, meaning something unexpected is happening in the join
 
-Since `tidylog` output goes to stderr, it will appear in your `.ER` log file alongside your `message()` calls, giving you a complete picture of what the script did without having to add manual diagnostic code everywhere.
+Since `tidylog` output goes to stderr, it will appear in your `.Rout` log file alongside your `message()` calls, giving you a complete picture of what the script did without having to add manual diagnostic code everywhere.
