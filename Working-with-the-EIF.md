@@ -429,6 +429,4 @@ left_join: added one column (LOCZIP)
 The key numbers to look at are:
 - **matched rows** — how many actually joined
 - **rows only in eif_locations** — unmatched records (expected for `maf_zip`, worth investigating for `mafx_blocks`)
-- **rows total** — if this differs from your starting `nrow(eif_locations)`, rows are being duplicated or dropped, meaning something unexpected is happening in the join
-
-Since `tidylog` output goes to stderr, it will appear in your `.Rout` log file alongside your `message()` calls, giving you a complete picture of what the script did without having to add manual diagnostic code everywhere.
+- **rows total** — if this differs from your starting `nrow(eif_locations)`, rows are being duplicated or dropped, meaning something unexpected is happening in the join.
