@@ -253,7 +253,7 @@ if (nrow(coords_needing_zip) > 0) {
   }
 ```
 
-### Patching results back into `eif_locations`
+### Patching results back into the EIF
 
 Build lookup tables from the spatial join results and join them back to the full individual-level dataset by coordinates:
 
