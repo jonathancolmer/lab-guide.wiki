@@ -1,6 +1,6 @@
 # What is the Environmental Impacts Frame?
 
-The Census Environmental Impacts Frame (EIF) is a confidential microdata infrastructure that links _individual-level_ socioeconomic data and residential histories with high-resolution (1 km by 1 km grid cell) pollution data. Unlike the publicly available Gridded EIF (which aggregates to ~1 km² grid cells and contains only population counts), the EIF provides individual-level observations, enabling analyses that are not feasible with place-based aggregate data. The EIF is accessible to approved researchers through Federal Statistical Research Data Centers (FSRDCs). For a full description of the EIF's construction, coverage, and research applications, see [[Voorheis et al. (2025)](https://www2.census.gov/ces/wp/2025/CES-WP-25-36.pdf)](https://www2.census.gov/ces/wp/2025/CES-WP-25-36.pdf).
+The Census Environmental Impacts Frame (EIF) is a confidential microdata infrastructure that links _individual-level_ socioeconomic data and residential histories with high-resolution (1 km by 1 km grid cell) pollution data. Unlike the publicly available Gridded EIF (which aggregates to ~1 km² grid cells and contains only population counts), the EIF provides individual-level observations, enabling analyses that are not feasible with place-based aggregate data. For a full description of the EIF's construction, coverage, and research applications, see [[Voorheis et al. (2025)](https://www2.census.gov/ces/wp/2025/CES-WP-25-36.pdf)](https://www2.census.gov/ces/wp/2025/CES-WP-25-36.pdf).
 
 The EIF consists of two core modules: a time-invariant **demographic spine** (sourced from the Census Numident, containing date of birth, place of birth, date of death where applicable, sex, race, and ethnicity) and an annual **Residential History File** (RHF) that assigns a primary residential address to each individual in each year, drawn from a hierarchy of administrative data sources (IRS 1040s, Medicare, 1099s, MAF-ARF, HUD, NCOA, VSGI). Individuals are uniquely identified by Protected Identification Keys (PIKs). Individuals with residential history have an associated MAFID (residential address identifier) and geographic coordinates (`best_longitude` and `best_latitude`) linked to that MAFID. When no MAFID is available, coordinates are instead the population-weighted centroid of the individual's ZIP code.
 
@@ -71,7 +71,7 @@ databank_2023_deduplicated <- databank_2023_withduplicates %>%
 
 ### Census tract and county
 
-Census tract (`GEOID`) and county (`cty_fips`) identifiers are assigned via the `mafx_blocks` crosswalk, which links MAFIDs to Census blocks. The CONUS restriction (excluding AK, HI, and territories) is applied here:
+Census tract (`GEOID`) and county (`cty_fips`) identifiers are assigned via the `mafx_blocks` crosswalk, which links MAFIDs to Census blocks. The CONUS restriction (excluding AK, HI, and PR) is applied here:
 
 ```r
 # Merge in county and census tract identifiers
