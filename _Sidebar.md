@@ -28,4 +28,3 @@
 
 - [Working with the EIFs](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-EIFs)
    - [Working with the Gridded EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-Gridded-EIF)
-   - [Working with the EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-EIF)
