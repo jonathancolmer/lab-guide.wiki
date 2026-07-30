@@ -25,6 +25,7 @@
    - [Conducting a Literature Review](https://github.com/jonathancolmer/lab-guide/wiki/Conducting-a-Literature-Review)
    - [Making a Replication Package](https://github.com/jonathancolmer/lab-guide/wiki/Making-a-Replication-Package)
    - [Writing for Academic and Policy Audiences](https://github.com/jonathancolmer/lab-guide/wiki/Writing-for-Academic-and-Policy-Audiences)
+   - [Visualization Best Practices](https://github.com/jonathancolmer/lab-guide/wiki/Visualization-Best-Practices)
 
 - [Working with the EIFs](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-EIFs)
    - [Working with the Gridded EIF](https://github.com/jonathancolmer/lab-guide/wiki/Working-with-the-Gridded-EIF)
