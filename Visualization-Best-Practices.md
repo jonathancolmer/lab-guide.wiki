@@ -11,7 +11,7 @@ Visualizations are important for every project the lab works on. They often conv
 
 - Browse the [R Graph Gallery](https://r-graph-gallery.com/) for examples and sample code.
 
-- Some of your figures are exploratory, which means they are for helping identify patterns and share initial trends. These can have full titles, subtitles, and source captions so that they are interpretable with little context. However, when it comes time to make figures publishable, they should have no in-plot title or caption because these should be added directly into LaTeX.  
+- Some of your figures are exploratory, which means they are for helping identify patterns and share initial trends. These should have titles, and potentially subtitles and source captions so that they are interpretable with little context. However, when it comes time to make figures publishable, they should have no in-plot title or caption because these should be added directly into LaTeX.  
 
 - Add reference lines where needed. Context is essential to understanding patterns and tensions. A reference line marking a specific event or baseline value often helps the reader know what to take away from the figure.
 
