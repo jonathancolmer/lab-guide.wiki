@@ -38,9 +38,9 @@ One advantage of the GEIF is its extremely granular data. However, that granular
 
 
 
-Because the GEIF can be aggregated to virtually any level of analysis, always consider what unit of analysis is appropriate for what you're measuring. 
+- Because the GEIF can be aggregated to virtually any level of analysis, always consider what unit of analysis is appropriate for what you're measuring. 
 
-When a map has multiple nested boundaries (counties inside a region inside a country), draw the least important one thinnest/lightest and the most important one thickest/darkest, layered in that order (background → data → minor boundary → major boundary), so the eye's hierarchy matches the boundary's importance.
+- When a map has multiple nested boundaries (counties inside a region inside a country), draw the least important one thinnest/lightest and the most important one thickest/darkest, layered in that order (background → data → minor boundary → major boundary), so the eye's hierarchy matches the boundary's importance.
 
 
 **Color palettes:**
@@ -51,10 +51,10 @@ When a map has multiple nested boundaries (counties inside a region inside a cou
 | Highlight a single extreme (e.g., high or low population density) | `magma` or `plasma` (viridis) |
 | Highlight both high and low values | `RdYlBu` (blue = high, yellow = middle, red = low) |
  
-It can help to center the palette on a meaningful value, such as "zero change" or "the U.S. average," for better interpretability. For project-wide categorical variables, choose one color palette and use it consistently throughout the project.
+- It can help to center the palette on a meaningful value, such as "zero change" or "the U.S. average," for better interpretability. For project-wide categorical variables, choose one color palette and use it consistently throughout the project.
 
 ### Common Figures 
-The GEIF has a unique set of variables. These are some of the ways I have successfully visualized these variables.
+The GEIF has a unique set of variables. These are some potential ways to visualize these variables.
  
 #### Income Decile Distribution by Subregion
 
