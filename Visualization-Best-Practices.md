@@ -6,7 +6,7 @@ Visualizations are important for every project the lab works on. They often conv
 
 
 ## General Tips
-- AI is very helpful for producing figures quickly and cheaply. As long as you know what you want, AI does a good job applying changes and making small edits to plots — for example, "move the legend into the bottom corner" or "add an annotation in 2011 noting the coal shock." If you're not sure what type of figure works best, ask AI to produce a few versions from the same data and pick whichever tells the story most clearly. Understanding the basic principles of `ggplot` and figure design will help you make manual edits on top of what AI produces.
+- AI is very helpful for producing figures quickly and cheaply. As long as you know what you want, AI does a good job applying changes and making small edits to plots — for example, "move the legend into the bottom corner" or "add an annotation in 2011 noting the coal shock." If you're not sure what type of figure works best, ask AI to produce a few versions from the same data and pick whichever tells the story most clearly. Understanding the basic principles of `ggplot2` and figure design will help you make manual edits on top of what AI produces.
 
 
 - Browse the [R Graph Gallery](https://r-graph-gallery.com/) for examples and sample code.
