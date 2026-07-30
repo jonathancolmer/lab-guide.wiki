@@ -64,7 +64,7 @@ The GEIF has a unique set of variables. These are some potential ways to visuali
 
 **Notes:**
 - This figure shows one way to represent income decile distributions in the GEIF. I find it helpful to add a line that shows the U.S. baseline (which is always flat), and you can also add a second layer of bars for a direct comparison
-- facet_wrap() and `patchwork` are two commands which allow for the graph to combine many smaller graphs. facet_wrap() is the basic command in ggplot which creates the multiple sections, but `patchwork` allows for you to arrange plots in any way (I use it to center the bottom two graphs here). You can also facet_wrap() by race, age, or other categories.
+- facet_wrap() and `patchwork` are a command in `ggplot2` and a package which allow for the graph to combine many smaller graphs. facet_wrap() is the basic command in `ggplot2` which creates the multiple sections, but `patchwork` allows for you to arrange plots in any way (I use it to center the bottom two graphs here). You can also facet_wrap() by race, age, or other categories.
 - Horizontal lines are essential, but vertical lines sometimes add unnecessary noise
 
 #### Income Ratio Time-Series
